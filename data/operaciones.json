@@ -8020,6 +8020,32 @@
    "profit": 1168100,
    "usuario": "REAL PANCH FC",
    "jugador": "Ndukwe"
+  },
+  {
+   "user": 9961358,
+   "player": 39792,
+   "cost": 3335000,
+   "date_in": 1792558991,
+   "how_in": "market",
+   "date_out": 1795894137,
+   "revenue": 3426700,
+   "how_out": "transfer",
+   "profit": 91700,
+   "usuario": "REAL PANCH FC",
+   "jugador": "Satriano"
+  },
+  {
+   "user": 9961358,
+   "player": 17121,
+   "cost": 691000,
+   "date_in": 1793253892,
+   "how_in": "market",
+   "date_out": 1795894137,
+   "revenue": 595900,
+   "how_out": "transfer",
+   "profit": -95100,
+   "usuario": "REAL PANCH FC",
+   "jugador": "Víctor García"
   }
  ],
  "abiertas": [
@@ -9213,17 +9239,6 @@
   },
   {
    "user": 9961358,
-   "player": 39792,
-   "cost": 3335000,
-   "date_in": 1792558991,
-   "how_in": "market",
-   "usuario": "REAL PANCH FC",
-   "jugador": "Satriano",
-   "valor_hoy": 3280000,
-   "latente": -55000
-  },
-  {
-   "user": 9961358,
    "player": 30334,
    "cost": 2011000,
    "date_in": 1792558991,
@@ -9419,17 +9434,6 @@
    "jugador": "Gordon",
    "valor_hoy": 11560000,
    "latente": 1060000
-  },
-  {
-   "user": 9961358,
-   "player": 17121,
-   "cost": 691000,
-   "date_in": 1793253892,
-   "how_in": "market",
-   "usuario": "REAL PANCH FC",
-   "jugador": "Víctor García",
-   "valor_hoy": 580000,
-   "latente": -111000
   },
   {
    "user": 9963115,
