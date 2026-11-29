@@ -8059,6 +8059,19 @@
    "profit": -37500,
    "usuario": "Lord Calcius",
    "jugador": "Yuri"
+  },
+  {
+   "user": 14237999,
+   "player": 33839,
+   "cost": 1957777,
+   "date_in": 1792731836,
+   "how_in": "market",
+   "date_out": 1795981435,
+   "revenue": 2475700,
+   "how_out": "transfer",
+   "profit": 517923,
+   "usuario": "La Javicaleta",
+   "jugador": "Javi Rodríguez"
   }
  ],
  "abiertas": [
@@ -9282,17 +9295,6 @@
    "jugador": "Ochoa",
    "valor_hoy": 150000,
    "latente": 0
-  },
-  {
-   "user": 14237999,
-   "player": 33839,
-   "cost": 1957777,
-   "date_in": 1792731836,
-   "how_in": "market",
-   "usuario": "La Javicaleta",
-   "jugador": "Javi Rodríguez",
-   "valor_hoy": 2380000,
-   "latente": 422223
   },
   {
    "user": 9961358,
