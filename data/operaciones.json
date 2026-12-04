@@ -8137,6 +8137,45 @@
    "profit": -2265100,
    "usuario": "GONALTICOS",
    "jugador": "Odysseas"
+  },
+  {
+   "user": 9961690,
+   "player": 26048,
+   "cost": 5546000,
+   "date_in": 1789621250,
+   "how_in": "market",
+   "date_out": 1796378309,
+   "revenue": 6000000,
+   "how_out": "transfer",
+   "profit": 454000,
+   "usuario": "JABALINOS FC",
+   "jugador": "Tchouameni"
+  },
+  {
+   "user": 9961690,
+   "player": 25127,
+   "cost": 12869090,
+   "date_in": 1792213274,
+   "how_in": "market",
+   "date_out": 1796382799,
+   "revenue": 11797200,
+   "how_out": "transfer",
+   "profit": -1071890,
+   "usuario": "JABALINOS FC",
+   "jugador": "Ez Abde"
+  },
+  {
+   "user": 9961690,
+   "player": 42814,
+   "cost": 726000,
+   "date_in": 1791003723,
+   "how_in": "market",
+   "date_out": 1796387430,
+   "revenue": 1197000,
+   "how_out": "transfer",
+   "profit": 471000,
+   "usuario": "JABALINOS FC",
+   "jugador": "Prati"
   }
  ],
  "abiertas": [
@@ -8735,17 +8774,6 @@
    "latente": 3218150
   },
   {
-   "user": 9961690,
-   "player": 26048,
-   "cost": 5546000,
-   "date_in": 1789621250,
-   "how_in": "market",
-   "usuario": "JABALINOS FC",
-   "jugador": "Tchouameni",
-   "valor_hoy": 5730000,
-   "latente": 184000
-  },
-  {
    "user": 11651461,
    "player": 16738,
    "cost": 6300000,
@@ -9010,17 +9038,6 @@
    "latente": 618889
   },
   {
-   "user": 9961690,
-   "player": 42814,
-   "cost": 726000,
-   "date_in": 1791003723,
-   "how_in": "market",
-   "usuario": "JABALINOS FC",
-   "jugador": "Prati",
-   "valor_hoy": 840000,
-   "latente": 114000
-  },
-  {
    "user": 11403720,
    "player": 10245,
    "cost": 2880090,
@@ -9195,17 +9212,6 @@
    "jugador": "Paredes",
    "valor_hoy": 2010000,
    "latente": -940000
-  },
-  {
-   "user": 9961690,
-   "player": 25127,
-   "cost": 12869090,
-   "date_in": 1792213274,
-   "how_in": "market",
-   "usuario": "JABALINOS FC",
-   "jugador": "Ez Abde",
-   "valor_hoy": 11200000,
-   "latente": -1669090
   },
   {
    "user": 9961274,
@@ -10262,6 +10268,28 @@
    "jugador": "Koski",
    "valor_hoy": 1950000,
    "latente": -128888
+  },
+  {
+   "user": 11403718,
+   "player": 26048,
+   "cost": 6000000,
+   "date_in": 1796378309,
+   "how_in": "transfer",
+   "usuario": "Lord Calcius",
+   "jugador": "Tchouameni",
+   "valor_hoy": 5730000,
+   "latente": -270000
+  },
+  {
+   "user": 9962118,
+   "player": 42814,
+   "cost": 1197000,
+   "date_in": 1796387430,
+   "how_in": "transfer",
+   "usuario": "TABASCO FC",
+   "jugador": "Prati",
+   "valor_hoy": 840000,
+   "latente": -357000
   }
  ]
 }

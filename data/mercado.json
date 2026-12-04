@@ -225,6 +225,50 @@
    ]
   },
   {
+   "pagador": 11403718,
+   "cobrador": 9961690,
+   "euros": 8500000,
+   "operaciones": 3,
+   "jugadores": [
+    {
+     "id": 26048,
+     "euros": 6000000,
+     "fecha": 1796378309,
+     "via": "traspaso",
+     "jugador": "Tchouameni",
+     "estado": "en plantilla",
+     "salida": 5730000,
+     "resultado": -270000,
+     "fecha_salida": null,
+     "via_salida": null
+    },
+    {
+     "id": 32020,
+     "euros": 2200000,
+     "fecha": 1793701031,
+     "via": "traspaso",
+     "jugador": "Aramburu",
+     "estado": "vendido",
+     "salida": 1647000,
+     "resultado": -553000,
+     "fecha_salida": 1795619343,
+     "via_salida": "transfer"
+    },
+    {
+     "id": 39736,
+     "euros": 300000,
+     "fecha": 1789060654,
+     "via": "traspaso",
+     "jugador": "Paco Cortés",
+     "estado": "vendido",
+     "salida": 300000,
+     "resultado": 0,
+     "fecha_salida": 1789460655,
+     "via_salida": "transfer"
+    }
+   ]
+  },
+  {
    "pagador": 12809840,
    "cobrador": 11403768,
    "euros": 7740000,
@@ -417,6 +461,74 @@
    ]
   },
   {
+   "pagador": 9962118,
+   "cobrador": 9961690,
+   "euros": 5297020,
+   "operaciones": 5,
+   "jugadores": [
+    {
+     "id": 18382,
+     "euros": 1800000,
+     "fecha": 1788431157,
+     "via": "traspaso",
+     "jugador": "Raul García",
+     "estado": "en plantilla",
+     "salida": 610000,
+     "resultado": -1190000,
+     "fecha_salida": null,
+     "via_salida": null
+    },
+    {
+     "id": 38308,
+     "euros": 1500000,
+     "fecha": 1794872182,
+     "via": "traspaso",
+     "jugador": "Dolan",
+     "estado": "en plantilla",
+     "salida": 1340000,
+     "resultado": -160000,
+     "fecha_salida": null,
+     "via_salida": null
+    },
+    {
+     "id": 42814,
+     "euros": 1197000,
+     "fecha": 1796387430,
+     "via": "traspaso",
+     "jugador": "Prati",
+     "estado": "en plantilla",
+     "salida": 840000,
+     "resultado": -357000,
+     "fecha_salida": null,
+     "via_salida": null
+    },
+    {
+     "id": 12734,
+     "euros": 400020,
+     "fecha": 1788434619,
+     "via": "traspaso",
+     "jugador": "Javi Morcillo",
+     "estado": "en plantilla",
+     "salida": 1820000,
+     "resultado": 1419980,
+     "fecha_salida": null,
+     "via_salida": null
+    },
+    {
+     "id": 12734,
+     "euros": 400000,
+     "fecha": 1788431157,
+     "via": "traspaso",
+     "jugador": "Javi Morcillo",
+     "estado": "vendido",
+     "salida": 400000,
+     "resultado": 0,
+     "fecha_salida": 1788432362,
+     "via_salida": "admin"
+    }
+   ]
+  },
+  {
    "pagador": 9963115,
    "cobrador": 14237999,
    "euros": 5272222,
@@ -581,62 +693,6 @@
      "resultado": -241300,
      "fecha_salida": 1794381398,
      "via_salida": "transfer"
-    }
-   ]
-  },
-  {
-   "pagador": 9962118,
-   "cobrador": 9961690,
-   "euros": 4100020,
-   "operaciones": 4,
-   "jugadores": [
-    {
-     "id": 18382,
-     "euros": 1800000,
-     "fecha": 1788431157,
-     "via": "traspaso",
-     "jugador": "Raul García",
-     "estado": "en plantilla",
-     "salida": 610000,
-     "resultado": -1190000,
-     "fecha_salida": null,
-     "via_salida": null
-    },
-    {
-     "id": 38308,
-     "euros": 1500000,
-     "fecha": 1794872182,
-     "via": "traspaso",
-     "jugador": "Dolan",
-     "estado": "en plantilla",
-     "salida": 1340000,
-     "resultado": -160000,
-     "fecha_salida": null,
-     "via_salida": null
-    },
-    {
-     "id": 12734,
-     "euros": 400020,
-     "fecha": 1788434619,
-     "via": "traspaso",
-     "jugador": "Javi Morcillo",
-     "estado": "en plantilla",
-     "salida": 1820000,
-     "resultado": 1419980,
-     "fecha_salida": null,
-     "via_salida": null
-    },
-    {
-     "id": 12734,
-     "euros": 400000,
-     "fecha": 1788431157,
-     "via": "traspaso",
-     "jugador": "Javi Morcillo",
-     "estado": "vendido",
-     "salida": 400000,
-     "resultado": 0,
-     "fecha_salida": 1788432362,
-     "via_salida": "admin"
     }
    ]
   },
@@ -924,38 +980,6 @@
      "salida": 5677600,
      "resultado": 3077600,
      "fecha_salida": 1790019380,
-     "via_salida": "transfer"
-    }
-   ]
-  },
-  {
-   "pagador": 11403718,
-   "cobrador": 9961690,
-   "euros": 2500000,
-   "operaciones": 2,
-   "jugadores": [
-    {
-     "id": 32020,
-     "euros": 2200000,
-     "fecha": 1793701031,
-     "via": "traspaso",
-     "jugador": "Aramburu",
-     "estado": "vendido",
-     "salida": 1647000,
-     "resultado": -553000,
-     "fecha_salida": 1795619343,
-     "via_salida": "transfer"
-    },
-    {
-     "id": 39736,
-     "euros": 300000,
-     "fecha": 1789060654,
-     "via": "traspaso",
-     "jugador": "Paco Cortés",
-     "estado": "vendido",
-     "salida": 300000,
-     "resultado": 0,
-     "fecha_salida": 1789460655,
      "via_salida": "transfer"
     }
    ]
@@ -1413,10 +1437,10 @@
   },
   "9961690": {
    "pagado": 44952500,
-   "cobrado": 23475028,
-   "neto": -21477472,
+   "cobrado": 30672028,
+   "neto": -14280472,
    "socios": 9,
-   "operaciones": 30
+   "operaciones": 32
   },
   "11651461": {
    "pagado": 20550000,
@@ -1426,18 +1450,18 @@
    "operaciones": 8
   },
   "9962118": {
-   "pagado": 16400020,
+   "pagado": 17597020,
    "cobrado": 8425000,
-   "neto": -7975020,
+   "neto": -9172020,
    "socios": 4,
-   "operaciones": 9
+   "operaciones": 10
   },
   "11403718": {
-   "pagado": 15982500,
+   "pagado": 21982500,
    "cobrado": 30713501,
-   "neto": 14731001,
+   "neto": 8731001,
    "socios": 10,
-   "operaciones": 21
+   "operaciones": 22
   },
   "9961274": {
    "pagado": 23617547,
