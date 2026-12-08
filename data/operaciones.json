@@ -8189,6 +8189,19 @@
    "profit": -447558,
    "usuario": "Richard The III",
    "jugador": "Sadick"
+  },
+  {
+   "user": 9961358,
+   "player": 1462,
+   "cost": 1684000,
+   "date_in": 1792731836,
+   "how_in": "market",
+   "date_out": 1796680939,
+   "revenue": 3508700,
+   "how_out": "transfer",
+   "profit": 1824700,
+   "usuario": "REAL PANCH FC",
+   "jugador": "Moi Gómez"
   }
  ],
  "abiertas": [
@@ -9335,17 +9348,6 @@
    "jugador": "Ochoa",
    "valor_hoy": 150000,
    "latente": 0
-  },
-  {
-   "user": 9961358,
-   "player": 1462,
-   "cost": 1684000,
-   "date_in": 1792731836,
-   "how_in": "market",
-   "usuario": "REAL PANCH FC",
-   "jugador": "Moi Gómez",
-   "valor_hoy": 3260000,
-   "latente": 1576000
   },
   {
    "user": 9961274,
