@@ -8293,6 +8293,19 @@
    "profit": 628000,
    "usuario": "GONALTICOS",
    "jugador": "Buchanan"
+  },
+  {
+   "user": 11369052,
+   "player": 41940,
+   "cost": 695000,
+   "date_in": 1792908267,
+   "how_in": "market",
+   "date_out": 1796798684,
+   "revenue": 1263200,
+   "how_out": "transfer",
+   "profit": 568200,
+   "usuario": "GONALTICOS",
+   "jugador": "Tsitaishvili"
   }
  ],
  "abiertas": [
@@ -9472,17 +9485,6 @@
    "jugador": "Hugo Álvarez",
    "valor_hoy": 1040000,
    "latente": -282222
-  },
-  {
-   "user": 11369052,
-   "player": 41940,
-   "cost": 695000,
-   "date_in": 1792908267,
-   "how_in": "market",
-   "usuario": "GONALTICOS",
-   "jugador": "Tsitaishvili",
-   "valor_hoy": 1250000,
-   "latente": 555000
   },
   {
    "user": 9961274,
