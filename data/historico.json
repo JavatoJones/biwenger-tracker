@@ -51,15 +51,15 @@
     "patrimonio": 25000000
    },
    {
-    "id": 9962118,
-    "saldo": 13950000,
-    "valor_equipo": 11050000,
-    "patrimonio": 25000000
-   },
-   {
     "id": 12809840,
     "saldo": 13930000,
     "valor_equipo": 11070000,
+    "patrimonio": 25000000
+   },
+   {
+    "id": 9962118,
+    "saldo": 13950000,
+    "valor_equipo": 11050000,
     "patrimonio": 25000000
    },
    {
@@ -134,16 +134,16 @@
     "patrimonio": 23508496
    },
    {
-    "id": 9962118,
-    "saldo": 9840000,
-    "valor_equipo": 14930000,
-    "patrimonio": 24770000
-   },
-   {
     "id": 12809840,
     "saldo": 13930000,
     "valor_equipo": 11240000,
     "patrimonio": 25170000
+   },
+   {
+    "id": 9962118,
+    "saldo": 9840000,
+    "valor_equipo": 14930000,
+    "patrimonio": 24770000
    },
    {
     "id": 9962213,
@@ -217,16 +217,16 @@
     "patrimonio": 23648496
    },
    {
-    "id": 9962118,
-    "saldo": 1059514,
-    "valor_equipo": 21360000,
-    "patrimonio": 22419514
-   },
-   {
     "id": 12809840,
     "saldo": 10240001,
     "valor_equipo": 14290000,
     "patrimonio": 24530001
+   },
+   {
+    "id": 9962118,
+    "saldo": 1059514,
+    "valor_equipo": 21360000,
+    "patrimonio": 22419514
    },
    {
     "id": 9962213,
@@ -300,16 +300,16 @@
     "patrimonio": 23925996
    },
    {
-    "id": 9962118,
-    "saldo": 1059514,
-    "valor_equipo": 21800000,
-    "patrimonio": 22859514
-   },
-   {
     "id": 12809840,
     "saldo": 10240001,
     "valor_equipo": 14480000,
     "patrimonio": 24720001
+   },
+   {
+    "id": 9962118,
+    "saldo": 1059514,
+    "valor_equipo": 21800000,
+    "patrimonio": 22859514
    },
    {
     "id": 9962213,
@@ -383,16 +383,16 @@
     "patrimonio": 24065996
    },
    {
-    "id": 9962118,
-    "saldo": 1059514,
-    "valor_equipo": 22130000,
-    "patrimonio": 23189514
-   },
-   {
     "id": 12809840,
     "saldo": 10240001,
     "valor_equipo": 14670000,
     "patrimonio": 24910001
+   },
+   {
+    "id": 9962118,
+    "saldo": 1059514,
+    "valor_equipo": 22130000,
+    "patrimonio": 23189514
    },
    {
     "id": 9962213,
@@ -466,16 +466,16 @@
     "patrimonio": 24133606
    },
    {
-    "id": 9962118,
-    "saldo": 1059514,
-    "valor_equipo": 22500000,
-    "patrimonio": 23559514
-   },
-   {
     "id": 12809840,
     "saldo": 10240001,
     "valor_equipo": 14930000,
     "patrimonio": 25170001
+   },
+   {
+    "id": 9962118,
+    "saldo": 1059514,
+    "valor_equipo": 22500000,
+    "patrimonio": 23559514
    },
    {
     "id": 9962213,
@@ -549,16 +549,16 @@
     "patrimonio": 24182506
    },
    {
-    "id": 9962118,
-    "saldo": 1059514,
-    "valor_equipo": 22840000,
-    "patrimonio": 23899514
-   },
-   {
     "id": 12809840,
     "saldo": 2088013,
     "valor_equipo": 22270000,
     "patrimonio": 24358013
+   },
+   {
+    "id": 9962118,
+    "saldo": 1059514,
+    "valor_equipo": 22840000,
+    "patrimonio": 23899514
    },
    {
     "id": 9962213,
@@ -632,16 +632,16 @@
     "patrimonio": 24442506
    },
    {
-    "id": 9962118,
-    "saldo": 1675014,
-    "valor_equipo": 22510000,
-    "patrimonio": 24185014
-   },
-   {
     "id": 12809840,
     "saldo": 2239313,
     "valor_equipo": 22450000,
     "patrimonio": 24689313
+   },
+   {
+    "id": 9962118,
+    "saldo": 1675014,
+    "valor_equipo": 22510000,
+    "patrimonio": 24185014
    },
    {
     "id": 9962213,
@@ -715,16 +715,16 @@
     "patrimonio": 24692506
    },
    {
-    "id": 9962118,
-    "saldo": 1675014,
-    "valor_equipo": 22700000,
-    "patrimonio": 24375014
-   },
-   {
     "id": 12809840,
     "saldo": 2239313,
     "valor_equipo": 22650000,
     "patrimonio": 24889313
+   },
+   {
+    "id": 9962118,
+    "saldo": 1675014,
+    "valor_equipo": 22700000,
+    "patrimonio": 24375014
    },
    {
     "id": 9962213,
@@ -798,16 +798,16 @@
     "patrimonio": 24972506
    },
    {
-    "id": 9962118,
-    "saldo": 1675014,
-    "valor_equipo": 22870000,
-    "patrimonio": 24545014
-   },
-   {
     "id": 12809840,
     "saldo": 2239313,
     "valor_equipo": 22830000,
     "patrimonio": 25069313
+   },
+   {
+    "id": 9962118,
+    "saldo": 1675014,
+    "valor_equipo": 22870000,
+    "patrimonio": 24545014
    },
    {
     "id": 9962213,
@@ -845,12 +845,6 @@
     "patrimonio": 28663211
    },
    {
-    "id": 14237999,
-    "saldo": 5040000,
-    "valor_equipo": 14960000,
-    "patrimonio": 20000000
-   },
-   {
     "id": 11403718,
     "saldo": -13047000,
     "valor_equipo": 37620000,
@@ -861,6 +855,12 @@
     "saldo": -1428500,
     "valor_equipo": 27230000,
     "patrimonio": 25801500
+   },
+   {
+    "id": 14237999,
+    "saldo": 5040000,
+    "valor_equipo": 14960000,
+    "patrimonio": 20000000
    },
    {
     "id": 9961690,
@@ -887,16 +887,16 @@
     "patrimonio": 25332506
    },
    {
-    "id": 9962118,
-    "saldo": 1675014,
-    "valor_equipo": 23080000,
-    "patrimonio": 24755014
-   },
-   {
     "id": 12809840,
     "saldo": 2239313,
     "valor_equipo": 23030000,
     "patrimonio": 25269313
+   },
+   {
+    "id": 9962118,
+    "saldo": 1675014,
+    "valor_equipo": 23080000,
+    "patrimonio": 24755014
    },
    {
     "id": 9962213,
@@ -934,12 +934,6 @@
     "patrimonio": 29223211
    },
    {
-    "id": 14237999,
-    "saldo": 8266491,
-    "valor_equipo": 16160000,
-    "patrimonio": 24426491
-   },
-   {
     "id": 11403718,
     "saldo": -12064600,
     "valor_equipo": 36780000,
@@ -950,6 +944,12 @@
     "saldo": -460500,
     "valor_equipo": 27250000,
     "patrimonio": 26789500
+   },
+   {
+    "id": 14237999,
+    "saldo": 8266491,
+    "valor_equipo": 16160000,
+    "patrimonio": 24426491
    },
    {
     "id": 9961690,
@@ -976,16 +976,16 @@
     "patrimonio": 25692506
    },
    {
-    "id": 9962118,
-    "saldo": 1675014,
-    "valor_equipo": 23250000,
-    "patrimonio": 24925014
-   },
-   {
     "id": 12809840,
     "saldo": 2239313,
     "valor_equipo": 23200000,
     "patrimonio": 25439313
+   },
+   {
+    "id": 9962118,
+    "saldo": 1675014,
+    "valor_equipo": 23250000,
+    "patrimonio": 24925014
    },
    {
     "id": 9962213,
@@ -1023,12 +1023,6 @@
     "patrimonio": 29783211
    },
    {
-    "id": 14237999,
-    "saldo": 2260085,
-    "valor_equipo": 21660000,
-    "patrimonio": 23920085
-   },
-   {
     "id": 11403718,
     "saldo": -5186800,
     "valor_equipo": 30260000,
@@ -1039,6 +1033,12 @@
     "saldo": -6580500,
     "valor_equipo": 33370000,
     "patrimonio": 26789500
+   },
+   {
+    "id": 14237999,
+    "saldo": 2260085,
+    "valor_equipo": 21660000,
+    "patrimonio": 23920085
    },
    {
     "id": 9961690,
@@ -1065,16 +1065,16 @@
     "patrimonio": 26042506
    },
    {
-    "id": 9962118,
-    "saldo": 1675014,
-    "valor_equipo": 23370000,
-    "patrimonio": 25045014
-   },
-   {
     "id": 12809840,
     "saldo": 2767613,
     "valor_equipo": 22870000,
     "patrimonio": 25637613
+   },
+   {
+    "id": 9962118,
+    "saldo": 1675014,
+    "valor_equipo": 23370000,
+    "patrimonio": 25045014
    },
    {
     "id": 9962213,
@@ -1112,12 +1112,6 @@
     "patrimonio": 30824211
    },
    {
-    "id": 14237999,
-    "saldo": 2405585,
-    "valor_equipo": 21900000,
-    "patrimonio": 24305585
-   },
-   {
     "id": 11403718,
     "saldo": -1065200,
     "valor_equipo": 26500000,
@@ -1128,6 +1122,12 @@
     "saldo": -5902800,
     "valor_equipo": 33230000,
     "patrimonio": 27327200
+   },
+   {
+    "id": 14237999,
+    "saldo": 2405585,
+    "valor_equipo": 21900000,
+    "patrimonio": 24305585
    },
    {
     "id": 9961690,
@@ -1154,16 +1154,16 @@
     "patrimonio": 26591506
    },
    {
-    "id": 9962118,
-    "saldo": 138058,
-    "valor_equipo": 24840000,
-    "patrimonio": 24978058
-   },
-   {
     "id": 12809840,
     "saldo": 2767613,
     "valor_equipo": 23040000,
     "patrimonio": 25807613
+   },
+   {
+    "id": 9962118,
+    "saldo": 138058,
+    "valor_equipo": 24840000,
+    "patrimonio": 24978058
    },
    {
     "id": 9962213,
@@ -1201,12 +1201,6 @@
     "patrimonio": 31274211
    },
    {
-    "id": 14237999,
-    "saldo": 141120,
-    "valor_equipo": 23750000,
-    "patrimonio": 23891120
-   },
-   {
     "id": 11403718,
     "saldo": 846300,
     "valor_equipo": 23470000,
@@ -1217,6 +1211,12 @@
     "saldo": 31300,
     "valor_equipo": 27840000,
     "patrimonio": 27871300
+   },
+   {
+    "id": 14237999,
+    "saldo": 141120,
+    "valor_equipo": 23750000,
+    "patrimonio": 23891120
    },
    {
     "id": 9961690,
@@ -1243,16 +1243,16 @@
     "patrimonio": 26973806
    },
    {
-    "id": 9962118,
-    "saldo": 138058,
-    "valor_equipo": 24910000,
-    "patrimonio": 25048058
-   },
-   {
     "id": 12809840,
     "saldo": 2767613,
     "valor_equipo": 23130000,
     "patrimonio": 25897613
+   },
+   {
+    "id": 9962118,
+    "saldo": 138058,
+    "valor_equipo": 24910000,
+    "patrimonio": 25048058
    },
    {
     "id": 9962213,
@@ -1290,12 +1290,6 @@
     "patrimonio": 30914712
    },
    {
-    "id": 14237999,
-    "saldo": 1959120,
-    "valor_equipo": 22300000,
-    "patrimonio": 24259120
-   },
-   {
     "id": 11403718,
     "saldo": -221200,
     "valor_equipo": 25260000,
@@ -1306,6 +1300,12 @@
     "saldo": -2658700,
     "valor_equipo": 30570000,
     "patrimonio": 27911300
+   },
+   {
+    "id": 14237999,
+    "saldo": 1959120,
+    "valor_equipo": 22300000,
+    "patrimonio": 24259120
    },
    {
     "id": 9961690,
@@ -1332,16 +1332,16 @@
     "patrimonio": 26973806
    },
    {
-    "id": 9962118,
-    "saldo": 138058,
-    "valor_equipo": 24780000,
-    "patrimonio": 24918058
-   },
-   {
     "id": 12809840,
     "saldo": 2767613,
     "valor_equipo": 23050000,
     "patrimonio": 25817613
+   },
+   {
+    "id": 9962118,
+    "saldo": 138058,
+    "valor_equipo": 24780000,
+    "patrimonio": 24918058
    },
    {
     "id": 9962213,
@@ -1379,12 +1379,6 @@
     "patrimonio": 31329712
    },
    {
-    "id": 14237999,
-    "saldo": 1959120,
-    "valor_equipo": 22580000,
-    "patrimonio": 24539120
-   },
-   {
     "id": 11403718,
     "saldo": 4298800,
     "valor_equipo": 25420000,
@@ -1395,6 +1389,12 @@
     "saldo": -1156700,
     "valor_equipo": 29110000,
     "patrimonio": 27953300
+   },
+   {
+    "id": 14237999,
+    "saldo": 1959120,
+    "valor_equipo": 22580000,
+    "patrimonio": 24539120
    },
    {
     "id": 9961690,
@@ -1421,16 +1421,16 @@
     "patrimonio": 27063806
    },
    {
-    "id": 9962118,
-    "saldo": 138058,
-    "valor_equipo": 24830000,
-    "patrimonio": 24968058
-   },
-   {
     "id": 12809840,
     "saldo": 2767613,
     "valor_equipo": 22780000,
     "patrimonio": 25547613
+   },
+   {
+    "id": 9962118,
+    "saldo": 138058,
+    "valor_equipo": 24830000,
+    "patrimonio": 24968058
    },
    {
     "id": 9962213,
@@ -1468,12 +1468,6 @@
     "patrimonio": 31846812
    },
    {
-    "id": 14237999,
-    "saldo": 1959120,
-    "valor_equipo": 22810000,
-    "patrimonio": 24769120
-   },
-   {
     "id": 11403718,
     "saldo": -1799300,
     "valor_equipo": 31610000,
@@ -1484,6 +1478,12 @@
     "saldo": -1156700,
     "valor_equipo": 29260000,
     "patrimonio": 28103300
+   },
+   {
+    "id": 14237999,
+    "saldo": 1959120,
+    "valor_equipo": 22810000,
+    "patrimonio": 24769120
    },
    {
     "id": 9961690,
@@ -1510,16 +1510,16 @@
     "patrimonio": 27063806
    },
    {
-    "id": 9962118,
-    "saldo": 138058,
-    "valor_equipo": 24790000,
-    "patrimonio": 24928058
-   },
-   {
     "id": 12809840,
     "saldo": 2767613,
     "valor_equipo": 22540000,
     "patrimonio": 25307613
+   },
+   {
+    "id": 9962118,
+    "saldo": 138058,
+    "valor_equipo": 24790000,
+    "patrimonio": 24928058
    },
    {
     "id": 9962213,
@@ -1557,12 +1557,6 @@
     "patrimonio": 32418712
    },
    {
-    "id": 14237999,
-    "saldo": 1959120,
-    "valor_equipo": 22940000,
-    "patrimonio": 24899120
-   },
-   {
     "id": 11403718,
     "saldo": -1799300,
     "valor_equipo": 32050000,
@@ -1573,6 +1567,12 @@
     "saldo": -5300,
     "valor_equipo": 28240000,
     "patrimonio": 28234700
+   },
+   {
+    "id": 14237999,
+    "saldo": 1959120,
+    "valor_equipo": 22940000,
+    "patrimonio": 24899120
    },
    {
     "id": 9961690,
@@ -1599,16 +1599,16 @@
     "patrimonio": 27153806
    },
    {
-    "id": 9962118,
-    "saldo": 138058,
-    "valor_equipo": 24760000,
-    "patrimonio": 24898058
-   },
-   {
     "id": 12809840,
     "saldo": 2767613,
     "valor_equipo": 22400000,
     "patrimonio": 25167613
+   },
+   {
+    "id": 9962118,
+    "saldo": 138058,
+    "valor_equipo": 24760000,
+    "patrimonio": 24898058
    },
    {
     "id": 9962213,
@@ -1646,12 +1646,6 @@
     "patrimonio": 34748112
    },
    {
-    "id": 14237999,
-    "saldo": 583459,
-    "valor_equipo": 25000000,
-    "patrimonio": 25583459
-   },
-   {
     "id": 11403718,
     "saldo": 1203000,
     "valor_equipo": 30500000,
@@ -1662,6 +1656,12 @@
     "saldo": 470395,
     "valor_equipo": 28350000,
     "patrimonio": 28820395
+   },
+   {
+    "id": 14237999,
+    "saldo": 583459,
+    "valor_equipo": 25000000,
+    "patrimonio": 25583459
    },
    {
     "id": 9961690,
@@ -1688,16 +1688,16 @@
     "patrimonio": 27988806
    },
    {
-    "id": 9962118,
-    "saldo": 1733058,
-    "valor_equipo": 24750000,
-    "patrimonio": 26483058
-   },
-   {
     "id": 12809840,
     "saldo": 3652613,
     "valor_equipo": 22370000,
     "patrimonio": 26022613
+   },
+   {
+    "id": 9962118,
+    "saldo": 1733058,
+    "valor_equipo": 24750000,
+    "patrimonio": 26483058
    },
    {
     "id": 9962213,
@@ -1735,12 +1735,6 @@
     "patrimonio": 35335312
    },
    {
-    "id": 14237999,
-    "saldo": 583459,
-    "valor_equipo": 25120000,
-    "patrimonio": 25703459
-   },
-   {
     "id": 11403718,
     "saldo": 7005100,
     "valor_equipo": 25150000,
@@ -1751,6 +1745,12 @@
     "saldo": 3785195,
     "valor_equipo": 25020000,
     "patrimonio": 28805195
+   },
+   {
+    "id": 14237999,
+    "saldo": 583459,
+    "valor_equipo": 25120000,
+    "patrimonio": 25703459
    },
    {
     "id": 9961690,
@@ -1777,16 +1777,16 @@
     "patrimonio": 27968806
    },
    {
-    "id": 9962118,
-    "saldo": 1733058,
-    "valor_equipo": 24640000,
-    "patrimonio": 26373058
-   },
-   {
     "id": 12809840,
     "saldo": 3652613,
     "valor_equipo": 22150000,
     "patrimonio": 25802613
+   },
+   {
+    "id": 9962118,
+    "saldo": 1733058,
+    "valor_equipo": 24640000,
+    "patrimonio": 26373058
    },
    {
     "id": 9962213,
@@ -1824,12 +1824,6 @@
     "patrimonio": 36115312
    },
    {
-    "id": 14237999,
-    "saldo": 583459,
-    "valor_equipo": 25340000,
-    "patrimonio": 25923459
-   },
-   {
     "id": 11403718,
     "saldo": 7005100,
     "valor_equipo": 25480000,
@@ -1840,6 +1834,12 @@
     "saldo": 3635195,
     "valor_equipo": 25110000,
     "patrimonio": 28745195
+   },
+   {
+    "id": 14237999,
+    "saldo": 583459,
+    "valor_equipo": 25340000,
+    "patrimonio": 25923459
    },
    {
     "id": 9961690,
@@ -1866,16 +1866,16 @@
     "patrimonio": 27998806
    },
    {
-    "id": 9962118,
-    "saldo": 1733058,
-    "valor_equipo": 24710000,
-    "patrimonio": 26443058
-   },
-   {
     "id": 12809840,
     "saldo": 3652613,
     "valor_equipo": 22050000,
     "patrimonio": 25702613
+   },
+   {
+    "id": 9962118,
+    "saldo": 1733058,
+    "valor_equipo": 24710000,
+    "patrimonio": 26443058
    },
    {
     "id": 9962213,
@@ -1913,12 +1913,6 @@
     "patrimonio": 36943912
    },
    {
-    "id": 14237999,
-    "saldo": 1872759,
-    "valor_equipo": 24290000,
-    "patrimonio": 26162759
-   },
-   {
     "id": 11403718,
     "saldo": 4405100,
     "valor_equipo": 26390000,
@@ -1929,6 +1923,12 @@
     "saldo": 6235195,
     "valor_equipo": 24640000,
     "patrimonio": 30875195
+   },
+   {
+    "id": 14237999,
+    "saldo": 1872759,
+    "valor_equipo": 24290000,
+    "patrimonio": 26162759
    },
    {
     "id": 9961690,
@@ -1955,16 +1955,16 @@
     "patrimonio": 27868806
    },
    {
-    "id": 9962118,
-    "saldo": 1733058,
-    "valor_equipo": 24680000,
-    "patrimonio": 26413058
-   },
-   {
     "id": 12809840,
     "saldo": 3652613,
     "valor_equipo": 22050000,
     "patrimonio": 25702613
+   },
+   {
+    "id": 9962118,
+    "saldo": 1733058,
+    "valor_equipo": 24680000,
+    "patrimonio": 26413058
    },
    {
     "id": 9962213,
@@ -2002,12 +2002,6 @@
     "patrimonio": 37596895
    },
    {
-    "id": 14237999,
-    "saldo": 1872759,
-    "valor_equipo": 24580000,
-    "patrimonio": 26452759
-   },
-   {
     "id": 11403718,
     "saldo": 5940900,
     "valor_equipo": 25190000,
@@ -2018,6 +2012,12 @@
     "saldo": -4438805,
     "valor_equipo": 35270000,
     "patrimonio": 30831195
+   },
+   {
+    "id": 14237999,
+    "saldo": 1872759,
+    "valor_equipo": 24580000,
+    "patrimonio": 26452759
    },
    {
     "id": 9961690,
@@ -2044,16 +2044,16 @@
     "patrimonio": 27755196
    },
    {
-    "id": 9962118,
-    "saldo": 1733058,
-    "valor_equipo": 24650000,
-    "patrimonio": 26383058
-   },
-   {
     "id": 12809840,
     "saldo": -5014053,
     "valor_equipo": 30130000,
     "patrimonio": 25115947
+   },
+   {
+    "id": 9962118,
+    "saldo": 1733058,
+    "valor_equipo": 24650000,
+    "patrimonio": 26383058
    },
    {
     "id": 9962213,
@@ -2091,12 +2091,6 @@
     "patrimonio": 40222495
    },
    {
-    "id": 14237999,
-    "saldo": 3932759,
-    "valor_equipo": 24940000,
-    "patrimonio": 28872759
-   },
-   {
     "id": 11403718,
     "saldo": 2125900,
     "valor_equipo": 30990000,
@@ -2107,6 +2101,12 @@
     "saldo": 533095,
     "valor_equipo": 32920000,
     "patrimonio": 33453095
+   },
+   {
+    "id": 14237999,
+    "saldo": 3932759,
+    "valor_equipo": 24940000,
+    "patrimonio": 28872759
    },
    {
     "id": 9961690,
@@ -2133,16 +2133,16 @@
     "patrimonio": 28717396
    },
    {
-    "id": 9962118,
-    "saldo": 3118058,
-    "valor_equipo": 24660000,
-    "patrimonio": 27778058
-   },
-   {
     "id": 12809840,
     "saldo": -1003353,
     "valor_equipo": 28140000,
     "patrimonio": 27136647
+   },
+   {
+    "id": 9962118,
+    "saldo": 3118058,
+    "valor_equipo": 24660000,
+    "patrimonio": 27778058
    },
    {
     "id": 9962213,
@@ -2180,12 +2180,6 @@
     "patrimonio": 40095496
    },
    {
-    "id": 14237999,
-    "saldo": 1301501,
-    "valor_equipo": 27090000,
-    "patrimonio": 28391501
-   },
-   {
     "id": 11403718,
     "saldo": -3943100,
     "valor_equipo": 37480000,
@@ -2196,6 +2190,12 @@
     "saldo": 8092,
     "valor_equipo": 33410000,
     "patrimonio": 33418092
+   },
+   {
+    "id": 14237999,
+    "saldo": 1301501,
+    "valor_equipo": 27090000,
+    "patrimonio": 28391501
    },
    {
     "id": 9961690,
@@ -2222,16 +2222,16 @@
     "patrimonio": 28557396
    },
    {
-    "id": 9962118,
-    "saldo": 3118058,
-    "valor_equipo": 24640000,
-    "patrimonio": 27758058
-   },
-   {
     "id": 12809840,
     "saldo": -860053,
     "valor_equipo": 28340000,
     "patrimonio": 27479947
+   },
+   {
+    "id": 9962118,
+    "saldo": 3118058,
+    "valor_equipo": 24640000,
+    "patrimonio": 27758058
    },
    {
     "id": 9962213,
@@ -2269,12 +2269,6 @@
     "patrimonio": 40770296
    },
    {
-    "id": 14237999,
-    "saldo": 1467401,
-    "valor_equipo": 27260000,
-    "patrimonio": 28727401
-   },
-   {
     "id": 11403718,
     "saldo": 237900,
     "valor_equipo": 33830000,
@@ -2285,6 +2279,12 @@
     "saldo": 8092,
     "valor_equipo": 33640000,
     "patrimonio": 33648092
+   },
+   {
+    "id": 14237999,
+    "saldo": 1467401,
+    "valor_equipo": 27260000,
+    "patrimonio": 28727401
    },
    {
     "id": 9961690,
@@ -2311,16 +2311,16 @@
     "patrimonio": 28557396
    },
    {
-    "id": 9962118,
-    "saldo": 3118058,
-    "valor_equipo": 24630000,
-    "patrimonio": 27748058
-   },
-   {
     "id": 12809840,
     "saldo": -860053,
     "valor_equipo": 28780000,
     "patrimonio": 27919947
+   },
+   {
+    "id": 9962118,
+    "saldo": 3118058,
+    "valor_equipo": 24630000,
+    "patrimonio": 27748058
    },
    {
     "id": 9962213,
@@ -2358,12 +2358,6 @@
     "patrimonio": 45737843
    },
    {
-    "id": 14237999,
-    "saldo": 379537,
-    "valor_equipo": 28560000,
-    "patrimonio": 28939537
-   },
-   {
     "id": 11403718,
     "saldo": 387900,
     "valor_equipo": 34480000,
@@ -2374,6 +2368,12 @@
     "saldo": 708092,
     "valor_equipo": 33690000,
     "patrimonio": 34398092
+   },
+   {
+    "id": 14237999,
+    "saldo": 379537,
+    "valor_equipo": 28560000,
+    "patrimonio": 28939537
    },
    {
     "id": 9961690,
@@ -2400,16 +2400,16 @@
     "patrimonio": 29002396
    },
    {
-    "id": 9962118,
-    "saldo": 3293058,
-    "valor_equipo": 24580000,
-    "patrimonio": 27873058
-   },
-   {
     "id": 12809840,
     "saldo": 1520992,
     "valor_equipo": 28760000,
     "patrimonio": 30280992
+   },
+   {
+    "id": 9962118,
+    "saldo": 3293058,
+    "valor_equipo": 24580000,
+    "patrimonio": 27873058
    },
    {
     "id": 9962213,
@@ -2447,12 +2447,6 @@
     "patrimonio": 46175843
    },
    {
-    "id": 14237999,
-    "saldo": 379537,
-    "valor_equipo": 28910000,
-    "patrimonio": 29289537
-   },
-   {
     "id": 11403718,
     "saldo": 6539700,
     "valor_equipo": 29160000,
@@ -2463,6 +2457,12 @@
     "saldo": 708092,
     "valor_equipo": 33800000,
     "patrimonio": 34508092
+   },
+   {
+    "id": 14237999,
+    "saldo": 379537,
+    "valor_equipo": 28910000,
+    "patrimonio": 29289537
    },
    {
     "id": 9961690,
@@ -2489,16 +2489,16 @@
     "patrimonio": 29002396
    },
    {
-    "id": 9962118,
-    "saldo": 3293058,
-    "valor_equipo": 24500000,
-    "patrimonio": 27793058
-   },
-   {
     "id": 12809840,
     "saldo": 1520992,
     "valor_equipo": 29190000,
     "patrimonio": 30710992
+   },
+   {
+    "id": 9962118,
+    "saldo": 3293058,
+    "valor_equipo": 24500000,
+    "patrimonio": 27793058
    },
    {
     "id": 9962213,
@@ -2536,12 +2536,6 @@
     "patrimonio": 48895842
    },
    {
-    "id": 14237999,
-    "saldo": -2517986,
-    "valor_equipo": 32200000,
-    "patrimonio": 29682014
-   },
-   {
     "id": 11403718,
     "saldo": 6539700,
     "valor_equipo": 29750000,
@@ -2552,6 +2546,12 @@
     "saldo": -2942308,
     "valor_equipo": 37510000,
     "patrimonio": 34567692
+   },
+   {
+    "id": 14237999,
+    "saldo": -2517986,
+    "valor_equipo": 32200000,
+    "patrimonio": 29682014
    },
    {
     "id": 9961690,
@@ -2578,16 +2578,16 @@
     "patrimonio": 29032396
    },
    {
-    "id": 9962118,
-    "saldo": 3293058,
-    "valor_equipo": 24630000,
-    "patrimonio": 27923058
-   },
-   {
     "id": 12809840,
     "saldo": 1520992,
     "valor_equipo": 29680000,
     "patrimonio": 31200992
+   },
+   {
+    "id": 9962118,
+    "saldo": 3293058,
+    "valor_equipo": 24630000,
+    "patrimonio": 27923058
    },
    {
     "id": 9962213,
@@ -2625,12 +2625,6 @@
     "patrimonio": 49495842
    },
    {
-    "id": 14237999,
-    "saldo": -2517986,
-    "valor_equipo": 32680000,
-    "patrimonio": 30162014
-   },
-   {
     "id": 11403718,
     "saldo": 6539700,
     "valor_equipo": 30220000,
@@ -2641,6 +2635,12 @@
     "saldo": -2942308,
     "valor_equipo": 37520000,
     "patrimonio": 34577692
+   },
+   {
+    "id": 14237999,
+    "saldo": -2517986,
+    "valor_equipo": 32680000,
+    "patrimonio": 30162014
    },
    {
     "id": 9961690,
@@ -2667,16 +2667,16 @@
     "patrimonio": 29036696
    },
    {
-    "id": 9962118,
-    "saldo": 3293058,
-    "valor_equipo": 24730000,
-    "patrimonio": 28023058
-   },
-   {
     "id": 12809840,
     "saldo": 1520992,
     "valor_equipo": 30040000,
     "patrimonio": 31560992
+   },
+   {
+    "id": 9962118,
+    "saldo": 3293058,
+    "valor_equipo": 24730000,
+    "patrimonio": 28023058
    },
    {
     "id": 9962213,
@@ -2714,12 +2714,6 @@
     "patrimonio": 52115841
    },
    {
-    "id": 14237999,
-    "saldo": 3495414,
-    "valor_equipo": 29910000,
-    "patrimonio": 33405414
-   },
-   {
     "id": 11403718,
     "saldo": 5792900,
     "valor_equipo": 32180000,
@@ -2730,6 +2724,12 @@
     "saldo": -467108,
     "valor_equipo": 36400000,
     "patrimonio": 35932892
+   },
+   {
+    "id": 14237999,
+    "saldo": 3495414,
+    "valor_equipo": 29910000,
+    "patrimonio": 33405414
    },
    {
     "id": 9961690,
@@ -2756,16 +2756,16 @@
     "patrimonio": 29946696
    },
    {
-    "id": 9962118,
-    "saldo": 4753058,
-    "valor_equipo": 24760000,
-    "patrimonio": 29513058
-   },
-   {
     "id": 12809840,
     "saldo": 2845992,
     "valor_equipo": 30300000,
     "patrimonio": 33145992
+   },
+   {
+    "id": 9962118,
+    "saldo": 4753058,
+    "valor_equipo": 24760000,
+    "patrimonio": 29513058
    },
    {
     "id": 9962213,
@@ -2803,12 +2803,6 @@
     "patrimonio": 52502241
    },
    {
-    "id": 14237999,
-    "saldo": 3495414,
-    "valor_equipo": 30550000,
-    "patrimonio": 34045414
-   },
-   {
     "id": 11403718,
     "saldo": 5792900,
     "valor_equipo": 32520000,
@@ -2819,6 +2813,12 @@
     "saldo": 41292,
     "valor_equipo": 36070000,
     "patrimonio": 36111292
+   },
+   {
+    "id": 14237999,
+    "saldo": 3495414,
+    "valor_equipo": 30550000,
+    "patrimonio": 34045414
    },
    {
     "id": 9961690,
@@ -2845,16 +2845,16 @@
     "patrimonio": 30106696
    },
    {
-    "id": 9962118,
-    "saldo": 4753058,
-    "valor_equipo": 24780000,
-    "patrimonio": 29533058
-   },
-   {
     "id": 12809840,
     "saldo": 2845992,
     "valor_equipo": 30500000,
     "patrimonio": 33345992
+   },
+   {
+    "id": 9962118,
+    "saldo": 4753058,
+    "valor_equipo": 24780000,
+    "patrimonio": 29533058
    },
    {
     "id": 9962213,
@@ -2892,12 +2892,6 @@
     "patrimonio": 52622241
    },
    {
-    "id": 14237999,
-    "saldo": 878745,
-    "valor_equipo": 33590000,
-    "patrimonio": 34468745
-   },
-   {
     "id": 11403718,
     "saldo": 5792900,
     "valor_equipo": 32760000,
@@ -2908,6 +2902,12 @@
     "saldo": 121792,
     "valor_equipo": 35480000,
     "patrimonio": 35601792
+   },
+   {
+    "id": 14237999,
+    "saldo": 878745,
+    "valor_equipo": 33590000,
+    "patrimonio": 34468745
    },
    {
     "id": 9961690,
@@ -2934,16 +2934,16 @@
     "patrimonio": 30343496
    },
    {
-    "id": 9962118,
-    "saldo": 392327,
-    "valor_equipo": 28350000,
-    "patrimonio": 28742327
-   },
-   {
     "id": 12809840,
     "saldo": 2845992,
     "valor_equipo": 30690000,
     "patrimonio": 33535992
+   },
+   {
+    "id": 9962118,
+    "saldo": 392327,
+    "valor_equipo": 28350000,
+    "patrimonio": 28742327
    },
    {
     "id": 9962213,
@@ -2981,12 +2981,6 @@
     "patrimonio": 53172241
    },
    {
-    "id": 14237999,
-    "saldo": 1378745,
-    "valor_equipo": 34090000,
-    "patrimonio": 35468745
-   },
-   {
     "id": 11403718,
     "saldo": 8394800,
     "valor_equipo": 30810000,
@@ -2997,6 +2991,12 @@
     "saldo": 621792,
     "valor_equipo": 35620000,
     "patrimonio": 36241792
+   },
+   {
+    "id": 14237999,
+    "saldo": 1378745,
+    "valor_equipo": 34090000,
+    "patrimonio": 35468745
    },
    {
     "id": 9961690,
@@ -3023,16 +3023,16 @@
     "patrimonio": 30943496
    },
    {
-    "id": 9962118,
-    "saldo": 1067327,
-    "valor_equipo": 28430000,
-    "patrimonio": 29497327
-   },
-   {
     "id": 12809840,
     "saldo": 3345992,
     "valor_equipo": 30790000,
     "patrimonio": 34135992
+   },
+   {
+    "id": 9962118,
+    "saldo": 1067327,
+    "valor_equipo": 28430000,
+    "patrimonio": 29497327
    },
    {
     "id": 9962213,
@@ -3070,12 +3070,6 @@
     "patrimonio": 53235242
    },
    {
-    "id": 14237999,
-    "saldo": 3906745,
-    "valor_equipo": 32110000,
-    "patrimonio": 36016745
-   },
-   {
     "id": 11403718,
     "saldo": -3275200,
     "valor_equipo": 41830000,
@@ -3086,6 +3080,12 @@
     "saldo": -18114208,
     "valor_equipo": 48520000,
     "patrimonio": 30405792
+   },
+   {
+    "id": 14237999,
+    "saldo": 3906745,
+    "valor_equipo": 32110000,
+    "patrimonio": 36016745
    },
    {
     "id": 9961690,
@@ -3112,16 +3112,16 @@
     "patrimonio": 31093496
    },
    {
-    "id": 9962118,
-    "saldo": 1067327,
-    "valor_equipo": 28510000,
-    "patrimonio": 29577327
-   },
-   {
     "id": 12809840,
     "saldo": 3345992,
     "valor_equipo": 30900000,
     "patrimonio": 34245992
+   },
+   {
+    "id": 9962118,
+    "saldo": 1067327,
+    "valor_equipo": 28510000,
+    "patrimonio": 29577327
    },
    {
     "id": 9962213,
@@ -3159,12 +3159,6 @@
     "patrimonio": 53335242
    },
    {
-    "id": 14237999,
-    "saldo": 3906745,
-    "valor_equipo": 32350000,
-    "patrimonio": 36256745
-   },
-   {
     "id": 11403718,
     "saldo": -2254900,
     "valor_equipo": 40980000,
@@ -3175,6 +3169,12 @@
     "saldo": -6114208,
     "valor_equipo": 38190000,
     "patrimonio": 32075792
+   },
+   {
+    "id": 14237999,
+    "saldo": 3906745,
+    "valor_equipo": 32350000,
+    "patrimonio": 36256745
    },
    {
     "id": 9961690,
@@ -3201,16 +3201,16 @@
     "patrimonio": 31183496
    },
    {
-    "id": 9962118,
-    "saldo": 1067327,
-    "valor_equipo": 28590000,
-    "patrimonio": 29657327
-   },
-   {
     "id": 12809840,
     "saldo": 3345992,
     "valor_equipo": 31040000,
     "patrimonio": 34385992
+   },
+   {
+    "id": 9962118,
+    "saldo": 1067327,
+    "valor_equipo": 28590000,
+    "patrimonio": 29657327
    },
    {
     "id": 9962213,
@@ -3248,12 +3248,6 @@
     "patrimonio": 53395242
    },
    {
-    "id": 14237999,
-    "saldo": -525842,
-    "valor_equipo": 35930000,
-    "patrimonio": 35404158
-   },
-   {
     "id": 11403718,
     "saldo": -5417900,
     "valor_equipo": 43760000,
@@ -3264,6 +3258,12 @@
     "saldo": -193308,
     "valor_equipo": 32690000,
     "patrimonio": 32496692
+   },
+   {
+    "id": 14237999,
+    "saldo": -525842,
+    "valor_equipo": 35930000,
+    "patrimonio": 35404158
    },
    {
     "id": 9961690,
@@ -3290,16 +3290,16 @@
     "patrimonio": 31123496
    },
    {
-    "id": 9962118,
-    "saldo": 1067327,
-    "valor_equipo": 28710000,
-    "patrimonio": 29777327
-   },
-   {
     "id": 12809840,
     "saldo": 3345992,
     "valor_equipo": 31030000,
     "patrimonio": 34375992
+   },
+   {
+    "id": 9962118,
+    "saldo": 1067327,
+    "valor_equipo": 28710000,
+    "patrimonio": 29777327
    },
    {
     "id": 9962213,
@@ -3337,12 +3337,6 @@
     "patrimonio": 54698942
    },
    {
-    "id": 14237999,
-    "saldo": 74158,
-    "valor_equipo": 36130000,
-    "patrimonio": 36204158
-   },
-   {
     "id": 11403718,
     "saldo": 3237500,
     "valor_equipo": 37200000,
@@ -3353,6 +3347,12 @@
     "saldo": 1326692,
     "valor_equipo": 33230000,
     "patrimonio": 34556692
+   },
+   {
+    "id": 14237999,
+    "saldo": 74158,
+    "valor_equipo": 36130000,
+    "patrimonio": 36204158
    },
    {
     "id": 9961690,
@@ -3379,16 +3379,16 @@
     "patrimonio": 32138496
    },
    {
-    "id": 9962118,
-    "saldo": 2692327,
-    "valor_equipo": 28880000,
-    "patrimonio": 31572327
-   },
-   {
     "id": 12809840,
     "saldo": 4580992,
     "valor_equipo": 30740000,
     "patrimonio": 35320992
+   },
+   {
+    "id": 9962118,
+    "saldo": 2692327,
+    "valor_equipo": 28880000,
+    "patrimonio": 31572327
    },
    {
     "id": 9962213,
@@ -3426,12 +3426,6 @@
     "patrimonio": 54711343
    },
    {
-    "id": 14237999,
-    "saldo": 74158,
-    "valor_equipo": 36370000,
-    "patrimonio": 36444158
-   },
-   {
     "id": 11403718,
     "saldo": 4678900,
     "valor_equipo": 36640000,
@@ -3442,6 +3436,12 @@
     "saldo": 535692,
     "valor_equipo": 34440000,
     "patrimonio": 34975692
+   },
+   {
+    "id": 14237999,
+    "saldo": 74158,
+    "valor_equipo": 36370000,
+    "patrimonio": 36444158
    },
    {
     "id": 9961690,
@@ -3468,16 +3468,16 @@
     "patrimonio": 31898496
    },
    {
-    "id": 9962118,
-    "saldo": -9107673,
-    "valor_equipo": 40320000,
-    "patrimonio": 31212327
-   },
-   {
     "id": 12809840,
     "saldo": 4580992,
     "valor_equipo": 30460000,
     "patrimonio": 35040992
+   },
+   {
+    "id": 9962118,
+    "saldo": -9107673,
+    "valor_equipo": 40320000,
+    "patrimonio": 31212327
    },
    {
     "id": 9962213,
@@ -3515,12 +3515,6 @@
     "patrimonio": 54121343
    },
    {
-    "id": 14237999,
-    "saldo": 74158,
-    "valor_equipo": 36670000,
-    "patrimonio": 36744158
-   },
-   {
     "id": 11403718,
     "saldo": 4203900,
     "valor_equipo": 37230000,
@@ -3531,6 +3525,12 @@
     "saldo": 560692,
     "valor_equipo": 34740000,
     "patrimonio": 35300692
+   },
+   {
+    "id": 14237999,
+    "saldo": 74158,
+    "valor_equipo": 36670000,
+    "patrimonio": 36744158
    },
    {
     "id": 9961690,
@@ -3557,16 +3557,16 @@
     "patrimonio": 31978496
    },
    {
-    "id": 9962118,
-    "saldo": -1312273,
-    "valor_equipo": 33250000,
-    "patrimonio": 31937727
-   },
-   {
     "id": 12809840,
     "saldo": 4580992,
     "valor_equipo": 30330000,
     "patrimonio": 34910992
+   },
+   {
+    "id": 9962118,
+    "saldo": -1312273,
+    "valor_equipo": 33250000,
+    "patrimonio": 31937727
    },
    {
     "id": 9962213,
@@ -3604,12 +3604,6 @@
     "patrimonio": 54201343
    },
    {
-    "id": 14237999,
-    "saldo": 248258,
-    "valor_equipo": 36390000,
-    "patrimonio": 36638258
-   },
-   {
     "id": 11403718,
     "saldo": 2853900,
     "valor_equipo": 38420000,
@@ -3620,6 +3614,12 @@
     "saldo": 560692,
     "valor_equipo": 35020000,
     "patrimonio": 35580692
+   },
+   {
+    "id": 14237999,
+    "saldo": 248258,
+    "valor_equipo": 36390000,
+    "patrimonio": 36638258
    },
    {
     "id": 9961690,
@@ -3646,16 +3646,16 @@
     "patrimonio": 32012096
    },
    {
-    "id": 9962118,
-    "saldo": 178494,
-    "valor_equipo": 31550000,
-    "patrimonio": 31728494
-   },
-   {
     "id": 12809840,
     "saldo": 4580992,
     "valor_equipo": 30230000,
     "patrimonio": 34810992
+   },
+   {
+    "id": 9962118,
+    "saldo": 178494,
+    "valor_equipo": 31550000,
+    "patrimonio": 31728494
    },
    {
     "id": 9962213,
@@ -3693,12 +3693,6 @@
     "patrimonio": 54231343
    },
    {
-    "id": 14237999,
-    "saldo": 52758,
-    "valor_equipo": 36420000,
-    "patrimonio": 36472758
-   },
-   {
     "id": 11403718,
     "saldo": 2853900,
     "valor_equipo": 38680000,
@@ -3709,6 +3703,12 @@
     "saldo": 873692,
     "valor_equipo": 34910000,
     "patrimonio": 35783692
+   },
+   {
+    "id": 14237999,
+    "saldo": 52758,
+    "valor_equipo": 36420000,
+    "patrimonio": 36472758
    },
    {
     "id": 9961690,
@@ -3735,16 +3735,16 @@
     "patrimonio": 31792096
    },
    {
-    "id": 9962118,
-    "saldo": 178494,
-    "valor_equipo": 31560000,
-    "patrimonio": 31738494
-   },
-   {
     "id": 12809840,
     "saldo": 4580992,
     "valor_equipo": 30080000,
     "patrimonio": 34660992
+   },
+   {
+    "id": 9962118,
+    "saldo": 178494,
+    "valor_equipo": 31560000,
+    "patrimonio": 31738494
    },
    {
     "id": 9962213,
@@ -3782,12 +3782,6 @@
     "patrimonio": 54451343
    },
    {
-    "id": 14237999,
-    "saldo": -3402797,
-    "valor_equipo": 39890000,
-    "patrimonio": 36487203
-   },
-   {
     "id": 11403718,
     "saldo": -3792100,
     "valor_equipo": 45480000,
@@ -3798,6 +3792,12 @@
     "saldo": 1039992,
     "valor_equipo": 35000000,
     "patrimonio": 36039992
+   },
+   {
+    "id": 14237999,
+    "saldo": -3402797,
+    "valor_equipo": 39890000,
+    "patrimonio": 36487203
    },
    {
     "id": 9961690,
@@ -3824,16 +3824,16 @@
     "patrimonio": 31782096
    },
    {
-    "id": 9962118,
-    "saldo": 178494,
-    "valor_equipo": 31700000,
-    "patrimonio": 31878494
-   },
-   {
     "id": 12809840,
     "saldo": 4580992,
     "valor_equipo": 29960000,
     "patrimonio": 34540992
+   },
+   {
+    "id": 9962118,
+    "saldo": 178494,
+    "valor_equipo": 31700000,
+    "patrimonio": 31878494
    },
    {
     "id": 9962213,
@@ -3871,12 +3871,6 @@
     "patrimonio": 54751343
    },
    {
-    "id": 14237999,
-    "saldo": 7121003,
-    "valor_equipo": 28990000,
-    "patrimonio": 36111003
-   },
-   {
     "id": 11403718,
     "saldo": -3792100,
     "valor_equipo": 45810000,
@@ -3887,6 +3881,12 @@
     "saldo": -460008,
     "valor_equipo": 36480000,
     "patrimonio": 36019992
+   },
+   {
+    "id": 14237999,
+    "saldo": 7121003,
+    "valor_equipo": 28990000,
+    "patrimonio": 36111003
    },
    {
     "id": 9961690,
@@ -3913,16 +3913,16 @@
     "patrimonio": 31660796
    },
    {
-    "id": 9962118,
-    "saldo": 178494,
-    "valor_equipo": 31780000,
-    "patrimonio": 31958494
-   },
-   {
     "id": 12809840,
     "saldo": 4580992,
     "valor_equipo": 29900000,
     "patrimonio": 34480992
+   },
+   {
+    "id": 9962118,
+    "saldo": 178494,
+    "valor_equipo": 31780000,
+    "patrimonio": 31958494
    },
    {
     "id": 9962213,
@@ -3960,12 +3960,6 @@
     "patrimonio": 57696343
    },
    {
-    "id": 14237999,
-    "saldo": 895704,
-    "valor_equipo": 36520000,
-    "patrimonio": 37415704
-   },
-   {
     "id": 11403718,
     "saldo": 3337901,
     "valor_equipo": 41040000,
@@ -3976,6 +3970,12 @@
     "saldo": 210792,
     "valor_equipo": 37190000,
     "patrimonio": 37400792
+   },
+   {
+    "id": 14237999,
+    "saldo": 895704,
+    "valor_equipo": 36520000,
+    "patrimonio": 37415704
    },
    {
     "id": 9961690,
@@ -4002,16 +4002,16 @@
     "patrimonio": 34310796
    },
    {
-    "id": 9962118,
-    "saldo": 1748494,
-    "valor_equipo": 31840000,
-    "patrimonio": 33588494
-   },
-   {
     "id": 12809840,
     "saldo": 6515992,
     "valor_equipo": 29980000,
     "patrimonio": 36495992
+   },
+   {
+    "id": 9962118,
+    "saldo": 1748494,
+    "valor_equipo": 31840000,
+    "patrimonio": 33588494
    },
    {
     "id": 9962213,
@@ -4049,12 +4049,6 @@
     "patrimonio": 57886343
    },
    {
-    "id": 14237999,
-    "saldo": 895704,
-    "valor_equipo": 36610000,
-    "patrimonio": 37505704
-   },
-   {
     "id": 11403718,
     "saldo": 3337901,
     "valor_equipo": 41230000,
@@ -4065,6 +4059,12 @@
     "saldo": 210792,
     "valor_equipo": 37300000,
     "patrimonio": 37510792
+   },
+   {
+    "id": 14237999,
+    "saldo": 895704,
+    "valor_equipo": 36610000,
+    "patrimonio": 37505704
    },
    {
     "id": 9961690,
@@ -4091,16 +4091,16 @@
     "patrimonio": 34390796
    },
    {
-    "id": 9962118,
-    "saldo": 1748494,
-    "valor_equipo": 31990000,
-    "patrimonio": 33738494
-   },
-   {
     "id": 12809840,
     "saldo": 6515992,
     "valor_equipo": 30110000,
     "patrimonio": 36625992
+   },
+   {
+    "id": 9962118,
+    "saldo": 1748494,
+    "valor_equipo": 31990000,
+    "patrimonio": 33738494
    },
    {
     "id": 9962213,
@@ -4138,12 +4138,6 @@
     "patrimonio": 57519344
    },
    {
-    "id": 14237999,
-    "saldo": 4794904,
-    "valor_equipo": 33090000,
-    "patrimonio": 37884904
-   },
-   {
     "id": 11403718,
     "saldo": -193099,
     "valor_equipo": 44500000,
@@ -4154,6 +4148,12 @@
     "saldo": 210792,
     "valor_equipo": 37650000,
     "patrimonio": 37860792
+   },
+   {
+    "id": 14237999,
+    "saldo": 4794904,
+    "valor_equipo": 33090000,
+    "patrimonio": 37884904
    },
    {
     "id": 9961690,
@@ -4180,16 +4180,16 @@
     "patrimonio": 34530796
    },
    {
-    "id": 9962118,
-    "saldo": 1748494,
-    "valor_equipo": 32230000,
-    "patrimonio": 33978494
-   },
-   {
     "id": 12809840,
     "saldo": 404881,
     "valor_equipo": 35780000,
     "patrimonio": 36184881
+   },
+   {
+    "id": 9962118,
+    "saldo": 1748494,
+    "valor_equipo": 32230000,
+    "patrimonio": 33978494
    },
    {
     "id": 9962213,
@@ -4227,12 +4227,6 @@
     "patrimonio": 59447944
    },
    {
-    "id": 14237999,
-    "saldo": 1166904,
-    "valor_equipo": 35220000,
-    "patrimonio": 36386904
-   },
-   {
     "id": 11403718,
     "saldo": 12701,
     "valor_equipo": 45370000,
@@ -4243,6 +4237,12 @@
     "saldo": 11592,
     "valor_equipo": 42890000,
     "patrimonio": 42901592
+   },
+   {
+    "id": 14237999,
+    "saldo": 1166904,
+    "valor_equipo": 35220000,
+    "patrimonio": 36386904
    },
    {
     "id": 9961690,
@@ -4269,16 +4269,16 @@
     "patrimonio": 35142396
    },
    {
-    "id": 9962118,
-    "saldo": 2683494,
-    "valor_equipo": 32360000,
-    "patrimonio": 35043494
-   },
-   {
     "id": 12809840,
     "saldo": 1289881,
     "valor_equipo": 35990000,
     "patrimonio": 37279881
+   },
+   {
+    "id": 9962118,
+    "saldo": 2683494,
+    "valor_equipo": 32360000,
+    "patrimonio": 35043494
    },
    {
     "id": 9962213,
@@ -4316,12 +4316,6 @@
     "patrimonio": 59704945
    },
    {
-    "id": 14237999,
-    "saldo": -4208307,
-    "valor_equipo": 40520000,
-    "patrimonio": 36311693
-   },
-   {
     "id": 11403718,
     "saldo": 12701,
     "valor_equipo": 45400000,
@@ -4332,6 +4326,12 @@
     "saldo": 11592,
     "valor_equipo": 43070000,
     "patrimonio": 43081592
+   },
+   {
+    "id": 14237999,
+    "saldo": -4208307,
+    "valor_equipo": 40520000,
+    "patrimonio": 36311693
    },
    {
     "id": 9961690,
@@ -4358,16 +4358,16 @@
     "patrimonio": 35142396
    },
    {
-    "id": 9962118,
-    "saldo": -3083172,
-    "valor_equipo": 37960000,
-    "patrimonio": 34876828
-   },
-   {
     "id": 12809840,
     "saldo": 1289881,
     "valor_equipo": 36110000,
     "patrimonio": 37399881
+   },
+   {
+    "id": 9962118,
+    "saldo": -3083172,
+    "valor_equipo": 37960000,
+    "patrimonio": 34876828
    },
    {
     "id": 9962213,
@@ -4405,12 +4405,6 @@
     "patrimonio": 59984945
    },
    {
-    "id": 14237999,
-    "saldo": -1698007,
-    "valor_equipo": 38590000,
-    "patrimonio": 36891993
-   },
-   {
     "id": 11403718,
     "saldo": 12701,
     "valor_equipo": 45690000,
@@ -4421,6 +4415,12 @@
     "saldo": 11592,
     "valor_equipo": 43380000,
     "patrimonio": 43391592
+   },
+   {
+    "id": 14237999,
+    "saldo": -1698007,
+    "valor_equipo": 38590000,
+    "patrimonio": 36891993
    },
    {
     "id": 9961690,
@@ -4447,16 +4447,16 @@
     "patrimonio": 35222396
    },
    {
-    "id": 9962118,
-    "saldo": -1544772,
-    "valor_equipo": 36670000,
-    "patrimonio": 35125228
-   },
-   {
     "id": 12809840,
     "saldo": 1289881,
     "valor_equipo": 36300000,
     "patrimonio": 37589881
+   },
+   {
+    "id": 9962118,
+    "saldo": -1544772,
+    "valor_equipo": 36670000,
+    "patrimonio": 35125228
    },
    {
     "id": 9962213,
@@ -4494,12 +4494,6 @@
     "patrimonio": 59583846
    },
    {
-    "id": 14237999,
-    "saldo": 1233293,
-    "valor_equipo": 37150000,
-    "patrimonio": 38383293
-   },
-   {
     "id": 11403718,
     "saldo": 2189301,
     "valor_equipo": 45180000,
@@ -4510,6 +4504,12 @@
     "saldo": -1683808,
     "valor_equipo": 46370000,
     "patrimonio": 44686192
+   },
+   {
+    "id": 14237999,
+    "saldo": 1233293,
+    "valor_equipo": 37150000,
+    "patrimonio": 38383293
    },
    {
     "id": 9961690,
@@ -4536,16 +4536,16 @@
     "patrimonio": 36217396
    },
    {
-    "id": 9962118,
-    "saldo": 13709428,
-    "valor_equipo": 25190000,
-    "patrimonio": 38899428
-   },
-   {
     "id": 12809840,
     "saldo": 2674881,
     "valor_equipo": 36210000,
     "patrimonio": 38884881
+   },
+   {
+    "id": 9962118,
+    "saldo": 13709428,
+    "valor_equipo": 25190000,
+    "patrimonio": 38899428
    },
    {
     "id": 9962213,
@@ -4583,12 +4583,6 @@
     "patrimonio": 59563846
    },
    {
-    "id": 14237999,
-    "saldo": 1233293,
-    "valor_equipo": 37400000,
-    "patrimonio": 38633293
-   },
-   {
     "id": 11403718,
     "saldo": 6858201,
     "valor_equipo": 40690000,
@@ -4599,6 +4593,12 @@
     "saldo": 6958592,
     "valor_equipo": 37920000,
     "patrimonio": 44878592
+   },
+   {
+    "id": 14237999,
+    "saldo": 1233293,
+    "valor_equipo": 37400000,
+    "patrimonio": 38633293
    },
    {
     "id": 9961690,
@@ -4625,16 +4625,16 @@
     "patrimonio": 35733696
    },
    {
-    "id": 9962118,
-    "saldo": 13709428,
-    "valor_equipo": 25340000,
-    "patrimonio": 39049428
-   },
-   {
     "id": 12809840,
     "saldo": 2674881,
     "valor_equipo": 36060000,
     "patrimonio": 38734881
+   },
+   {
+    "id": 9962118,
+    "saldo": 13709428,
+    "valor_equipo": 25340000,
+    "patrimonio": 39049428
    },
    {
     "id": 9962213,
@@ -4672,12 +4672,6 @@
     "patrimonio": 59946847
    },
    {
-    "id": 14237999,
-    "saldo": 1233293,
-    "valor_equipo": 37710000,
-    "patrimonio": 38943293
-   },
-   {
     "id": 11403718,
     "saldo": 4731201,
     "valor_equipo": 42890000,
@@ -4688,6 +4682,12 @@
     "saldo": 6332592,
     "valor_equipo": 38810000,
     "patrimonio": 45142592
+   },
+   {
+    "id": 14237999,
+    "saldo": 1233293,
+    "valor_equipo": 37710000,
+    "patrimonio": 38943293
    },
    {
     "id": 9961690,
@@ -4714,16 +4714,16 @@
     "patrimonio": 35443696
    },
    {
-    "id": 9962118,
-    "saldo": 13709428,
-    "valor_equipo": 25520000,
-    "patrimonio": 39229428
-   },
-   {
     "id": 12809840,
     "saldo": -1214007,
     "valor_equipo": 39550000,
     "patrimonio": 38335993
+   },
+   {
+    "id": 9962118,
+    "saldo": 13709428,
+    "valor_equipo": 25520000,
+    "patrimonio": 39229428
    },
    {
     "id": 9962213,
@@ -4761,12 +4761,6 @@
     "patrimonio": 60116847
    },
    {
-    "id": 14237999,
-    "saldo": 1233293,
-    "valor_equipo": 38080000,
-    "patrimonio": 39313293
-   },
-   {
     "id": 11403718,
     "saldo": 5320301,
     "valor_equipo": 42590000,
@@ -4777,6 +4771,12 @@
     "saldo": 6332592,
     "valor_equipo": 39100000,
     "patrimonio": 45432592
+   },
+   {
+    "id": 14237999,
+    "saldo": 1233293,
+    "valor_equipo": 38080000,
+    "patrimonio": 39313293
    },
    {
     "id": 9961690,
@@ -4803,16 +4803,16 @@
     "patrimonio": 35173696
    },
    {
-    "id": 9962118,
-    "saldo": 13709428,
-    "valor_equipo": 25710000,
-    "patrimonio": 39419428
-   },
-   {
     "id": 12809840,
     "saldo": -1214007,
     "valor_equipo": 39560000,
     "patrimonio": 38345993
+   },
+   {
+    "id": 9962118,
+    "saldo": 13709428,
+    "valor_equipo": 25710000,
+    "patrimonio": 39419428
    },
    {
     "id": 9962213,
@@ -4850,12 +4850,6 @@
     "patrimonio": 59712849
    },
    {
-    "id": 14237999,
-    "saldo": 257738,
-    "valor_equipo": 39280000,
-    "patrimonio": 39537738
-   },
-   {
     "id": 11403718,
     "saldo": 2662301,
     "valor_equipo": 45220000,
@@ -4866,6 +4860,12 @@
     "saldo": 6177592,
     "valor_equipo": 39540000,
     "patrimonio": 45717592
+   },
+   {
+    "id": 14237999,
+    "saldo": 257738,
+    "valor_equipo": 39280000,
+    "patrimonio": 39537738
    },
    {
     "id": 9961690,
@@ -4892,16 +4892,16 @@
     "patrimonio": 34893696
    },
    {
-    "id": 9962118,
-    "saldo": 1208316,
-    "valor_equipo": 36860000,
-    "patrimonio": 38068316
-   },
-   {
     "id": 12809840,
     "saldo": -1214007,
     "valor_equipo": 39580000,
     "patrimonio": 38365993
+   },
+   {
+    "id": 9962118,
+    "saldo": 1208316,
+    "valor_equipo": 36860000,
+    "patrimonio": 38068316
    },
    {
     "id": 9962213,
@@ -4939,12 +4939,6 @@
     "patrimonio": 59932849
    },
    {
-    "id": 14237999,
-    "saldo": 257738,
-    "valor_equipo": 39540000,
-    "patrimonio": 39797738
-   },
-   {
     "id": 11403718,
     "saldo": 2662301,
     "valor_equipo": 45470000,
@@ -4955,6 +4949,12 @@
     "saldo": 6177592,
     "valor_equipo": 39790000,
     "patrimonio": 45967592
+   },
+   {
+    "id": 14237999,
+    "saldo": 257738,
+    "valor_equipo": 39540000,
+    "patrimonio": 39797738
    },
    {
     "id": 9961690,
@@ -4981,16 +4981,16 @@
     "patrimonio": 34763696
    },
    {
-    "id": 9962118,
-    "saldo": 1208316,
-    "valor_equipo": 37060000,
-    "patrimonio": 38268316
-   },
-   {
     "id": 12809840,
     "saldo": -1214007,
     "valor_equipo": 39640000,
     "patrimonio": 38425993
+   },
+   {
+    "id": 9962118,
+    "saldo": 1208316,
+    "valor_equipo": 37060000,
+    "patrimonio": 38268316
    },
    {
     "id": 9962213,
@@ -5028,12 +5028,6 @@
     "patrimonio": 59805850
    },
    {
-    "id": 14237999,
-    "saldo": 257738,
-    "valor_equipo": 39740000,
-    "patrimonio": 39997738
-   },
-   {
     "id": 11403718,
     "saldo": 2662301,
     "valor_equipo": 45640000,
@@ -5044,6 +5038,12 @@
     "saldo": 4927592,
     "valor_equipo": 40930000,
     "patrimonio": 45857592
+   },
+   {
+    "id": 14237999,
+    "saldo": 257738,
+    "valor_equipo": 39740000,
+    "patrimonio": 39997738
    },
    {
     "id": 9961690,
@@ -5070,16 +5070,16 @@
     "patrimonio": 34593696
    },
    {
-    "id": 9962118,
-    "saldo": 1208316,
-    "valor_equipo": 37250000,
-    "patrimonio": 38458316
-   },
-   {
     "id": 12809840,
     "saldo": -1214007,
     "valor_equipo": 39620000,
     "patrimonio": 38405993
+   },
+   {
+    "id": 9962118,
+    "saldo": 1208316,
+    "valor_equipo": 37250000,
+    "patrimonio": 38458316
    },
    {
     "id": 9962213,
@@ -5117,12 +5117,6 @@
     "patrimonio": 60095850
    },
    {
-    "id": 14237999,
-    "saldo": 257738,
-    "valor_equipo": 40000000,
-    "patrimonio": 40257738
-   },
-   {
     "id": 11403718,
     "saldo": 2662301,
     "valor_equipo": 45800000,
@@ -5133,6 +5127,12 @@
     "saldo": 4927592,
     "valor_equipo": 41160000,
     "patrimonio": 46087592
+   },
+   {
+    "id": 14237999,
+    "saldo": 257738,
+    "valor_equipo": 40000000,
+    "patrimonio": 40257738
    },
    {
     "id": 9961690,
@@ -5159,16 +5159,16 @@
     "patrimonio": 34453696
    },
    {
-    "id": 9962118,
-    "saldo": 1208316,
-    "valor_equipo": 37410000,
-    "patrimonio": 38618316
-   },
-   {
     "id": 12809840,
     "saldo": -1214007,
     "valor_equipo": 39700000,
     "patrimonio": 38485993
+   },
+   {
+    "id": 9962118,
+    "saldo": 1208316,
+    "valor_equipo": 37410000,
+    "patrimonio": 38618316
    },
    {
     "id": 9962213,
@@ -5206,12 +5206,6 @@
     "patrimonio": 60238851
    },
    {
-    "id": 14237999,
-    "saldo": 46627,
-    "valor_equipo": 40300000,
-    "patrimonio": 40346627
-   },
-   {
     "id": 11403718,
     "saldo": 2662301,
     "valor_equipo": 45900000,
@@ -5222,6 +5216,12 @@
     "saldo": 1961592,
     "valor_equipo": 44140000,
     "patrimonio": 46101592
+   },
+   {
+    "id": 14237999,
+    "saldo": 46627,
+    "valor_equipo": 40300000,
+    "patrimonio": 40346627
    },
    {
     "id": 9961690,
@@ -5248,16 +5248,16 @@
     "patrimonio": 34323696
    },
    {
-    "id": 9962118,
-    "saldo": 8316,
-    "valor_equipo": 38400000,
-    "patrimonio": 38408316
-   },
-   {
     "id": 12809840,
     "saldo": -1214007,
     "valor_equipo": 39660000,
     "patrimonio": 38445993
+   },
+   {
+    "id": 9962118,
+    "saldo": 8316,
+    "valor_equipo": 38400000,
+    "patrimonio": 38408316
    },
    {
     "id": 9962213,
@@ -5295,12 +5295,6 @@
     "patrimonio": 60548851
    },
    {
-    "id": 14237999,
-    "saldo": 46627,
-    "valor_equipo": 40420000,
-    "patrimonio": 40466627
-   },
-   {
     "id": 11403718,
     "saldo": 2662301,
     "valor_equipo": 46020000,
@@ -5311,6 +5305,12 @@
     "saldo": 1961592,
     "valor_equipo": 44280000,
     "patrimonio": 46241592
+   },
+   {
+    "id": 14237999,
+    "saldo": 46627,
+    "valor_equipo": 40420000,
+    "patrimonio": 40466627
    },
    {
     "id": 9961690,
@@ -5337,16 +5337,16 @@
     "patrimonio": 34193696
    },
    {
-    "id": 9962118,
-    "saldo": 8316,
-    "valor_equipo": 38290000,
-    "patrimonio": 38298316
-   },
-   {
     "id": 12809840,
     "saldo": -1214007,
     "valor_equipo": 39700000,
     "patrimonio": 38485993
+   },
+   {
+    "id": 9962118,
+    "saldo": 8316,
+    "valor_equipo": 38290000,
+    "patrimonio": 38298316
    },
    {
     "id": 9962213,
@@ -5384,12 +5384,6 @@
     "patrimonio": 60768851
    },
    {
-    "id": 14237999,
-    "saldo": -1738725,
-    "valor_equipo": 42000000,
-    "patrimonio": 40261275
-   },
-   {
     "id": 11403718,
     "saldo": 1604301,
     "valor_equipo": 46930000,
@@ -5400,6 +5394,12 @@
     "saldo": 45592,
     "valor_equipo": 46170000,
     "patrimonio": 46215592
+   },
+   {
+    "id": 14237999,
+    "saldo": -1738725,
+    "valor_equipo": 42000000,
+    "patrimonio": 40261275
    },
    {
     "id": 9961690,
@@ -5426,16 +5426,16 @@
     "patrimonio": 34083696
    },
    {
-    "id": 9962118,
-    "saldo": 8316,
-    "valor_equipo": 38240000,
-    "patrimonio": 38248316
-   },
-   {
     "id": 12809840,
     "saldo": -1214007,
     "valor_equipo": 39720000,
     "patrimonio": 38505993
+   },
+   {
+    "id": 9962118,
+    "saldo": 8316,
+    "valor_equipo": 38240000,
+    "patrimonio": 38248316
    },
    {
     "id": 9962213,
@@ -5473,12 +5473,6 @@
     "patrimonio": 61008851
    },
    {
-    "id": 14237999,
-    "saldo": 961275,
-    "valor_equipo": 39800000,
-    "patrimonio": 40761275
-   },
-   {
     "id": 11403718,
     "saldo": 1604301,
     "valor_equipo": 47010000,
@@ -5489,6 +5483,12 @@
     "saldo": 45592,
     "valor_equipo": 46260000,
     "patrimonio": 46305592
+   },
+   {
+    "id": 14237999,
+    "saldo": 961275,
+    "valor_equipo": 39800000,
+    "patrimonio": 40761275
    },
    {
     "id": 9961690,
@@ -5515,16 +5515,16 @@
     "patrimonio": 33963696
    },
    {
-    "id": 9962118,
-    "saldo": 8316,
-    "valor_equipo": 38280000,
-    "patrimonio": 38288316
-   },
-   {
     "id": 12809840,
     "saldo": -1214007,
     "valor_equipo": 39770000,
     "patrimonio": 38555993
+   },
+   {
+    "id": 9962118,
+    "saldo": 8316,
+    "valor_equipo": 38280000,
+    "patrimonio": 38288316
    },
    {
     "id": 9962213,
@@ -5562,12 +5562,6 @@
     "patrimonio": 61168851
    },
    {
-    "id": 14237999,
-    "saldo": 50164,
-    "valor_equipo": 40280000,
-    "patrimonio": 40330164
-   },
-   {
     "id": 11403718,
     "saldo": 1604301,
     "valor_equipo": 47080000,
@@ -5578,6 +5572,12 @@
     "saldo": 45592,
     "valor_equipo": 46330000,
     "patrimonio": 46375592
+   },
+   {
+    "id": 14237999,
+    "saldo": 50164,
+    "valor_equipo": 40280000,
+    "patrimonio": 40330164
    },
    {
     "id": 9961690,
@@ -5604,16 +5604,16 @@
     "patrimonio": 33873696
    },
    {
-    "id": 9962118,
-    "saldo": 8316,
-    "valor_equipo": 38340000,
-    "patrimonio": 38348316
-   },
-   {
     "id": 12809840,
     "saldo": -1214007,
     "valor_equipo": 39870000,
     "patrimonio": 38655993
+   },
+   {
+    "id": 9962118,
+    "saldo": 8316,
+    "valor_equipo": 38340000,
+    "patrimonio": 38348316
    },
    {
     "id": 9962213,
@@ -5651,12 +5651,6 @@
     "patrimonio": 61278851
    },
    {
-    "id": 14237999,
-    "saldo": 50164,
-    "valor_equipo": 40490000,
-    "patrimonio": 40540164
-   },
-   {
     "id": 11403718,
     "saldo": 1604301,
     "valor_equipo": 47180000,
@@ -5667,6 +5661,12 @@
     "saldo": 45592,
     "valor_equipo": 46450000,
     "patrimonio": 46495592
+   },
+   {
+    "id": 14237999,
+    "saldo": 50164,
+    "valor_equipo": 40490000,
+    "patrimonio": 40540164
    },
    {
     "id": 9961690,
@@ -5693,16 +5693,16 @@
     "patrimonio": 33783696
    },
    {
-    "id": 9962118,
-    "saldo": 8316,
-    "valor_equipo": 38380000,
-    "patrimonio": 38388316
-   },
-   {
     "id": 12809840,
     "saldo": -1214007,
     "valor_equipo": 39960000,
     "patrimonio": 38745993
+   },
+   {
+    "id": 9962118,
+    "saldo": 8316,
+    "valor_equipo": 38380000,
+    "patrimonio": 38388316
    },
    {
     "id": 9962213,
@@ -5740,12 +5740,6 @@
     "patrimonio": 61328851
    },
    {
-    "id": 14237999,
-    "saldo": 50164,
-    "valor_equipo": 40620000,
-    "patrimonio": 40670164
-   },
-   {
     "id": 11403718,
     "saldo": 1604301,
     "valor_equipo": 47190000,
@@ -5756,6 +5750,12 @@
     "saldo": 45592,
     "valor_equipo": 46520000,
     "patrimonio": 46565592
+   },
+   {
+    "id": 14237999,
+    "saldo": 50164,
+    "valor_equipo": 40620000,
+    "patrimonio": 40670164
    },
    {
     "id": 9961690,
@@ -5782,16 +5782,16 @@
     "patrimonio": 33373606
    },
    {
-    "id": 9962118,
-    "saldo": 8316,
-    "valor_equipo": 38420000,
-    "patrimonio": 38428316
-   },
-   {
     "id": 12809840,
     "saldo": -1214007,
     "valor_equipo": 39970000,
     "patrimonio": 38755993
+   },
+   {
+    "id": 9962118,
+    "saldo": 8316,
+    "valor_equipo": 38420000,
+    "patrimonio": 38428316
    },
    {
     "id": 9962213,
@@ -5829,12 +5829,6 @@
     "patrimonio": 61398851
    },
    {
-    "id": 14237999,
-    "saldo": 50164,
-    "valor_equipo": 40750000,
-    "patrimonio": 40800164
-   },
-   {
     "id": 11403718,
     "saldo": 1604301,
     "valor_equipo": 47150000,
@@ -5845,6 +5839,12 @@
     "saldo": 45592,
     "valor_equipo": 46600000,
     "patrimonio": 46645592
+   },
+   {
+    "id": 14237999,
+    "saldo": 50164,
+    "valor_equipo": 40750000,
+    "patrimonio": 40800164
    },
    {
     "id": 9961690,
@@ -5871,16 +5871,16 @@
     "patrimonio": 33323606
    },
    {
-    "id": 9962118,
-    "saldo": 8316,
-    "valor_equipo": 38490000,
-    "patrimonio": 38498316
-   },
-   {
     "id": 12809840,
     "saldo": -1214007,
     "valor_equipo": 40010000,
     "patrimonio": 38795993
+   },
+   {
+    "id": 9962118,
+    "saldo": 8316,
+    "valor_equipo": 38490000,
+    "patrimonio": 38498316
    },
    {
     "id": 9962213,
@@ -5918,12 +5918,6 @@
     "patrimonio": 61338851
    },
    {
-    "id": 14237999,
-    "saldo": 2387,
-    "valor_equipo": 40830000,
-    "patrimonio": 40832387
-   },
-   {
     "id": 11403718,
     "saldo": 1604301,
     "valor_equipo": 47010000,
@@ -5934,6 +5928,12 @@
     "saldo": -1876408,
     "valor_equipo": 48430000,
     "patrimonio": 46553592
+   },
+   {
+    "id": 14237999,
+    "saldo": 2387,
+    "valor_equipo": 40830000,
+    "patrimonio": 40832387
    },
    {
     "id": 9961690,
@@ -5960,16 +5960,16 @@
     "patrimonio": 33203606
    },
    {
-    "id": 9962118,
-    "saldo": 8316,
-    "valor_equipo": 38520000,
-    "patrimonio": 38528316
-   },
-   {
     "id": 12809840,
     "saldo": 95693,
     "valor_equipo": 38610000,
     "patrimonio": 38705693
+   },
+   {
+    "id": 9962118,
+    "saldo": 8316,
+    "valor_equipo": 38520000,
+    "patrimonio": 38528316
    },
    {
     "id": 9962213,
@@ -6007,12 +6007,6 @@
     "patrimonio": 61706851
    },
    {
-    "id": 14237999,
-    "saldo": 2387,
-    "valor_equipo": 40960000,
-    "patrimonio": 40962387
-   },
-   {
     "id": 11403718,
     "saldo": 1604301,
     "valor_equipo": 46810000,
@@ -6023,6 +6017,12 @@
     "saldo": -1876408,
     "valor_equipo": 48340000,
     "patrimonio": 46463592
+   },
+   {
+    "id": 14237999,
+    "saldo": 2387,
+    "valor_equipo": 40960000,
+    "patrimonio": 40962387
    },
    {
     "id": 9961690,
@@ -6049,16 +6049,16 @@
     "patrimonio": 33121106
    },
    {
-    "id": 9962118,
-    "saldo": 8316,
-    "valor_equipo": 38590000,
-    "patrimonio": 38598316
-   },
-   {
     "id": 12809840,
     "saldo": 95693,
     "valor_equipo": 38610000,
     "patrimonio": 38705693
+   },
+   {
+    "id": 9962118,
+    "saldo": 8316,
+    "valor_equipo": 38590000,
+    "patrimonio": 38598316
    },
    {
     "id": 9962213,
@@ -6096,12 +6096,6 @@
     "patrimonio": 61576851
    },
    {
-    "id": 14237999,
-    "saldo": 2387,
-    "valor_equipo": 40970000,
-    "patrimonio": 40972387
-   },
-   {
     "id": 11403718,
     "saldo": 301,
     "valor_equipo": 47940000,
@@ -6112,6 +6106,12 @@
     "saldo": 105092,
     "valor_equipo": 46240000,
     "patrimonio": 46345092
+   },
+   {
+    "id": 14237999,
+    "saldo": 2387,
+    "valor_equipo": 40970000,
+    "patrimonio": 40972387
    },
    {
     "id": 9961690,
@@ -6138,16 +6138,16 @@
     "patrimonio": 32826106
    },
    {
-    "id": 9962118,
-    "saldo": 8316,
-    "valor_equipo": 38550000,
-    "patrimonio": 38558316
-   },
-   {
     "id": 12809840,
     "saldo": 95693,
     "valor_equipo": 38590000,
     "patrimonio": 38685693
+   },
+   {
+    "id": 9962118,
+    "saldo": 8316,
+    "valor_equipo": 38550000,
+    "patrimonio": 38558316
    },
    {
     "id": 9962213,
@@ -6185,12 +6185,6 @@
     "patrimonio": 61506851
    },
    {
-    "id": 14237999,
-    "saldo": 2387,
-    "valor_equipo": 41000000,
-    "patrimonio": 41002387
-   },
-   {
     "id": 11403718,
     "saldo": 301,
     "valor_equipo": 47850000,
@@ -6201,6 +6195,12 @@
     "saldo": 105092,
     "valor_equipo": 46170000,
     "patrimonio": 46275092
+   },
+   {
+    "id": 14237999,
+    "saldo": 2387,
+    "valor_equipo": 41000000,
+    "patrimonio": 41002387
    },
    {
     "id": 9961690,
@@ -6227,16 +6227,16 @@
     "patrimonio": 32766106
    },
    {
-    "id": 9962118,
-    "saldo": 8316,
-    "valor_equipo": 38510000,
-    "patrimonio": 38518316
-   },
-   {
     "id": 12809840,
     "saldo": 95693,
     "valor_equipo": 38650000,
     "patrimonio": 38745693
+   },
+   {
+    "id": 9962118,
+    "saldo": 8316,
+    "valor_equipo": 38510000,
+    "patrimonio": 38518316
    },
    {
     "id": 9962213,
@@ -6274,12 +6274,6 @@
     "patrimonio": 61376851
    },
    {
-    "id": 14237999,
-    "saldo": -1586501,
-    "valor_equipo": 42440000,
-    "patrimonio": 40853499
-   },
-   {
     "id": 11403718,
     "saldo": -807199,
     "valor_equipo": 48060000,
@@ -6290,6 +6284,12 @@
     "saldo": -6854908,
     "valor_equipo": 52780000,
     "patrimonio": 45925092
+   },
+   {
+    "id": 14237999,
+    "saldo": -1586501,
+    "valor_equipo": 42440000,
+    "patrimonio": 40853499
    },
    {
     "id": 9961690,
@@ -6316,16 +6316,16 @@
     "patrimonio": 32776106
    },
    {
-    "id": 9962118,
-    "saldo": 8316,
-    "valor_equipo": 38520000,
-    "patrimonio": 38528316
-   },
-   {
     "id": 12809840,
     "saldo": 95693,
     "valor_equipo": 38680000,
     "patrimonio": 38775693
+   },
+   {
+    "id": 9962118,
+    "saldo": 8316,
+    "valor_equipo": 38520000,
+    "patrimonio": 38528316
    },
    {
     "id": 9962213,
@@ -6363,12 +6363,6 @@
     "patrimonio": 61100751
    },
    {
-    "id": 14237999,
-    "saldo": -1586501,
-    "valor_equipo": 42630000,
-    "patrimonio": 41043499
-   },
-   {
     "id": 11403718,
     "saldo": 1735101,
     "valor_equipo": 45470000,
@@ -6379,6 +6373,12 @@
     "saldo": -6854908,
     "valor_equipo": 52540000,
     "patrimonio": 45685092
+   },
+   {
+    "id": 14237999,
+    "saldo": -1586501,
+    "valor_equipo": 42630000,
+    "patrimonio": 41043499
    },
    {
     "id": 9961690,
@@ -6405,16 +6405,16 @@
     "patrimonio": 32766106
    },
    {
-    "id": 9962118,
-    "saldo": 8316,
-    "valor_equipo": 38410000,
-    "patrimonio": 38418316
-   },
-   {
     "id": 12809840,
     "saldo": 95693,
     "valor_equipo": 38610000,
     "patrimonio": 38705693
+   },
+   {
+    "id": 9962118,
+    "saldo": 8316,
+    "valor_equipo": 38410000,
+    "patrimonio": 38418316
    },
    {
     "id": 9962213,
@@ -6452,12 +6452,6 @@
     "patrimonio": 61669553
    },
    {
-    "id": 14237999,
-    "saldo": 258499,
-    "valor_equipo": 42800000,
-    "patrimonio": 43058499
-   },
-   {
     "id": 11403718,
     "saldo": 3505101,
     "valor_equipo": 45680000,
@@ -6468,6 +6462,12 @@
     "saldo": -1917908,
     "valor_equipo": 48940000,
     "patrimonio": 47022092
+   },
+   {
+    "id": 14237999,
+    "saldo": 258499,
+    "valor_equipo": 42800000,
+    "patrimonio": 43058499
    },
    {
     "id": 9961690,
@@ -6494,16 +6494,16 @@
     "patrimonio": 33906106
    },
    {
-    "id": 9962118,
-    "saldo": 1118316,
-    "valor_equipo": 38300000,
-    "patrimonio": 39418316
-   },
-   {
     "id": 12809840,
     "saldo": 1580693,
     "valor_equipo": 38540000,
     "patrimonio": 40120693
+   },
+   {
+    "id": 9962118,
+    "saldo": 1118316,
+    "valor_equipo": 38300000,
+    "patrimonio": 39418316
    },
    {
     "id": 9962213,
@@ -6541,12 +6541,6 @@
     "patrimonio": 61469553
    },
    {
-    "id": 14237999,
-    "saldo": 258499,
-    "valor_equipo": 42800000,
-    "patrimonio": 43058499
-   },
-   {
     "id": 11403718,
     "saldo": 3505101,
     "valor_equipo": 45870000,
@@ -6557,6 +6551,12 @@
     "saldo": 1574392,
     "valor_equipo": 45400000,
     "patrimonio": 46974392
+   },
+   {
+    "id": 14237999,
+    "saldo": 258499,
+    "valor_equipo": 42800000,
+    "patrimonio": 43058499
    },
    {
     "id": 9961690,
@@ -6583,16 +6583,16 @@
     "patrimonio": 33866106
    },
    {
-    "id": 9962118,
-    "saldo": 1118316,
-    "valor_equipo": 38060000,
-    "patrimonio": 39178316
-   },
-   {
     "id": 12809840,
     "saldo": 1580693,
     "valor_equipo": 38320000,
     "patrimonio": 39900693
+   },
+   {
+    "id": 9962118,
+    "saldo": 1118316,
+    "valor_equipo": 38060000,
+    "patrimonio": 39178316
    },
    {
     "id": 9962213,
@@ -6630,12 +6630,6 @@
     "patrimonio": 61419553
    },
    {
-    "id": 14237999,
-    "saldo": 144176,
-    "valor_equipo": 43000000,
-    "patrimonio": 43144176
-   },
-   {
     "id": 11403718,
     "saldo": 3505101,
     "valor_equipo": 46300000,
@@ -6646,6 +6640,12 @@
     "saldo": 1574392,
     "valor_equipo": 45250000,
     "patrimonio": 46824392
+   },
+   {
+    "id": 14237999,
+    "saldo": 144176,
+    "valor_equipo": 43000000,
+    "patrimonio": 43144176
    },
    {
     "id": 9961690,
@@ -6672,16 +6672,16 @@
     "patrimonio": 33926106
    },
    {
-    "id": 9962118,
-    "saldo": 1118316,
-    "valor_equipo": 38040000,
-    "patrimonio": 39158316
-   },
-   {
     "id": 12809840,
     "saldo": 1580693,
     "valor_equipo": 38220000,
     "patrimonio": 39800693
+   },
+   {
+    "id": 9962118,
+    "saldo": 1118316,
+    "valor_equipo": 38040000,
+    "patrimonio": 39158316
    },
    {
     "id": 9962213,
@@ -6719,12 +6719,6 @@
     "patrimonio": 61229553
    },
    {
-    "id": 14237999,
-    "saldo": 4208176,
-    "valor_equipo": 39100000,
-    "patrimonio": 43308176
-   },
-   {
     "id": 11403718,
     "saldo": 3505101,
     "valor_equipo": 46670000,
@@ -6735,6 +6729,12 @@
     "saldo": 1574392,
     "valor_equipo": 45010000,
     "patrimonio": 46584392
+   },
+   {
+    "id": 14237999,
+    "saldo": 4208176,
+    "valor_equipo": 39100000,
+    "patrimonio": 43308176
    },
    {
     "id": 9961690,
@@ -6761,16 +6761,16 @@
     "patrimonio": 33926106
    },
    {
-    "id": 9962118,
-    "saldo": 1118316,
-    "valor_equipo": 37880000,
-    "patrimonio": 38998316
-   },
-   {
     "id": 12809840,
     "saldo": 1580693,
     "valor_equipo": 38080000,
     "patrimonio": 39660693
+   },
+   {
+    "id": 9962118,
+    "saldo": 1118316,
+    "valor_equipo": 37880000,
+    "patrimonio": 38998316
    },
    {
     "id": 9962213,
@@ -6808,12 +6808,6 @@
     "patrimonio": 61049553
    },
    {
-    "id": 14237999,
-    "saldo": 1352621,
-    "valor_equipo": 41850000,
-    "patrimonio": 43202621
-   },
-   {
     "id": 11403718,
     "saldo": 5882601,
     "valor_equipo": 44670000,
@@ -6824,6 +6818,12 @@
     "saldo": 1574392,
     "valor_equipo": 44860000,
     "patrimonio": 46434392
+   },
+   {
+    "id": 14237999,
+    "saldo": 1352621,
+    "valor_equipo": 41850000,
+    "patrimonio": 43202621
    },
    {
     "id": 9961690,
@@ -6850,16 +6850,16 @@
     "patrimonio": 33886106
    },
    {
-    "id": 9962118,
-    "saldo": 1118316,
-    "valor_equipo": 37730000,
-    "patrimonio": 38848316
-   },
-   {
     "id": 12809840,
     "saldo": 1580693,
     "valor_equipo": 37930000,
     "patrimonio": 39510693
+   },
+   {
+    "id": 9962118,
+    "saldo": 1118316,
+    "valor_equipo": 37730000,
+    "patrimonio": 38848316
    },
    {
     "id": 9962213,
@@ -6897,12 +6897,6 @@
     "patrimonio": 61121553
    },
    {
-    "id": 14237999,
-    "saldo": 1352621,
-    "valor_equipo": 41980000,
-    "patrimonio": 43332621
-   },
-   {
     "id": 11403718,
     "saldo": 5882601,
     "valor_equipo": 45000000,
@@ -6913,6 +6907,12 @@
     "saldo": 1574392,
     "valor_equipo": 44830000,
     "patrimonio": 46404392
+   },
+   {
+    "id": 14237999,
+    "saldo": 1352621,
+    "valor_equipo": 41980000,
+    "patrimonio": 43332621
    },
    {
     "id": 9961690,
@@ -6939,16 +6939,16 @@
     "patrimonio": 33966106
    },
    {
-    "id": 9962118,
-    "saldo": 1118316,
-    "valor_equipo": 37690000,
-    "patrimonio": 38808316
-   },
-   {
     "id": 12809840,
     "saldo": 1580693,
     "valor_equipo": 37930000,
     "patrimonio": 39510693
+   },
+   {
+    "id": 9962118,
+    "saldo": 1118316,
+    "valor_equipo": 37690000,
+    "patrimonio": 38808316
    },
    {
     "id": 9962213,
@@ -6986,12 +6986,6 @@
     "patrimonio": 61151553
    },
    {
-    "id": 14237999,
-    "saldo": 1352621,
-    "valor_equipo": 42100000,
-    "patrimonio": 43452621
-   },
-   {
     "id": 11403718,
     "saldo": 232601,
     "valor_equipo": 50400000,
@@ -7002,6 +6996,12 @@
     "saldo": -2439608,
     "valor_equipo": 48640000,
     "patrimonio": 46200392
+   },
+   {
+    "id": 14237999,
+    "saldo": 1352621,
+    "valor_equipo": 42100000,
+    "patrimonio": 43452621
    },
    {
     "id": 9961690,
@@ -7028,16 +7028,16 @@
     "patrimonio": 33816106
    },
    {
-    "id": 9962118,
-    "saldo": -881693,
-    "valor_equipo": 39220000,
-    "patrimonio": 38338307
-   },
-   {
     "id": 12809840,
     "saldo": 1580693,
     "valor_equipo": 37860000,
     "patrimonio": 39440693
+   },
+   {
+    "id": 9962118,
+    "saldo": -881693,
+    "valor_equipo": 39220000,
+    "patrimonio": 38338307
    },
    {
     "id": 9962213,
@@ -7075,12 +7075,6 @@
     "patrimonio": 63421553
    },
    {
-    "id": 14237999,
-    "saldo": 3322621,
-    "valor_equipo": 42210000,
-    "patrimonio": 45532621
-   },
-   {
     "id": 11403718,
     "saldo": 3732101,
     "valor_equipo": 49150000,
@@ -7091,6 +7085,12 @@
     "saldo": 478392,
     "valor_equipo": 46970000,
     "patrimonio": 47448392
+   },
+   {
+    "id": 14237999,
+    "saldo": 3322621,
+    "valor_equipo": 42210000,
+    "patrimonio": 45532621
    },
    {
     "id": 9961690,
@@ -7117,16 +7117,16 @@
     "patrimonio": 34961106
    },
    {
-    "id": 9962118,
-    "saldo": 1113307,
-    "valor_equipo": 39150000,
-    "patrimonio": 40263307
-   },
-   {
     "id": 12809840,
     "saldo": 2880693,
     "valor_equipo": 37630000,
     "patrimonio": 40510693
+   },
+   {
+    "id": 9962118,
+    "saldo": 1113307,
+    "valor_equipo": 39150000,
+    "patrimonio": 40263307
    },
    {
     "id": 9962213,
@@ -7164,12 +7164,6 @@
     "patrimonio": 62824554
    },
    {
-    "id": 14237999,
-    "saldo": 3322621,
-    "valor_equipo": 42340000,
-    "patrimonio": 45662621
-   },
-   {
     "id": 11403718,
     "saldo": 3732101,
     "valor_equipo": 49350000,
@@ -7180,6 +7174,12 @@
     "saldo": 478392,
     "valor_equipo": 46950000,
     "patrimonio": 47428392
+   },
+   {
+    "id": 14237999,
+    "saldo": 3322621,
+    "valor_equipo": 42340000,
+    "patrimonio": 45662621
    },
    {
     "id": 9961690,
@@ -7206,16 +7206,16 @@
     "patrimonio": 34841106
    },
    {
-    "id": 9962118,
-    "saldo": 1113307,
-    "valor_equipo": 39170000,
-    "patrimonio": 40283307
-   },
-   {
     "id": 12809840,
     "saldo": 2880693,
     "valor_equipo": 37270000,
     "patrimonio": 40150693
+   },
+   {
+    "id": 9962118,
+    "saldo": 1113307,
+    "valor_equipo": 39170000,
+    "patrimonio": 40283307
    },
    {
     "id": 9962213,
@@ -7253,12 +7253,6 @@
     "patrimonio": 63029554
    },
    {
-    "id": 14237999,
-    "saldo": 3372621,
-    "valor_equipo": 42520000,
-    "patrimonio": 45892621
-   },
-   {
     "id": 11403718,
     "saldo": 3882101,
     "valor_equipo": 49590000,
@@ -7269,6 +7263,12 @@
     "saldo": 778392,
     "valor_equipo": 47010000,
     "patrimonio": 47788392
+   },
+   {
+    "id": 14237999,
+    "saldo": 3372621,
+    "valor_equipo": 42520000,
+    "patrimonio": 45892621
    },
    {
     "id": 9961690,
@@ -7295,16 +7295,16 @@
     "patrimonio": 34761106
    },
    {
-    "id": 9962118,
-    "saldo": 1263307,
-    "valor_equipo": 39240000,
-    "patrimonio": 40503307
-   },
-   {
     "id": 12809840,
     "saldo": 2930693,
     "valor_equipo": 36860000,
     "patrimonio": 39790693
+   },
+   {
+    "id": 9962118,
+    "saldo": 1263307,
+    "valor_equipo": 39240000,
+    "patrimonio": 40503307
    },
    {
     "id": 9962213,
@@ -7342,12 +7342,6 @@
     "patrimonio": 63049554
    },
    {
-    "id": 14237999,
-    "saldo": 121511,
-    "valor_equipo": 44970000,
-    "patrimonio": 45091511
-   },
-   {
     "id": 11403718,
     "saldo": 1175801,
     "valor_equipo": 52180000,
@@ -7358,6 +7352,12 @@
     "saldo": 778392,
     "valor_equipo": 47000000,
     "patrimonio": 47778392
+   },
+   {
+    "id": 14237999,
+    "saldo": 121511,
+    "valor_equipo": 44970000,
+    "patrimonio": 45091511
    },
    {
     "id": 9961690,
@@ -7384,16 +7384,16 @@
     "patrimonio": 35475106
    },
    {
-    "id": 9962118,
-    "saldo": 1263307,
-    "valor_equipo": 39360000,
-    "patrimonio": 40623307
-   },
-   {
     "id": 12809840,
     "saldo": 2930693,
     "valor_equipo": 36570000,
     "patrimonio": 39500693
+   },
+   {
+    "id": 9962118,
+    "saldo": 1263307,
+    "valor_equipo": 39360000,
+    "patrimonio": 40623307
    },
    {
     "id": 9962213,
@@ -7431,12 +7431,6 @@
     "patrimonio": 63009554
    },
    {
-    "id": 14237999,
-    "saldo": 121511,
-    "valor_equipo": 45290000,
-    "patrimonio": 45411511
-   },
-   {
     "id": 11403718,
     "saldo": 1175801,
     "valor_equipo": 52320000,
@@ -7447,6 +7441,12 @@
     "saldo": 3859392,
     "valor_equipo": 44130000,
     "patrimonio": 47989392
+   },
+   {
+    "id": 14237999,
+    "saldo": 121511,
+    "valor_equipo": 45290000,
+    "patrimonio": 45411511
    },
    {
     "id": 9961690,
@@ -7473,16 +7473,16 @@
     "patrimonio": 35565106
    },
    {
-    "id": 9962118,
-    "saldo": 1263307,
-    "valor_equipo": 39360000,
-    "patrimonio": 40623307
-   },
-   {
     "id": 12809840,
     "saldo": 2930693,
     "valor_equipo": 36380000,
     "patrimonio": 39310693
+   },
+   {
+    "id": 9962118,
+    "saldo": 1263307,
+    "valor_equipo": 39360000,
+    "patrimonio": 40623307
    },
    {
     "id": 9962213,
@@ -7520,12 +7520,6 @@
     "patrimonio": 63264454
    },
    {
-    "id": 14237999,
-    "saldo": 121511,
-    "valor_equipo": 45710000,
-    "patrimonio": 45831511
-   },
-   {
     "id": 11403718,
     "saldo": 1175801,
     "valor_equipo": 52630000,
@@ -7536,6 +7530,12 @@
     "saldo": -1257608,
     "valor_equipo": 49440000,
     "patrimonio": 48182392
+   },
+   {
+    "id": 14237999,
+    "saldo": 121511,
+    "valor_equipo": 45710000,
+    "patrimonio": 45831511
    },
    {
     "id": 9961690,
@@ -7562,16 +7562,16 @@
     "patrimonio": 35715106
    },
    {
-    "id": 9962118,
-    "saldo": -1256693,
-    "valor_equipo": 41950000,
-    "patrimonio": 40693307
-   },
-   {
     "id": 12809840,
     "saldo": 2930693,
     "valor_equipo": 36360000,
     "patrimonio": 39290693
+   },
+   {
+    "id": 9962118,
+    "saldo": -1256693,
+    "valor_equipo": 41950000,
+    "patrimonio": 40693307
    },
    {
     "id": 9962213,
@@ -7609,12 +7609,6 @@
     "patrimonio": 63204454
    },
    {
-    "id": 14237999,
-    "saldo": 121511,
-    "valor_equipo": 46060000,
-    "patrimonio": 46181511
-   },
-   {
     "id": 11403718,
     "saldo": 3616301,
     "valor_equipo": 50370000,
@@ -7625,6 +7619,12 @@
     "saldo": 2427692,
     "valor_equipo": 46200000,
     "patrimonio": 48627692
+   },
+   {
+    "id": 14237999,
+    "saldo": 121511,
+    "valor_equipo": 46060000,
+    "patrimonio": 46181511
    },
    {
     "id": 9961690,
@@ -7651,16 +7651,16 @@
     "patrimonio": 35545106
    },
    {
-    "id": 9962118,
-    "saldo": -1256693,
-    "valor_equipo": 41600000,
-    "patrimonio": 40343307
-   },
-   {
     "id": 12809840,
     "saldo": 2930693,
     "valor_equipo": 36150000,
     "patrimonio": 39080693
+   },
+   {
+    "id": 9962118,
+    "saldo": -1256693,
+    "valor_equipo": 41600000,
+    "patrimonio": 40343307
    },
    {
     "id": 9962213,
@@ -7698,12 +7698,6 @@
     "patrimonio": 65448055
    },
    {
-    "id": 14237999,
-    "saldo": 4623911,
-    "valor_equipo": 43830000,
-    "patrimonio": 48453911
-   },
-   {
     "id": 11403718,
     "saldo": 3896301,
     "valor_equipo": 52760000,
@@ -7714,6 +7708,12 @@
     "saldo": 4072692,
     "valor_equipo": 46660000,
     "patrimonio": 50732692
+   },
+   {
+    "id": 14237999,
+    "saldo": 4623911,
+    "valor_equipo": 43830000,
+    "patrimonio": 48453911
    },
    {
     "id": 9961690,
@@ -7740,16 +7740,16 @@
     "patrimonio": 36445106
    },
    {
-    "id": 9962118,
-    "saldo": -81693,
-    "valor_equipo": 41330000,
-    "patrimonio": 41248307
-   },
-   {
     "id": 12809840,
     "saldo": 4550693,
     "valor_equipo": 36040000,
     "patrimonio": 40590693
+   },
+   {
+    "id": 9962118,
+    "saldo": -81693,
+    "valor_equipo": 41330000,
+    "patrimonio": 41248307
    },
    {
     "id": 9962213,
@@ -7787,12 +7787,6 @@
     "patrimonio": 65588055
    },
    {
-    "id": 14237999,
-    "saldo": 4623911,
-    "valor_equipo": 44190000,
-    "patrimonio": 48813911
-   },
-   {
     "id": 11403718,
     "saldo": 3896301,
     "valor_equipo": 52900000,
@@ -7803,6 +7797,12 @@
     "saldo": 4072692,
     "valor_equipo": 47040000,
     "patrimonio": 51112692
+   },
+   {
+    "id": 14237999,
+    "saldo": 4623911,
+    "valor_equipo": 44190000,
+    "patrimonio": 48813911
    },
    {
     "id": 9961690,
@@ -7829,16 +7829,16 @@
     "patrimonio": 36265106
    },
    {
-    "id": 9962118,
-    "saldo": -81693,
-    "valor_equipo": 41100000,
-    "patrimonio": 41018307
-   },
-   {
     "id": 12809840,
     "saldo": 4550693,
     "valor_equipo": 35900000,
     "patrimonio": 40450693
+   },
+   {
+    "id": 9962118,
+    "saldo": -81693,
+    "valor_equipo": 41100000,
+    "patrimonio": 41018307
    },
    {
     "id": 9962213,
@@ -7876,12 +7876,6 @@
     "patrimonio": 64284057
    },
    {
-    "id": 14237999,
-    "saldo": 4623911,
-    "valor_equipo": 44630000,
-    "patrimonio": 49253911
-   },
-   {
     "id": 11403718,
     "saldo": 3896301,
     "valor_equipo": 53170000,
@@ -7892,6 +7886,12 @@
     "saldo": 4072692,
     "valor_equipo": 47440000,
     "patrimonio": 51512692
+   },
+   {
+    "id": 14237999,
+    "saldo": 4623911,
+    "valor_equipo": 44630000,
+    "patrimonio": 49253911
    },
    {
     "id": 9961690,
@@ -7918,16 +7918,16 @@
     "patrimonio": 36255106
    },
    {
-    "id": 9962118,
-    "saldo": -448695,
-    "valor_equipo": 41120000,
-    "patrimonio": 40671305
-   },
-   {
     "id": 12809840,
     "saldo": 4550693,
     "valor_equipo": 35900000,
     "patrimonio": 40450693
+   },
+   {
+    "id": 9962118,
+    "saldo": -448695,
+    "valor_equipo": 41120000,
+    "patrimonio": 40671305
    },
    {
     "id": 9962213,
@@ -7965,12 +7965,6 @@
     "patrimonio": 64634057
    },
    {
-    "id": 14237999,
-    "saldo": 4623911,
-    "valor_equipo": 45010000,
-    "patrimonio": 49633911
-   },
-   {
     "id": 11403718,
     "saldo": 3896301,
     "valor_equipo": 53330000,
@@ -7981,6 +7975,12 @@
     "saldo": 4072692,
     "valor_equipo": 47780000,
     "patrimonio": 51852692
+   },
+   {
+    "id": 14237999,
+    "saldo": 4623911,
+    "valor_equipo": 45010000,
+    "patrimonio": 49633911
    },
    {
     "id": 9961690,
@@ -8007,16 +8007,16 @@
     "patrimonio": 36225106
    },
    {
-    "id": 9962118,
-    "saldo": 510105,
-    "valor_equipo": 40190000,
-    "patrimonio": 40700105
-   },
-   {
     "id": 12809840,
     "saldo": 4550693,
     "valor_equipo": 35900000,
     "patrimonio": 40450693
+   },
+   {
+    "id": 9962118,
+    "saldo": 510105,
+    "valor_equipo": 40190000,
+    "patrimonio": 40700105
    },
    {
     "id": 9962213,
@@ -8054,12 +8054,6 @@
     "patrimonio": 64964057
    },
    {
-    "id": 14237999,
-    "saldo": 6490934,
-    "valor_equipo": 43110000,
-    "patrimonio": 49600934
-   },
-   {
     "id": 11403718,
     "saldo": 3896301,
     "valor_equipo": 53460000,
@@ -8070,6 +8064,12 @@
     "saldo": 4072692,
     "valor_equipo": 48050000,
     "patrimonio": 52122692
+   },
+   {
+    "id": 14237999,
+    "saldo": 6490934,
+    "valor_equipo": 43110000,
+    "patrimonio": 49600934
    },
    {
     "id": 9961690,
@@ -8096,16 +8096,16 @@
     "patrimonio": 36185106
    },
    {
-    "id": 9962118,
-    "saldo": 510105,
-    "valor_equipo": 40190000,
-    "patrimonio": 40700105
-   },
-   {
     "id": 12809840,
     "saldo": 4550693,
     "valor_equipo": 35840000,
     "patrimonio": 40390693
+   },
+   {
+    "id": 9962118,
+    "saldo": 510105,
+    "valor_equipo": 40190000,
+    "patrimonio": 40700105
    },
    {
     "id": 9962213,
@@ -8143,12 +8143,6 @@
     "patrimonio": 65224057
    },
    {
-    "id": 14237999,
-    "saldo": 6490934,
-    "valor_equipo": 43550000,
-    "patrimonio": 50040934
-   },
-   {
     "id": 11403718,
     "saldo": 3896301,
     "valor_equipo": 53530000,
@@ -8159,6 +8153,12 @@
     "saldo": 4072692,
     "valor_equipo": 48340000,
     "patrimonio": 52412692
+   },
+   {
+    "id": 14237999,
+    "saldo": 6490934,
+    "valor_equipo": 43550000,
+    "patrimonio": 50040934
    },
    {
     "id": 9961690,
@@ -8185,16 +8185,16 @@
     "patrimonio": 36225106
    },
    {
-    "id": 9962118,
-    "saldo": 510105,
-    "valor_equipo": 40200000,
-    "patrimonio": 40710105
-   },
-   {
     "id": 12809840,
     "saldo": 4550693,
     "valor_equipo": 35800000,
     "patrimonio": 40350693
+   },
+   {
+    "id": 9962118,
+    "saldo": 510105,
+    "valor_equipo": 40200000,
+    "patrimonio": 40710105
    },
    {
     "id": 9962213,
@@ -8232,12 +8232,6 @@
     "patrimonio": 64281058
    },
    {
-    "id": 14237999,
-    "saldo": 3557601,
-    "valor_equipo": 46660000,
-    "patrimonio": 50217601
-   },
-   {
     "id": 11403718,
     "saldo": 5174901,
     "valor_equipo": 52010000,
@@ -8248,6 +8242,12 @@
     "saldo": 8519792,
     "valor_equipo": 43840000,
     "patrimonio": 52359792
+   },
+   {
+    "id": 14237999,
+    "saldo": 3557601,
+    "valor_equipo": 46660000,
+    "patrimonio": 50217601
    },
    {
     "id": 9961690,
@@ -8274,16 +8274,16 @@
     "patrimonio": 36205106
    },
    {
-    "id": 9962118,
-    "saldo": 510105,
-    "valor_equipo": 40270000,
-    "patrimonio": 40780105
-   },
-   {
     "id": 12809840,
     "saldo": 4550693,
     "valor_equipo": 35430000,
     "patrimonio": 39980693
+   },
+   {
+    "id": 9962118,
+    "saldo": 510105,
+    "valor_equipo": 40270000,
+    "patrimonio": 40780105
    },
    {
     "id": 9962213,
@@ -8321,12 +8321,6 @@
     "patrimonio": 66746058
    },
    {
-    "id": 14237999,
-    "saldo": 5167601,
-    "valor_equipo": 47150000,
-    "patrimonio": 52317601
-   },
-   {
     "id": 11403718,
     "saldo": 5744901,
     "valor_equipo": 54130000,
@@ -8337,6 +8331,12 @@
     "saldo": 10379792,
     "valor_equipo": 44410000,
     "patrimonio": 54789792
+   },
+   {
+    "id": 14237999,
+    "saldo": 5167601,
+    "valor_equipo": 47150000,
+    "patrimonio": 52317601
    },
    {
     "id": 9961690,
@@ -8363,16 +8363,16 @@
     "patrimonio": 37185106
    },
    {
-    "id": 9962118,
-    "saldo": 860105,
-    "valor_equipo": 40290000,
-    "patrimonio": 41150105
-   },
-   {
     "id": 12809840,
     "saldo": 5835693,
     "valor_equipo": 34900000,
     "patrimonio": 40735693
+   },
+   {
+    "id": 9962118,
+    "saldo": 860105,
+    "valor_equipo": 40290000,
+    "patrimonio": 41150105
    },
    {
     "id": 9962213,
@@ -8410,12 +8410,6 @@
     "patrimonio": 66714859
    },
    {
-    "id": 14237999,
-    "saldo": 6431601,
-    "valor_equipo": 46200000,
-    "patrimonio": 52631601
-   },
-   {
     "id": 11403718,
     "saldo": 2048901,
     "valor_equipo": 57540000,
@@ -8426,6 +8420,12 @@
     "saldo": 10379792,
     "valor_equipo": 44800000,
     "patrimonio": 55179792
+   },
+   {
+    "id": 14237999,
+    "saldo": 6431601,
+    "valor_equipo": 46200000,
+    "patrimonio": 52631601
    },
    {
     "id": 9961690,
@@ -8452,16 +8452,16 @@
     "patrimonio": 37115106
    },
    {
-    "id": 9962118,
-    "saldo": 860105,
-    "valor_equipo": 40260000,
-    "patrimonio": 41120105
-   },
-   {
     "id": 12809840,
     "saldo": 5835693,
     "valor_equipo": 34380000,
     "patrimonio": 40215693
+   },
+   {
+    "id": 9962118,
+    "saldo": 860105,
+    "valor_equipo": 40260000,
+    "patrimonio": 41120105
    },
    {
     "id": 9962213,
@@ -8499,12 +8499,6 @@
     "patrimonio": 67084859
    },
    {
-    "id": 14237999,
-    "saldo": 6431601,
-    "valor_equipo": 46690000,
-    "patrimonio": 53121601
-   },
-   {
     "id": 11403718,
     "saldo": 2048901,
     "valor_equipo": 57720000,
@@ -8515,6 +8509,12 @@
     "saldo": 10379792,
     "valor_equipo": 45320000,
     "patrimonio": 55699792
+   },
+   {
+    "id": 14237999,
+    "saldo": 6431601,
+    "valor_equipo": 46690000,
+    "patrimonio": 53121601
    },
    {
     "id": 9961690,
@@ -8541,16 +8541,16 @@
     "patrimonio": 37175106
    },
    {
-    "id": 9962118,
-    "saldo": 860105,
-    "valor_equipo": 40360000,
-    "patrimonio": 41220105
-   },
-   {
     "id": 12809840,
     "saldo": 5835693,
     "valor_equipo": 34080000,
     "patrimonio": 39915693
+   },
+   {
+    "id": 9962118,
+    "saldo": 860105,
+    "valor_equipo": 40360000,
+    "patrimonio": 41220105
    },
    {
     "id": 9962213,
@@ -8588,12 +8588,6 @@
     "patrimonio": 67443859
    },
    {
-    "id": 14237999,
-    "saldo": 334259,
-    "valor_equipo": 52200000,
-    "patrimonio": 52534259
-   },
-   {
     "id": 11403718,
     "saldo": 2048901,
     "valor_equipo": 57790000,
@@ -8604,6 +8598,12 @@
     "saldo": 8467792,
     "valor_equipo": 47500000,
     "patrimonio": 55967792
+   },
+   {
+    "id": 14237999,
+    "saldo": 334259,
+    "valor_equipo": 52200000,
+    "patrimonio": 52534259
    },
    {
     "id": 9961690,
@@ -8630,16 +8630,16 @@
     "patrimonio": 37215106
    },
    {
-    "id": 9962118,
-    "saldo": 27704,
-    "valor_equipo": 40950000,
-    "patrimonio": 40977704
-   },
-   {
     "id": 12809840,
     "saldo": 5835693,
     "valor_equipo": 33880000,
     "patrimonio": 39715693
+   },
+   {
+    "id": 9962118,
+    "saldo": 27704,
+    "valor_equipo": 40950000,
+    "patrimonio": 40977704
    },
    {
     "id": 9962213,
@@ -8677,12 +8677,6 @@
     "patrimonio": 67713859
    },
    {
-    "id": 14237999,
-    "saldo": 334259,
-    "valor_equipo": 52690000,
-    "patrimonio": 53024259
-   },
-   {
     "id": 11403718,
     "saldo": 2048901,
     "valor_equipo": 57830000,
@@ -8693,6 +8687,12 @@
     "saldo": 8467792,
     "valor_equipo": 48040000,
     "patrimonio": 56507792
+   },
+   {
+    "id": 14237999,
+    "saldo": 334259,
+    "valor_equipo": 52690000,
+    "patrimonio": 53024259
    },
    {
     "id": 9961690,
@@ -8719,16 +8719,16 @@
     "patrimonio": 37215106
    },
    {
-    "id": 9962118,
-    "saldo": 27704,
-    "valor_equipo": 41000000,
-    "patrimonio": 41027704
-   },
-   {
     "id": 12809840,
     "saldo": 5835693,
     "valor_equipo": 33690000,
     "patrimonio": 39525693
+   },
+   {
+    "id": 9962118,
+    "saldo": 27704,
+    "valor_equipo": 41000000,
+    "patrimonio": 41027704
    },
    {
     "id": 9962213,
@@ -8766,12 +8766,6 @@
     "patrimonio": 67993859
    },
    {
-    "id": 14237999,
-    "saldo": 680259,
-    "valor_equipo": 52860000,
-    "patrimonio": 53540259
-   },
-   {
     "id": 11403718,
     "saldo": -5589099,
     "valor_equipo": 64320000,
@@ -8782,6 +8776,12 @@
     "saldo": 8232192,
     "valor_equipo": 48730000,
     "patrimonio": 56962192
+   },
+   {
+    "id": 14237999,
+    "saldo": 680259,
+    "valor_equipo": 52860000,
+    "patrimonio": 53540259
    },
    {
     "id": 9961690,
@@ -8808,16 +8808,16 @@
     "patrimonio": 37285106
    },
    {
-    "id": 9962118,
-    "saldo": 27704,
-    "valor_equipo": 41060000,
-    "patrimonio": 41087704
-   },
-   {
     "id": 12809840,
     "saldo": 5835693,
     "valor_equipo": 33640000,
     "patrimonio": 39475693
+   },
+   {
+    "id": 9962118,
+    "saldo": 27704,
+    "valor_equipo": 41060000,
+    "patrimonio": 41087704
    },
    {
     "id": 9962213,
@@ -8855,12 +8855,6 @@
     "patrimonio": 71033859
    },
    {
-    "id": 14237999,
-    "saldo": 3635259,
-    "valor_equipo": 53280000,
-    "patrimonio": 56915259
-   },
-   {
     "id": 11403718,
     "saldo": -2964099,
     "valor_equipo": 64680000,
@@ -8871,6 +8865,12 @@
     "saldo": 10385092,
     "valor_equipo": 49070000,
     "patrimonio": 59455092
+   },
+   {
+    "id": 14237999,
+    "saldo": 3635259,
+    "valor_equipo": 53280000,
+    "patrimonio": 56915259
    },
    {
     "id": 9961690,
@@ -8897,16 +8897,16 @@
     "patrimonio": 39230106
    },
    {
-    "id": 9962118,
-    "saldo": -72296,
-    "valor_equipo": 40980000,
-    "patrimonio": 40907704
-   },
-   {
     "id": 12809840,
     "saldo": 7430693,
     "valor_equipo": 33480000,
     "patrimonio": 40910693
+   },
+   {
+    "id": 9962118,
+    "saldo": -72296,
+    "valor_equipo": 40980000,
+    "patrimonio": 40907704
    },
    {
     "id": 9962213,
@@ -8944,12 +8944,6 @@
     "patrimonio": 70926860
    },
    {
-    "id": 14237999,
-    "saldo": 3635259,
-    "valor_equipo": 53630000,
-    "patrimonio": 57265259
-   },
-   {
     "id": 11403718,
     "saldo": -2964099,
     "valor_equipo": 64970000,
@@ -8960,6 +8954,12 @@
     "saldo": 10546292,
     "valor_equipo": 49390000,
     "patrimonio": 59936292
+   },
+   {
+    "id": 14237999,
+    "saldo": 3635259,
+    "valor_equipo": 53630000,
+    "patrimonio": 57265259
    },
    {
     "id": 9961690,
@@ -8986,16 +8986,16 @@
     "patrimonio": 39060106
    },
    {
-    "id": 9962118,
-    "saldo": -72296,
-    "valor_equipo": 40730000,
-    "patrimonio": 40657704
-   },
-   {
     "id": 12809840,
     "saldo": 7430693,
     "valor_equipo": 33020000,
     "patrimonio": 40450693
+   },
+   {
+    "id": 9962118,
+    "saldo": -72296,
+    "valor_equipo": 40730000,
+    "patrimonio": 40657704
    },
    {
     "id": 9962213,
@@ -9033,12 +9033,6 @@
     "patrimonio": 71196860
    },
    {
-    "id": 14237999,
-    "saldo": 4947759,
-    "valor_equipo": 52720000,
-    "patrimonio": 57667759
-   },
-   {
     "id": 11403718,
     "saldo": -2964099,
     "valor_equipo": 65310000,
@@ -9049,6 +9043,12 @@
     "saldo": 7546292,
     "valor_equipo": 52680000,
     "patrimonio": 60226292
+   },
+   {
+    "id": 14237999,
+    "saldo": 4947759,
+    "valor_equipo": 52720000,
+    "patrimonio": 57667759
    },
    {
     "id": 9961690,
@@ -9075,16 +9075,16 @@
     "patrimonio": 38980106
    },
    {
-    "id": 9962118,
-    "saldo": -72296,
-    "valor_equipo": 40590000,
-    "patrimonio": 40517704
-   },
-   {
     "id": 12809840,
     "saldo": 7430693,
     "valor_equipo": 32890000,
     "patrimonio": 40320693
+   },
+   {
+    "id": 9962118,
+    "saldo": -72296,
+    "valor_equipo": 40590000,
+    "patrimonio": 40517704
    },
    {
     "id": 9962213,
@@ -9122,12 +9122,6 @@
     "patrimonio": 71346860
    },
    {
-    "id": 14237999,
-    "saldo": 4947759,
-    "valor_equipo": 53050000,
-    "patrimonio": 57997759
-   },
-   {
     "id": 11403718,
     "saldo": -2964099,
     "valor_equipo": 65520000,
@@ -9138,6 +9132,12 @@
     "saldo": 1436092,
     "valor_equipo": 58520000,
     "patrimonio": 59956092
+   },
+   {
+    "id": 14237999,
+    "saldo": 4947759,
+    "valor_equipo": 53050000,
+    "patrimonio": 57997759
    },
    {
     "id": 9961690,
@@ -9164,16 +9164,16 @@
     "patrimonio": 38880106
    },
    {
-    "id": 9962118,
-    "saldo": 6516504,
-    "valor_equipo": 33830000,
-    "patrimonio": 40346504
-   },
-   {
     "id": 12809840,
     "saldo": 7430693,
     "valor_equipo": 32740000,
     "patrimonio": 40170693
+   },
+   {
+    "id": 9962118,
+    "saldo": 6516504,
+    "valor_equipo": 33830000,
+    "patrimonio": 40346504
    },
    {
     "id": 9962213,
@@ -9211,12 +9211,6 @@
     "patrimonio": 71586860
    },
    {
-    "id": 14237999,
-    "saldo": 4947759,
-    "valor_equipo": 53460000,
-    "patrimonio": 58407759
-   },
-   {
     "id": 11403718,
     "saldo": -2964099,
     "valor_equipo": 65890000,
@@ -9227,6 +9221,12 @@
     "saldo": 1436092,
     "valor_equipo": 58940000,
     "patrimonio": 60376092
+   },
+   {
+    "id": 14237999,
+    "saldo": 4947759,
+    "valor_equipo": 53460000,
+    "patrimonio": 58407759
    },
    {
     "id": 9961690,
@@ -9253,16 +9253,16 @@
     "patrimonio": 38910106
    },
    {
-    "id": 9962118,
-    "saldo": 6516504,
-    "valor_equipo": 33690000,
-    "patrimonio": 40206504
-   },
-   {
     "id": 12809840,
     "saldo": 7430693,
     "valor_equipo": 32690000,
     "patrimonio": 40120693
+   },
+   {
+    "id": 9962118,
+    "saldo": 6516504,
+    "valor_equipo": 33690000,
+    "patrimonio": 40206504
    },
    {
     "id": 9962213,
@@ -9300,12 +9300,6 @@
     "patrimonio": 71826860
    },
    {
-    "id": 14237999,
-    "saldo": 4947759,
-    "valor_equipo": 53880000,
-    "patrimonio": 58827759
-   },
-   {
     "id": 11403718,
     "saldo": -4749099,
     "valor_equipo": 67490000,
@@ -9316,6 +9310,12 @@
     "saldo": 3324692,
     "valor_equipo": 57350000,
     "patrimonio": 60674692
+   },
+   {
+    "id": 14237999,
+    "saldo": 4947759,
+    "valor_equipo": 53880000,
+    "patrimonio": 58827759
    },
    {
     "id": 9961690,
@@ -9342,16 +9342,16 @@
     "patrimonio": 38920106
    },
    {
-    "id": 9962118,
-    "saldo": 6516504,
-    "valor_equipo": 33620000,
-    "patrimonio": 40136504
-   },
-   {
     "id": 12809840,
     "saldo": 7430693,
     "valor_equipo": 32550000,
     "patrimonio": 39980693
+   },
+   {
+    "id": 9962118,
+    "saldo": 6516504,
+    "valor_equipo": 33620000,
+    "patrimonio": 40136504
    },
    {
     "id": 9962213,
@@ -9389,12 +9389,6 @@
     "patrimonio": 72016860
    },
    {
-    "id": 14237999,
-    "saldo": 4947759,
-    "valor_equipo": 54260000,
-    "patrimonio": 59207759
-   },
-   {
     "id": 11403718,
     "saldo": -4749099,
     "valor_equipo": 67880000,
@@ -9405,6 +9399,12 @@
     "saldo": 3324692,
     "valor_equipo": 57660000,
     "patrimonio": 60984692
+   },
+   {
+    "id": 14237999,
+    "saldo": 4947759,
+    "valor_equipo": 54260000,
+    "patrimonio": 59207759
    },
    {
     "id": 9961690,
@@ -9431,16 +9431,16 @@
     "patrimonio": 38860106
    },
    {
-    "id": 9962118,
-    "saldo": 6516504,
-    "valor_equipo": 33530000,
-    "patrimonio": 40046504
-   },
-   {
     "id": 12809840,
     "saldo": 7430693,
     "valor_equipo": 32420000,
     "patrimonio": 39850693
+   },
+   {
+    "id": 9962118,
+    "saldo": 6516504,
+    "valor_equipo": 33530000,
+    "patrimonio": 40046504
    },
    {
     "id": 9962213,
@@ -9478,12 +9478,6 @@
     "patrimonio": 72146860
    },
    {
-    "id": 14237999,
-    "saldo": 4947759,
-    "valor_equipo": 54620000,
-    "patrimonio": 59567759
-   },
-   {
     "id": 11403718,
     "saldo": -4749099,
     "valor_equipo": 68160000,
@@ -9494,6 +9488,12 @@
     "saldo": -1000308,
     "valor_equipo": 62050000,
     "patrimonio": 61049692
+   },
+   {
+    "id": 14237999,
+    "saldo": 4947759,
+    "valor_equipo": 54620000,
+    "patrimonio": 59567759
    },
    {
     "id": 9961690,
@@ -9520,16 +9520,16 @@
     "patrimonio": 38850106
    },
    {
-    "id": 9962118,
-    "saldo": -339051,
-    "valor_equipo": 39230000,
-    "patrimonio": 38890949
-   },
-   {
     "id": 12809840,
     "saldo": 7430693,
     "valor_equipo": 32290000,
     "patrimonio": 39720693
+   },
+   {
+    "id": 9962118,
+    "saldo": -339051,
+    "valor_equipo": 39230000,
+    "patrimonio": 38890949
    },
    {
     "id": 9962213,
@@ -9567,12 +9567,6 @@
     "patrimonio": 72286860
    },
    {
-    "id": 14237999,
-    "saldo": 4947759,
-    "valor_equipo": 54930000,
-    "patrimonio": 59877759
-   },
-   {
     "id": 11403718,
     "saldo": -4749099,
     "valor_equipo": 68380000,
@@ -9583,6 +9577,12 @@
     "saldo": 8792,
     "valor_equipo": 61390000,
     "patrimonio": 61398792
+   },
+   {
+    "id": 14237999,
+    "saldo": 4947759,
+    "valor_equipo": 54930000,
+    "patrimonio": 59877759
    },
    {
     "id": 9961690,
@@ -9609,16 +9609,16 @@
     "patrimonio": 38820106
    },
    {
-    "id": 9962118,
-    "saldo": -339051,
-    "valor_equipo": 39060000,
-    "patrimonio": 38720949
-   },
-   {
     "id": 12809840,
     "saldo": 7430693,
     "valor_equipo": 32180000,
     "patrimonio": 39610693
+   },
+   {
+    "id": 9962118,
+    "saldo": -339051,
+    "valor_equipo": 39060000,
+    "patrimonio": 38720949
    },
    {
     "id": 9962213,
@@ -9656,12 +9656,6 @@
     "patrimonio": 72329861
    },
    {
-    "id": 14237999,
-    "saldo": 4947759,
-    "valor_equipo": 55300000,
-    "patrimonio": 60247759
-   },
-   {
     "id": 11403718,
     "saldo": -2580699,
     "valor_equipo": 66250000,
@@ -9672,6 +9666,12 @@
     "saldo": 8792,
     "valor_equipo": 61810000,
     "patrimonio": 61818792
+   },
+   {
+    "id": 14237999,
+    "saldo": 4947759,
+    "valor_equipo": 55300000,
+    "patrimonio": 60247759
    },
    {
     "id": 9961690,
@@ -9698,16 +9698,16 @@
     "patrimonio": 38790106
    },
    {
-    "id": 9962118,
-    "saldo": 91149,
-    "valor_equipo": 38430000,
-    "patrimonio": 38521149
-   },
-   {
     "id": 12809840,
     "saldo": 7430693,
     "valor_equipo": 32090000,
     "patrimonio": 39520693
+   },
+   {
+    "id": 9962118,
+    "saldo": 91149,
+    "valor_equipo": 38430000,
+    "patrimonio": 38521149
    },
    {
     "id": 9962213,
@@ -9745,12 +9745,6 @@
     "patrimonio": 72429861
    },
    {
-    "id": 14237999,
-    "saldo": 4947759,
-    "valor_equipo": 55640000,
-    "patrimonio": 60587759
-   },
-   {
     "id": 11403718,
     "saldo": -2580699,
     "valor_equipo": 66450000,
@@ -9761,6 +9755,12 @@
     "saldo": 8792,
     "valor_equipo": 62180000,
     "patrimonio": 62188792
+   },
+   {
+    "id": 14237999,
+    "saldo": 4947759,
+    "valor_equipo": 55640000,
+    "patrimonio": 60587759
    },
    {
     "id": 9961690,
@@ -9787,16 +9787,16 @@
     "patrimonio": 38750106
    },
    {
-    "id": 9962118,
-    "saldo": 91149,
-    "valor_equipo": 38200000,
-    "patrimonio": 38291149
-   },
-   {
     "id": 12809840,
     "saldo": 7430693,
     "valor_equipo": 32030000,
     "patrimonio": 39460693
+   },
+   {
+    "id": 9962118,
+    "saldo": 91149,
+    "valor_equipo": 38200000,
+    "patrimonio": 38291149
    },
    {
     "id": 9962213,
@@ -9834,12 +9834,6 @@
     "patrimonio": 72419861
    },
    {
-    "id": 14237999,
-    "saldo": 4947759,
-    "valor_equipo": 56010000,
-    "patrimonio": 60957759
-   },
-   {
     "id": 11403718,
     "saldo": 57701,
     "valor_equipo": 63930000,
@@ -9850,6 +9844,12 @@
     "saldo": 8792,
     "valor_equipo": 62460000,
     "patrimonio": 62468792
+   },
+   {
+    "id": 14237999,
+    "saldo": 4947759,
+    "valor_equipo": 56010000,
+    "patrimonio": 60957759
    },
    {
     "id": 9961690,
@@ -9876,16 +9876,16 @@
     "patrimonio": 38710106
    },
    {
-    "id": 9962118,
-    "saldo": 91149,
-    "valor_equipo": 38040000,
-    "patrimonio": 38131149
-   },
-   {
     "id": 12809840,
     "saldo": 7430693,
     "valor_equipo": 32010000,
     "patrimonio": 39440693
+   },
+   {
+    "id": 9962118,
+    "saldo": 91149,
+    "valor_equipo": 38040000,
+    "patrimonio": 38131149
    },
    {
     "id": 9962213,
@@ -9923,12 +9923,6 @@
     "patrimonio": 72359861
    },
    {
-    "id": 14237999,
-    "saldo": 4947759,
-    "valor_equipo": 56310000,
-    "patrimonio": 61257759
-   },
-   {
     "id": 11403718,
     "saldo": 57701,
     "valor_equipo": 64170000,
@@ -9939,6 +9933,12 @@
     "saldo": 2847592,
     "valor_equipo": 59910000,
     "patrimonio": 62757592
+   },
+   {
+    "id": 14237999,
+    "saldo": 4947759,
+    "valor_equipo": 56310000,
+    "patrimonio": 61257759
    },
    {
     "id": 9961690,
@@ -9965,16 +9965,16 @@
     "patrimonio": 38610106
    },
    {
-    "id": 9962118,
-    "saldo": 91149,
-    "valor_equipo": 37870000,
-    "patrimonio": 37961149
-   },
-   {
     "id": 12809840,
     "saldo": 7430693,
     "valor_equipo": 31930000,
     "patrimonio": 39360693
+   },
+   {
+    "id": 9962118,
+    "saldo": 91149,
+    "valor_equipo": 37870000,
+    "patrimonio": 37961149
    },
    {
     "id": 9962213,
@@ -10012,12 +10012,6 @@
     "patrimonio": 72269861
    },
    {
-    "id": 14237999,
-    "saldo": -2327796,
-    "valor_equipo": 63160000,
-    "patrimonio": 60832204
-   },
-   {
     "id": 11403718,
     "saldo": 57701,
     "valor_equipo": 64420000,
@@ -10028,6 +10022,12 @@
     "saldo": -7259408,
     "valor_equipo": 69730000,
     "patrimonio": 62470592
+   },
+   {
+    "id": 14237999,
+    "saldo": -2327796,
+    "valor_equipo": 63160000,
+    "patrimonio": 60832204
    },
    {
     "id": 9961690,
@@ -10054,16 +10054,16 @@
     "patrimonio": 38630106
    },
    {
-    "id": 9962118,
-    "saldo": 91149,
-    "valor_equipo": 37800000,
-    "patrimonio": 37891149
-   },
-   {
     "id": 12809840,
     "saldo": 7430693,
     "valor_equipo": 31930000,
     "patrimonio": 39360693
+   },
+   {
+    "id": 9962118,
+    "saldo": 91149,
+    "valor_equipo": 37800000,
+    "patrimonio": 37891149
    },
    {
     "id": 9962213,
@@ -10101,12 +10101,6 @@
     "patrimonio": 72552661
    },
    {
-    "id": 14237999,
-    "saldo": -2327796,
-    "valor_equipo": 63580000,
-    "patrimonio": 61252204
-   },
-   {
     "id": 11403718,
     "saldo": 57701,
     "valor_equipo": 64750000,
@@ -10117,6 +10111,12 @@
     "saldo": -7259408,
     "valor_equipo": 70080000,
     "patrimonio": 62820592
+   },
+   {
+    "id": 14237999,
+    "saldo": -2327796,
+    "valor_equipo": 63580000,
+    "patrimonio": 61252204
    },
    {
     "id": 9961690,
@@ -10143,16 +10143,16 @@
     "patrimonio": 38570106
    },
    {
-    "id": 9962118,
-    "saldo": 91149,
-    "valor_equipo": 37830000,
-    "patrimonio": 37921149
-   },
-   {
     "id": 12809840,
     "saldo": 7430693,
     "valor_equipo": 31780000,
     "patrimonio": 39210693
+   },
+   {
+    "id": 9962118,
+    "saldo": 91149,
+    "valor_equipo": 37830000,
+    "patrimonio": 37921149
    },
    {
     "id": 9962213,
@@ -10190,12 +10190,6 @@
     "patrimonio": 75040662
    },
    {
-    "id": 14237999,
-    "saldo": -1850573,
-    "valor_equipo": 65300000,
-    "patrimonio": 63449427
-   },
-   {
     "id": 11403718,
     "saldo": 2542701,
     "valor_equipo": 65090000,
@@ -10206,6 +10200,12 @@
     "saldo": -4929408,
     "valor_equipo": 70290000,
     "patrimonio": 65360592
+   },
+   {
+    "id": 14237999,
+    "saldo": -1850573,
+    "valor_equipo": 65300000,
+    "patrimonio": 63449427
    },
    {
     "id": 9961690,
@@ -10232,16 +10232,16 @@
     "patrimonio": 39630106
    },
    {
-    "id": 9962118,
-    "saldo": 3426149,
-    "valor_equipo": 37840000,
-    "patrimonio": 41266149
-   },
-   {
     "id": 12809840,
     "saldo": 9015693,
     "valor_equipo": 31480000,
     "patrimonio": 40495693
+   },
+   {
+    "id": 9962118,
+    "saldo": 3426149,
+    "valor_equipo": 37840000,
+    "patrimonio": 41266149
    },
    {
     "id": 9962213,
@@ -10279,12 +10279,6 @@
     "patrimonio": 75200662
    },
    {
-    "id": 14237999,
-    "saldo": 3280027,
-    "valor_equipo": 60640000,
-    "patrimonio": 63920027
-   },
-   {
     "id": 11403718,
     "saldo": 4189701,
     "valor_equipo": 63800000,
@@ -10295,6 +10289,12 @@
     "saldo": -1987508,
     "valor_equipo": 67450000,
     "patrimonio": 65462492
+   },
+   {
+    "id": 14237999,
+    "saldo": 3280027,
+    "valor_equipo": 60640000,
+    "patrimonio": 63920027
    },
    {
     "id": 9961690,
@@ -10321,16 +10321,16 @@
     "patrimonio": 39540106
    },
    {
-    "id": 9962118,
-    "saldo": 3426149,
-    "valor_equipo": 37940000,
-    "patrimonio": 41366149
-   },
-   {
     "id": 12809840,
     "saldo": 9015693,
     "valor_equipo": 31280000,
     "patrimonio": 40295693
+   },
+   {
+    "id": 9962118,
+    "saldo": 3426149,
+    "valor_equipo": 37940000,
+    "patrimonio": 41366149
    },
    {
     "id": 9962213,
@@ -10368,12 +10368,6 @@
     "patrimonio": 75430662
    },
    {
-    "id": 14237999,
-    "saldo": 1391139,
-    "valor_equipo": 62540000,
-    "patrimonio": 63931139
-   },
-   {
     "id": 11403718,
     "saldo": 4189701,
     "valor_equipo": 64220000,
@@ -10384,6 +10378,12 @@
     "saldo": 109292,
     "valor_equipo": 65400000,
     "patrimonio": 65509292
+   },
+   {
+    "id": 14237999,
+    "saldo": 1391139,
+    "valor_equipo": 62540000,
+    "patrimonio": 63931139
    },
    {
     "id": 9961690,
@@ -10410,16 +10410,16 @@
     "patrimonio": 39520106
    },
    {
-    "id": 9962118,
-    "saldo": 665305,
-    "valor_equipo": 39250000,
-    "patrimonio": 39915305
-   },
-   {
     "id": 12809840,
     "saldo": 9015693,
     "valor_equipo": 31220000,
     "patrimonio": 40235693
+   },
+   {
+    "id": 9962118,
+    "saldo": 665305,
+    "valor_equipo": 39250000,
+    "patrimonio": 39915305
    },
    {
     "id": 9962213,
@@ -10457,12 +10457,6 @@
     "patrimonio": 75670662
    },
    {
-    "id": 14237999,
-    "saldo": 1391139,
-    "valor_equipo": 63060000,
-    "patrimonio": 64451139
-   },
-   {
     "id": 11403718,
     "saldo": 4189701,
     "valor_equipo": 64620000,
@@ -10473,6 +10467,12 @@
     "saldo": 109292,
     "valor_equipo": 65430000,
     "patrimonio": 65539292
+   },
+   {
+    "id": 14237999,
+    "saldo": 1391139,
+    "valor_equipo": 63060000,
+    "patrimonio": 64451139
    },
    {
     "id": 9961690,
@@ -10499,16 +10499,16 @@
     "patrimonio": 39520106
    },
    {
-    "id": 9962118,
-    "saldo": 665305,
-    "valor_equipo": 39600000,
-    "patrimonio": 40265305
-   },
-   {
     "id": 12809840,
     "saldo": 9015693,
     "valor_equipo": 31240000,
     "patrimonio": 40255693
+   },
+   {
+    "id": 9962118,
+    "saldo": 665305,
+    "valor_equipo": 39600000,
+    "patrimonio": 40265305
    },
    {
     "id": 9962213,
@@ -10546,12 +10546,6 @@
     "patrimonio": 75443663
    },
    {
-    "id": 14237999,
-    "saldo": 1391139,
-    "valor_equipo": 63520000,
-    "patrimonio": 64911139
-   },
-   {
     "id": 11403718,
     "saldo": 2514701,
     "valor_equipo": 66340000,
@@ -10562,6 +10556,12 @@
     "saldo": 109292,
     "valor_equipo": 65490000,
     "patrimonio": 65599292
+   },
+   {
+    "id": 14237999,
+    "saldo": 1391139,
+    "valor_equipo": 63520000,
+    "patrimonio": 64911139
    },
    {
     "id": 9961690,
@@ -10588,16 +10588,16 @@
     "patrimonio": 39400106
    },
    {
-    "id": 9962118,
-    "saldo": 665305,
-    "valor_equipo": 39830000,
-    "patrimonio": 40495305
-   },
-   {
     "id": 12809840,
     "saldo": 9015693,
     "valor_equipo": 31220000,
     "patrimonio": 40235693
+   },
+   {
+    "id": 9962118,
+    "saldo": 665305,
+    "valor_equipo": 39830000,
+    "patrimonio": 40495305
    },
    {
     "id": 9962213,
@@ -10635,12 +10635,6 @@
     "patrimonio": 75803663
    },
    {
-    "id": 14237999,
-    "saldo": 3866839,
-    "valor_equipo": 61570000,
-    "patrimonio": 65436839
-   },
-   {
     "id": 11403718,
     "saldo": 5433201,
     "valor_equipo": 63750000,
@@ -10651,6 +10645,12 @@
     "saldo": 109292,
     "valor_equipo": 65740000,
     "patrimonio": 65849292
+   },
+   {
+    "id": 14237999,
+    "saldo": 3866839,
+    "valor_equipo": 61570000,
+    "patrimonio": 65436839
    },
    {
     "id": 9961690,
@@ -10677,16 +10677,16 @@
     "patrimonio": 39360106
    },
    {
-    "id": 9962118,
-    "saldo": 165305,
-    "valor_equipo": 40120000,
-    "patrimonio": 40285305
-   },
-   {
     "id": 12809840,
     "saldo": 9015693,
     "valor_equipo": 31190000,
     "patrimonio": 40205693
+   },
+   {
+    "id": 9962118,
+    "saldo": 165305,
+    "valor_equipo": 40120000,
+    "patrimonio": 40285305
    },
    {
     "id": 9962213,
@@ -10724,12 +10724,6 @@
     "patrimonio": 76113663
    },
    {
-    "id": 14237999,
-    "saldo": 3866839,
-    "valor_equipo": 61910000,
-    "patrimonio": 65776839
-   },
-   {
     "id": 11403718,
     "saldo": 5433201,
     "valor_equipo": 63940000,
@@ -10740,6 +10734,12 @@
     "saldo": 2587592,
     "valor_equipo": 63400000,
     "patrimonio": 65987592
+   },
+   {
+    "id": 14237999,
+    "saldo": 3866839,
+    "valor_equipo": 61910000,
+    "patrimonio": 65776839
    },
    {
     "id": 9961690,
@@ -10766,16 +10766,16 @@
     "patrimonio": 39380106
    },
    {
-    "id": 9962118,
-    "saldo": 165305,
-    "valor_equipo": 40370000,
-    "patrimonio": 40535305
-   },
-   {
     "id": 12809840,
     "saldo": 9015693,
     "valor_equipo": 31120000,
     "patrimonio": 40135693
+   },
+   {
+    "id": 9962118,
+    "saldo": 165305,
+    "valor_equipo": 40370000,
+    "patrimonio": 40535305
    },
    {
     "id": 9962213,
@@ -10813,12 +10813,6 @@
     "patrimonio": 78603663
    },
    {
-    "id": 14237999,
-    "saldo": 5651839,
-    "valor_equipo": 62190000,
-    "patrimonio": 67841839
-   },
-   {
     "id": 11403718,
     "saldo": 7788201,
     "valor_equipo": 64180000,
@@ -10829,6 +10823,12 @@
     "saldo": 4557592,
     "valor_equipo": 63620000,
     "patrimonio": 68177592
+   },
+   {
+    "id": 14237999,
+    "saldo": 5651839,
+    "valor_equipo": 62190000,
+    "patrimonio": 67841839
    },
    {
     "id": 9961690,
@@ -10855,16 +10855,16 @@
     "patrimonio": 41235106
    },
    {
-    "id": 9962118,
-    "saldo": 2335305,
-    "valor_equipo": 40650000,
-    "patrimonio": 42985305
-   },
-   {
     "id": 12809840,
     "saldo": 10275693,
     "valor_equipo": 31010000,
     "patrimonio": 41285693
+   },
+   {
+    "id": 9962118,
+    "saldo": 2335305,
+    "valor_equipo": 40650000,
+    "patrimonio": 42985305
    },
    {
     "id": 9962213,
@@ -10902,12 +10902,6 @@
     "patrimonio": 79143663
    },
    {
-    "id": 14237999,
-    "saldo": 5651839,
-    "valor_equipo": 62390000,
-    "patrimonio": 68041839
-   },
-   {
     "id": 11403718,
     "saldo": 7788201,
     "valor_equipo": 64440000,
@@ -10918,6 +10912,12 @@
     "saldo": 4557592,
     "valor_equipo": 63780000,
     "patrimonio": 68337592
+   },
+   {
+    "id": 14237999,
+    "saldo": 5651839,
+    "valor_equipo": 62390000,
+    "patrimonio": 68041839
    },
    {
     "id": 9961690,
@@ -10944,16 +10944,16 @@
     "patrimonio": 41375106
    },
    {
-    "id": 9962118,
-    "saldo": 2335305,
-    "valor_equipo": 40770000,
-    "patrimonio": 43105305
-   },
-   {
     "id": 12809840,
     "saldo": 2535693,
     "valor_equipo": 38410000,
     "patrimonio": 40945693
+   },
+   {
+    "id": 9962118,
+    "saldo": 2335305,
+    "valor_equipo": 40770000,
+    "patrimonio": 43105305
    },
    {
     "id": 9962213,
@@ -10991,12 +10991,6 @@
     "patrimonio": 80258663
    },
    {
-    "id": 14237999,
-    "saldo": 7396839,
-    "valor_equipo": 62640000,
-    "patrimonio": 70036839
-   },
-   {
     "id": 11403718,
     "saldo": 8898201,
     "valor_equipo": 64710000,
@@ -11007,6 +11001,12 @@
     "saldo": 5082592,
     "valor_equipo": 64000000,
     "patrimonio": 69082592
+   },
+   {
+    "id": 14237999,
+    "saldo": 7396839,
+    "valor_equipo": 62640000,
+    "patrimonio": 70036839
    },
    {
     "id": 9961690,
@@ -11033,16 +11033,16 @@
     "patrimonio": 42260106
    },
    {
-    "id": 9962118,
-    "saldo": 2910305,
-    "valor_equipo": 40630000,
-    "patrimonio": 43540305
-   },
-   {
     "id": 12809840,
     "saldo": 3285693,
     "valor_equipo": 38430000,
     "patrimonio": 41715693
+   },
+   {
+    "id": 9962118,
+    "saldo": 2910305,
+    "valor_equipo": 40630000,
+    "patrimonio": 43540305
    },
    {
     "id": 9962213,
@@ -11080,12 +11080,6 @@
     "patrimonio": 80508663
    },
    {
-    "id": 14237999,
-    "saldo": 5317951,
-    "valor_equipo": 64950000,
-    "patrimonio": 70267951
-   },
-   {
     "id": 11403718,
     "saldo": 2898201,
     "valor_equipo": 70460000,
@@ -11096,6 +11090,12 @@
     "saldo": 1097492,
     "valor_equipo": 67990000,
     "patrimonio": 69087492
+   },
+   {
+    "id": 14237999,
+    "saldo": 5317951,
+    "valor_equipo": 64950000,
+    "patrimonio": 70267951
    },
    {
     "id": 9961690,
@@ -11122,16 +11122,16 @@
     "patrimonio": 42460106
    },
    {
-    "id": 9962118,
-    "saldo": 1713305,
-    "valor_equipo": 41460000,
-    "patrimonio": 43173305
-   },
-   {
     "id": 12809840,
     "saldo": 3285693,
     "valor_equipo": 38570000,
     "patrimonio": 41855693
+   },
+   {
+    "id": 9962118,
+    "saldo": 1713305,
+    "valor_equipo": 41460000,
+    "patrimonio": 43173305
    },
    {
     "id": 9962213,
@@ -11169,12 +11169,6 @@
     "patrimonio": 80778663
    },
    {
-    "id": 14237999,
-    "saldo": 5317951,
-    "valor_equipo": 65320000,
-    "patrimonio": 70637951
-   },
-   {
     "id": 11403718,
     "saldo": 2898201,
     "valor_equipo": 70030000,
@@ -11185,6 +11179,12 @@
     "saldo": 1097492,
     "valor_equipo": 68390000,
     "patrimonio": 69487492
+   },
+   {
+    "id": 14237999,
+    "saldo": 5317951,
+    "valor_equipo": 65320000,
+    "patrimonio": 70637951
    },
    {
     "id": 9961690,
@@ -11211,16 +11211,16 @@
     "patrimonio": 42600106
    },
    {
-    "id": 9962118,
-    "saldo": 1713305,
-    "valor_equipo": 41490000,
-    "patrimonio": 43203305
-   },
-   {
     "id": 12809840,
     "saldo": 3285693,
     "valor_equipo": 38770000,
     "patrimonio": 42055693
+   },
+   {
+    "id": 9962118,
+    "saldo": 1713305,
+    "valor_equipo": 41490000,
+    "patrimonio": 43203305
    },
    {
     "id": 9962213,
@@ -11258,12 +11258,6 @@
     "patrimonio": 81088663
    },
    {
-    "id": 14237999,
-    "saldo": 5317951,
-    "valor_equipo": 65640000,
-    "patrimonio": 70957951
-   },
-   {
     "id": 11403718,
     "saldo": 2898201,
     "valor_equipo": 69950000,
@@ -11274,6 +11268,12 @@
     "saldo": 25492,
     "valor_equipo": 69920000,
     "patrimonio": 69945492
+   },
+   {
+    "id": 14237999,
+    "saldo": 5317951,
+    "valor_equipo": 65640000,
+    "patrimonio": 70957951
    },
    {
     "id": 9961690,
@@ -11300,16 +11300,16 @@
     "patrimonio": 42740106
    },
    {
-    "id": 9962118,
-    "saldo": 1713305,
-    "valor_equipo": 41570000,
-    "patrimonio": 43283305
-   },
-   {
     "id": 12809840,
     "saldo": 3285693,
     "valor_equipo": 39010000,
     "patrimonio": 42295693
+   },
+   {
+    "id": 9962118,
+    "saldo": 1713305,
+    "valor_equipo": 41570000,
+    "patrimonio": 43283305
    },
    {
     "id": 9962213,
@@ -11347,12 +11347,6 @@
     "patrimonio": 81228663
    },
    {
-    "id": 14237999,
-    "saldo": 5317951,
-    "valor_equipo": 66080000,
-    "patrimonio": 71397951
-   },
-   {
     "id": 11403718,
     "saldo": 2898201,
     "valor_equipo": 69830000,
@@ -11363,6 +11357,12 @@
     "saldo": 25492,
     "valor_equipo": 70310000,
     "patrimonio": 70335492
+   },
+   {
+    "id": 14237999,
+    "saldo": 5317951,
+    "valor_equipo": 66080000,
+    "patrimonio": 71397951
    },
    {
     "id": 9961690,
@@ -11389,16 +11389,16 @@
     "patrimonio": 42850106
    },
    {
-    "id": 9962118,
-    "saldo": 1713305,
-    "valor_equipo": 41530000,
-    "patrimonio": 43243305
-   },
-   {
     "id": 12809840,
     "saldo": 3285693,
     "valor_equipo": 39210000,
     "patrimonio": 42495693
+   },
+   {
+    "id": 9962118,
+    "saldo": 1713305,
+    "valor_equipo": 41530000,
+    "patrimonio": 43243305
    },
    {
     "id": 9962213,
@@ -11436,12 +11436,6 @@
     "patrimonio": 75527963
    },
    {
-    "id": 14237999,
-    "saldo": 10892063,
-    "valor_equipo": 62520000,
-    "patrimonio": 73412063
-   },
-   {
     "id": 11403718,
     "saldo": 2723201,
     "valor_equipo": 71390000,
@@ -11452,6 +11446,12 @@
     "saldo": -283098,
     "valor_equipo": 72570000,
     "patrimonio": 72286902
+   },
+   {
+    "id": 14237999,
+    "saldo": 10892063,
+    "valor_equipo": 62520000,
+    "patrimonio": 73412063
    },
    {
     "id": 9961690,
@@ -11478,16 +11478,16 @@
     "patrimonio": 44695106
    },
    {
-    "id": 9962118,
-    "saldo": 2973305,
-    "valor_equipo": 41510000,
-    "patrimonio": 44483305
-   },
-   {
     "id": 12809840,
     "saldo": 4830693,
     "valor_equipo": 39430000,
     "patrimonio": 44260693
+   },
+   {
+    "id": 9962118,
+    "saldo": 2973305,
+    "valor_equipo": 41510000,
+    "patrimonio": 44483305
    },
    {
     "id": 9962213,
@@ -11525,12 +11525,6 @@
     "patrimonio": 75717963
    },
    {
-    "id": 14237999,
-    "saldo": 10892063,
-    "valor_equipo": 63020000,
-    "patrimonio": 73912063
-   },
-   {
     "id": 11403718,
     "saldo": 2723201,
     "valor_equipo": 70990000,
@@ -11543,10 +11537,16 @@
     "patrimonio": 72480102
    },
    {
+    "id": 14237999,
+    "saldo": 10892063,
+    "valor_equipo": 63020000,
+    "patrimonio": 73912063
+   },
+   {
     "id": 9961690,
-    "saldo": -1135316,
-    "valor_equipo": 65750000,
-    "patrimonio": 64614684
+    "saldo": -433016,
+    "valor_equipo": 65070000,
+    "patrimonio": 64636984
    },
    {
     "id": 9963115,
@@ -11567,16 +11567,16 @@
     "patrimonio": 44785106
    },
    {
-    "id": 9962118,
-    "saldo": 2973305,
-    "valor_equipo": 41420000,
-    "patrimonio": 44393305
-   },
-   {
     "id": 12809840,
     "saldo": 4830693,
     "valor_equipo": 39550000,
     "patrimonio": 44380693
+   },
+   {
+    "id": 9962118,
+    "saldo": 2973305,
+    "valor_equipo": 41420000,
+    "patrimonio": 44393305
    },
    {
     "id": 9962213,
@@ -11595,6 +11595,95 @@
     "saldo": -1363157,
     "valor_equipo": 27940000,
     "patrimonio": 26576843
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-10",
+  "usuarios": [
+   {
+    "id": 9961358,
+    "saldo": 17427697,
+    "valor_equipo": 67070000,
+    "patrimonio": 84497697
+   },
+   {
+    "id": 11403768,
+    "saldo": -82037,
+    "valor_equipo": 76290000,
+    "patrimonio": 76207963
+   },
+   {
+    "id": 11403718,
+    "saldo": -434799,
+    "valor_equipo": 73910000,
+    "patrimonio": 73475201
+   },
+   {
+    "id": 11369052,
+    "saldo": -4919798,
+    "valor_equipo": 76820000,
+    "patrimonio": 71900202
+   },
+   {
+    "id": 14237999,
+    "saldo": 42063,
+    "valor_equipo": 68010000,
+    "patrimonio": 68052063
+   },
+   {
+    "id": 9961690,
+    "saldo": -2199016,
+    "valor_equipo": 67080000,
+    "patrimonio": 64880984
+   },
+   {
+    "id": 9963115,
+    "saldo": 15056348,
+    "valor_equipo": 46240000,
+    "patrimonio": 61296348
+   },
+   {
+    "id": 11651461,
+    "saldo": 1666358,
+    "valor_equipo": 56340000,
+    "patrimonio": 58006358
+   },
+   {
+    "id": 11403720,
+    "saldo": 5565106,
+    "valor_equipo": 39450000,
+    "patrimonio": 45015106
+   },
+   {
+    "id": 12809840,
+    "saldo": 4830693,
+    "valor_equipo": 39880000,
+    "patrimonio": 44710693
+   },
+   {
+    "id": 9962118,
+    "saldo": 2973305,
+    "valor_equipo": 41400000,
+    "patrimonio": 44373305
+   },
+   {
+    "id": 9962213,
+    "saldo": 1988391,
+    "valor_equipo": 34840000,
+    "patrimonio": 36828391
+   },
+   {
+    "id": 9961449,
+    "saldo": 189400,
+    "valor_equipo": 35580000,
+    "patrimonio": 35769400
+   },
+   {
+    "id": 9961274,
+    "saldo": -2639757,
+    "valor_equipo": 29050000,
+    "patrimonio": 26410243
    }
   ]
  }
