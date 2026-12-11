@@ -8384,6 +8384,32 @@
    "profit": 831000,
    "usuario": "GONALTICOS",
    "jugador": "Koke"
+  },
+  {
+   "user": 9961274,
+   "player": 2247,
+   "cost": 2800000,
+   "date_in": 1791991381,
+   "how_in": "transfer",
+   "date_out": 1796951202,
+   "revenue": 2442700,
+   "how_out": "transfer",
+   "profit": -357300,
+   "usuario": "WILLOW",
+   "jugador": "Bellerín"
+  },
+  {
+   "user": 9961274,
+   "player": 43269,
+   "cost": 750050,
+   "date_in": 1794981696,
+   "how_in": "market",
+   "date_out": 1796951202,
+   "revenue": 446400,
+   "how_out": "transfer",
+   "profit": -303650,
+   "usuario": "WILLOW",
+   "jugador": "Cáceres"
   }
  ],
  "abiertas": [
@@ -8397,6 +8423,17 @@
    "jugador": "Denis Suárez",
    "valor_hoy": 1100000,
    "latente": 260000
+  },
+  {
+   "user": 9962213,
+   "player": 37416,
+   "cost": 230000,
+   "date_in": 1785574576,
+   "how_in": "reparto",
+   "usuario": "NICOLAISON FC",
+   "jugador": "Deossa",
+   "valor_hoy": 1940000,
+   "latente": 1710000
   },
   {
    "user": 12809840,
@@ -8441,17 +8478,6 @@
    "jugador": "Isaac Romero",
    "valor_hoy": 2270000,
    "latente": 580000
-  },
-  {
-   "user": 9962213,
-   "player": 37416,
-   "cost": 230000,
-   "date_in": 1785574576,
-   "how_in": "reparto",
-   "usuario": "NICOLAISON FC",
-   "jugador": "Deossa",
-   "valor_hoy": 1940000,
-   "latente": 1710000
   },
   {
    "user": 9961449,
@@ -9368,17 +9394,6 @@
   },
   {
    "user": 9961274,
-   "player": 2247,
-   "cost": 2800000,
-   "date_in": 1791991381,
-   "how_in": "transfer",
-   "usuario": "WILLOW",
-   "jugador": "Bellerín",
-   "valor_hoy": 2470000,
-   "latente": -330000
-  },
-  {
-   "user": 9961274,
    "player": 41416,
    "cost": 1870000,
    "date_in": 1792213274,
@@ -9981,17 +9996,6 @@
    "jugador": "De la Fuente",
    "valor_hoy": 3980000,
    "latente": -575555
-  },
-  {
-   "user": 9961274,
-   "player": 43269,
-   "cost": 750050,
-   "date_in": 1794981696,
-   "how_in": "market",
-   "usuario": "WILLOW",
-   "jugador": "Cáceres",
-   "valor_hoy": 450000,
-   "latente": -300050
   },
   {
    "user": 9961358,

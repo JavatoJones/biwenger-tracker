@@ -648,11 +648,11 @@
      "fecha": 1791991381,
      "via": "traspaso",
      "jugador": "Bellerín",
-     "estado": "en plantilla",
-     "salida": 2470000,
-     "resultado": -330000,
-     "fecha_salida": null,
-     "via_salida": null
+     "estado": "vendido",
+     "salida": 2442700,
+     "resultado": -357300,
+     "fecha_salida": 1796951202,
+     "via_salida": "transfer"
     },
     {
      "id": 37450,
