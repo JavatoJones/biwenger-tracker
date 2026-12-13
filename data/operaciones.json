@@ -8501,6 +8501,19 @@
    "profit": -351855,
    "usuario": "JOSAPO FUTBOLCLUB",
    "jugador": "Hugo Duro"
+  },
+  {
+   "user": 9962118,
+   "player": 19547,
+   "cost": 12501112,
+   "date_in": 1790312568,
+   "how_in": "market",
+   "date_out": 1797172247,
+   "revenue": 13676400,
+   "how_out": "transfer",
+   "profit": 1175288,
+   "usuario": "TABASCO FC",
+   "jugador": "Baena"
   }
  ],
  "abiertas": [
@@ -8512,8 +8525,8 @@
    "how_in": "reparto",
    "usuario": "ASTON JIMA",
    "jugador": "Denis Suárez",
-   "valor_hoy": 1120000,
-   "latente": 280000
+   "valor_hoy": 1130000,
+   "latente": 290000
   },
   {
    "user": 9962213,
@@ -8523,8 +8536,8 @@
    "how_in": "reparto",
    "usuario": "NICOLAISON FC",
    "jugador": "Deossa",
-   "valor_hoy": 2140000,
-   "latente": 1910000
+   "valor_hoy": 2230000,
+   "latente": 2000000
   },
   {
    "user": 12809840,
@@ -8545,8 +8558,8 @@
    "how_in": "reparto",
    "usuario": "andreputin",
    "jugador": "Kike Salas",
-   "valor_hoy": 6490000,
-   "latente": 3370000
+   "valor_hoy": 6590000,
+   "latente": 3470000
   },
   {
    "user": 12809840,
@@ -8556,8 +8569,8 @@
    "how_in": "reparto",
    "usuario": "andreputin",
    "jugador": "Álvaro Valles",
-   "valor_hoy": 5340000,
-   "latente": 1630000
+   "valor_hoy": 5320000,
+   "latente": 1610000
   },
   {
    "user": 12809840,
@@ -8567,8 +8580,8 @@
    "how_in": "reparto",
    "usuario": "andreputin",
    "jugador": "Isaac Romero",
-   "valor_hoy": 2410000,
-   "latente": 720000
+   "valor_hoy": 2450000,
+   "latente": 760000
   },
   {
    "user": 9961449,
@@ -8578,8 +8591,8 @@
    "how_in": "reparto",
    "usuario": "FERDORTMUND FC",
    "jugador": "Castrín",
-   "valor_hoy": 1770000,
-   "latente": 480000
+   "valor_hoy": 1830000,
+   "latente": 540000
   },
   {
    "user": 9961449,
@@ -8600,8 +8613,8 @@
    "how_in": "reparto",
    "usuario": "PODRÍA SER TU PADRE jodete willem",
    "jugador": "Óscar Valentín",
-   "valor_hoy": 680000,
-   "latente": -720000
+   "valor_hoy": 670000,
+   "latente": -730000
   },
   {
    "user": 11403720,
@@ -8611,8 +8624,8 @@
    "how_in": "reparto",
    "usuario": "PODRÍA SER TU PADRE jodete willem",
    "jugador": "Agirrezabala",
-   "valor_hoy": 2300000,
-   "latente": 1760000
+   "valor_hoy": 2350000,
+   "latente": 1810000
   },
   {
    "user": 9961449,
@@ -8622,8 +8635,8 @@
    "how_in": "market",
    "usuario": "FERDORTMUND FC",
    "jugador": "Radu",
-   "valor_hoy": 2920000,
-   "latente": -830000
+   "valor_hoy": 2910000,
+   "latente": -840000
   },
   {
    "user": 11403720,
@@ -8644,8 +8657,8 @@
    "how_in": "market",
    "usuario": "PODRÍA SER TU PADRE jodete willem",
    "jugador": "Valverde",
-   "valor_hoy": 13410000,
-   "latente": 200000
+   "valor_hoy": 13490000,
+   "latente": 280000
   },
   {
    "user": 12809840,
@@ -8666,8 +8679,8 @@
    "how_in": "market",
    "usuario": "NICOLAISON FC",
    "jugador": "Laporte",
-   "valor_hoy": 4000000,
-   "latente": -2120000
+   "valor_hoy": 4080000,
+   "latente": -2040000
   },
   {
    "user": 12809840,
@@ -8688,8 +8701,8 @@
    "how_in": "market",
    "usuario": "andreputin",
    "jugador": "Lo Celso",
-   "valor_hoy": 1210000,
-   "latente": -3678888
+   "valor_hoy": 1200000,
+   "latente": -3688888
   },
   {
    "user": 9961449,
@@ -8699,8 +8712,8 @@
    "how_in": "market",
    "usuario": "FERDORTMUND FC",
    "jugador": "Marc Roca",
-   "valor_hoy": 3580000,
-   "latente": 920000
+   "valor_hoy": 3600000,
+   "latente": 940000
   },
   {
    "user": 9961449,
@@ -8710,8 +8723,8 @@
    "how_in": "market",
    "usuario": "FERDORTMUND FC",
    "jugador": "Pubill",
-   "valor_hoy": 4500000,
-   "latente": -1990000
+   "valor_hoy": 4540000,
+   "latente": -1950000
   },
   {
    "user": 14237999,
@@ -8721,8 +8734,8 @@
    "how_in": "market",
    "usuario": "La Javicaleta",
    "jugador": "Camavinga",
-   "valor_hoy": 3400000,
-   "latente": 1446790
+   "valor_hoy": 3510000,
+   "latente": 1556790
   },
   {
    "user": 9962118,
@@ -8743,8 +8756,8 @@
    "how_in": "market",
    "usuario": "ASTON JIMA",
    "jugador": "Iñigo Vicente",
-   "valor_hoy": 6610000,
-   "latente": 893001
+   "valor_hoy": 6680000,
+   "latente": 963001
   },
   {
    "user": 11403720,
@@ -8754,8 +8767,8 @@
    "how_in": "market",
    "usuario": "PODRÍA SER TU PADRE jodete willem",
    "jugador": "Ponce",
-   "valor_hoy": 160000,
-   "latente": -410010
+   "valor_hoy": 150000,
+   "latente": -420010
   },
   {
    "user": 11403720,
@@ -8765,8 +8778,8 @@
    "how_in": "market",
    "usuario": "PODRÍA SER TU PADRE jodete willem",
    "jugador": "Abde Rebbach",
-   "valor_hoy": 1240000,
-   "latente": -210000
+   "valor_hoy": 1230000,
+   "latente": -220000
   },
   {
    "user": 12809840,
@@ -8776,8 +8789,8 @@
    "how_in": "market",
    "usuario": "andreputin",
    "jugador": "Adeyemi",
-   "valor_hoy": 6890000,
-   "latente": -1776666
+   "valor_hoy": 7010000,
+   "latente": -1656666
   },
   {
    "user": 11403768,
@@ -8787,8 +8800,8 @@
    "how_in": "market",
    "usuario": "ASTON JIMA",
    "jugador": "Pablo Ramón",
-   "valor_hoy": 1020000,
-   "latente": -1296999
+   "valor_hoy": 1010000,
+   "latente": -1306999
   },
   {
    "user": 11403720,
@@ -8809,8 +8822,8 @@
    "how_in": "market",
    "usuario": "Richard The III",
    "jugador": "Suazo",
-   "valor_hoy": 3610000,
-   "latente": 1610000
+   "valor_hoy": 3680000,
+   "latente": 1680000
   },
   {
    "user": 14237999,
@@ -8820,8 +8833,8 @@
    "how_in": "market",
    "usuario": "La Javicaleta",
    "jugador": "Zabiri",
-   "valor_hoy": 12450000,
-   "latente": 11173769
+   "valor_hoy": 12620000,
+   "latente": 11343769
   },
   {
    "user": 12809840,
@@ -8853,8 +8866,8 @@
    "how_in": "market",
    "usuario": "REAL PANCH FC",
    "jugador": "Hancko",
-   "valor_hoy": 5560000,
-   "latente": 1389000
+   "valor_hoy": 5540000,
+   "latente": 1369000
   },
   {
    "user": 11403768,
@@ -8864,8 +8877,8 @@
    "how_in": "market",
    "usuario": "ASTON JIMA",
    "jugador": "Mbappé",
-   "valor_hoy": 26880000,
-   "latente": 2270000
+   "valor_hoy": 26920000,
+   "latente": 2310000
   },
   {
    "user": 11403720,
@@ -8875,8 +8888,8 @@
    "how_in": "market",
    "usuario": "PODRÍA SER TU PADRE jodete willem",
    "jugador": "Veiga",
-   "valor_hoy": 2730000,
-   "latente": -1370000
+   "valor_hoy": 2690000,
+   "latente": -1410000
   },
   {
    "user": 11403768,
@@ -8897,8 +8910,8 @@
    "how_in": "market",
    "usuario": "TABASCO FC",
    "jugador": "Pathé Ciss",
-   "valor_hoy": 2690000,
-   "latente": -401111
+   "valor_hoy": 2730000,
+   "latente": -361111
   },
   {
    "user": 9962118,
@@ -8919,8 +8932,8 @@
    "how_in": "transfer",
    "usuario": "TABASCO FC",
    "jugador": "Javi Morcillo",
-   "valor_hoy": 1800000,
-   "latente": 1399980
+   "valor_hoy": 1780000,
+   "latente": 1379980
   },
   {
    "user": 11403768,
@@ -8930,8 +8943,8 @@
    "how_in": "market",
    "usuario": "ASTON JIMA",
    "jugador": "Unai Simón",
-   "valor_hoy": 3660000,
-   "latente": -1196999
+   "valor_hoy": 3680000,
+   "latente": -1176999
   },
   {
    "user": 11403718,
@@ -8941,8 +8954,8 @@
    "how_in": "market",
    "usuario": "Lord Calcius",
    "jugador": "Yamal",
-   "valor_hoy": 23850000,
-   "latente": 2013000
+   "valor_hoy": 23620000,
+   "latente": 1783000
   },
   {
    "user": 11403768,
@@ -8985,8 +8998,8 @@
    "how_in": "market",
    "usuario": "FERDORTMUND FC",
    "jugador": "Thiago Fernández",
-   "valor_hoy": 1310000,
-   "latente": -540000
+   "valor_hoy": 1300000,
+   "latente": -550000
   },
   {
    "user": 9963115,
@@ -8996,8 +9009,8 @@
    "how_in": "market",
    "usuario": "JOSAPO FUTBOLCLUB",
    "jugador": "Iñaki Williams",
-   "valor_hoy": 5340000,
-   "latente": 1638150
+   "valor_hoy": 5360000,
+   "latente": 1658150
   },
   {
    "user": 9962213,
@@ -9007,8 +9020,8 @@
    "how_in": "market",
    "usuario": "NICOLAISON FC",
    "jugador": "Rubén Vargas",
-   "valor_hoy": 3100000,
-   "latente": 1250000
+   "valor_hoy": 3240000,
+   "latente": 1390000
   },
   {
    "user": 9961690,
@@ -9018,8 +9031,8 @@
    "how_in": "market",
    "usuario": "JABALINOS FC",
    "jugador": "Ryan",
-   "valor_hoy": 2610000,
-   "latente": -2757000
+   "valor_hoy": 2600000,
+   "latente": -2767000
   },
   {
    "user": 9961690,
@@ -9029,8 +9042,8 @@
    "how_in": "market",
    "usuario": "JABALINOS FC",
    "jugador": "Julián Alvarez",
-   "valor_hoy": 12710000,
-   "latente": 3844000
+   "valor_hoy": 12690000,
+   "latente": 3824000
   },
   {
    "user": 9961449,
@@ -9040,8 +9053,8 @@
    "how_in": "market",
    "usuario": "FERDORTMUND FC",
    "jugador": "Robert Navarro",
-   "valor_hoy": 3490000,
-   "latente": -1020000
+   "valor_hoy": 3450000,
+   "latente": -1060000
   },
   {
    "user": 11403718,
@@ -9051,8 +9064,8 @@
    "how_in": "market",
    "usuario": "Lord Calcius",
    "jugador": "Dituro",
-   "valor_hoy": 3000000,
-   "latente": 602000
+   "valor_hoy": 2990000,
+   "latente": 592000
   },
   {
    "user": 9961358,
@@ -9062,8 +9075,8 @@
    "how_in": "market",
    "usuario": "REAL PANCH FC",
    "jugador": "El Hilali",
-   "valor_hoy": 3680000,
-   "latente": 15000
+   "valor_hoy": 3660000,
+   "latente": -5000
   },
   {
    "user": 9961358,
@@ -9073,8 +9086,8 @@
    "how_in": "market",
    "usuario": "REAL PANCH FC",
    "jugador": "Raphinha",
-   "valor_hoy": 25560000,
-   "latente": 4959000
+   "valor_hoy": 25660000,
+   "latente": 5059000
   },
   {
    "user": 12809840,
@@ -9084,8 +9097,8 @@
    "how_in": "market",
    "usuario": "andreputin",
    "jugador": "Cucho",
-   "valor_hoy": 5500000,
-   "latente": -611111
+   "valor_hoy": 5550000,
+   "latente": -561111
   },
   {
    "user": 9963115,
@@ -9095,8 +9108,8 @@
    "how_in": "market",
    "usuario": "JOSAPO FUTBOLCLUB",
    "jugador": "Berenguer",
-   "valor_hoy": 7230000,
-   "latente": 3608150
+   "valor_hoy": 7300000,
+   "latente": 3678150
   },
   {
    "user": 11651461,
@@ -9106,8 +9119,8 @@
    "how_in": "market",
    "usuario": "Richard The III",
    "jugador": "Courtois",
-   "valor_hoy": 6760000,
-   "latente": 460000
+   "valor_hoy": 6770000,
+   "latente": 470000
   },
   {
    "user": 11369052,
@@ -9117,8 +9130,8 @@
    "how_in": "transfer",
    "usuario": "GONALTICOS",
    "jugador": "Bellingham",
-   "valor_hoy": 21610000,
-   "latente": 2960000
+   "valor_hoy": 21660000,
+   "latente": 3010000
   },
   {
    "user": 14237999,
@@ -9128,8 +9141,8 @@
    "how_in": "transfer",
    "usuario": "La Javicaleta",
    "jugador": "Arda Güler",
-   "valor_hoy": 20180000,
-   "latente": 3980000
+   "valor_hoy": 20220000,
+   "latente": 4020000
   },
   {
    "user": 9961358,
@@ -9161,8 +9174,8 @@
    "how_in": "market",
    "usuario": "NICOLAISON FC",
    "jugador": "Mikautadze",
-   "valor_hoy": 7320000,
-   "latente": -2680000
+   "valor_hoy": 7420000,
+   "latente": -2580000
   },
   {
    "user": 9962213,
@@ -9172,8 +9185,8 @@
    "how_in": "market",
    "usuario": "NICOLAISON FC",
    "jugador": "Olasagasti",
-   "valor_hoy": 3350000,
-   "latente": -550000
+   "valor_hoy": 3370000,
+   "latente": -530000
   },
   {
    "user": 9961449,
@@ -9183,8 +9196,8 @@
    "how_in": "market",
    "usuario": "FERDORTMUND FC",
    "jugador": "Giménez",
-   "valor_hoy": 2680000,
-   "latente": -610000
+   "valor_hoy": 2670000,
+   "latente": -620000
   },
   {
    "user": 9962118,
@@ -9194,8 +9207,8 @@
    "how_in": "market",
    "usuario": "TABASCO FC",
    "jugador": "Cancelo",
-   "valor_hoy": 4090000,
-   "latente": -1676666
+   "valor_hoy": 4060000,
+   "latente": -1706666
   },
   {
    "user": 11403718,
@@ -9205,8 +9218,8 @@
    "how_in": "market",
    "usuario": "Lord Calcius",
    "jugador": "Félix Correia",
-   "valor_hoy": 5300000,
-   "latente": 3020000
+   "valor_hoy": 5310000,
+   "latente": 3030000
   },
   {
    "user": 9961358,
@@ -9216,8 +9229,8 @@
    "how_in": "market",
    "usuario": "REAL PANCH FC",
    "jugador": "Budimir",
-   "valor_hoy": 13080000,
-   "latente": -245000
+   "valor_hoy": 13120000,
+   "latente": -205000
   },
   {
    "user": 12809840,
@@ -9227,8 +9240,8 @@
    "how_in": "market",
    "usuario": "andreputin",
    "jugador": "Febas",
-   "valor_hoy": 1120000,
-   "latente": -2768888
+   "valor_hoy": 1110000,
+   "latente": -2778888
   },
   {
    "user": 9961449,
@@ -9238,19 +9251,8 @@
    "how_in": "transfer",
    "usuario": "FERDORTMUND FC",
    "jugador": "Ceballos",
-   "valor_hoy": 2520000,
-   "latente": -2230000
-  },
-  {
-   "user": 9962118,
-   "player": 19547,
-   "cost": 12501112,
-   "date_in": 1790312568,
-   "how_in": "market",
-   "usuario": "TABASCO FC",
-   "jugador": "Baena",
-   "valor_hoy": 13740000,
-   "latente": 1238888
+   "valor_hoy": 2440000,
+   "latente": -2310000
   },
   {
    "user": 11369052,
@@ -9271,8 +9273,8 @@
    "how_in": "market",
    "usuario": "Lord Calcius",
    "jugador": "Rubén García",
-   "valor_hoy": 2880000,
-   "latente": 222000
+   "valor_hoy": 2870000,
+   "latente": 212000
   },
   {
    "user": 11403768,
@@ -9282,8 +9284,8 @@
    "how_in": "market",
    "usuario": "ASTON JIMA",
    "jugador": "Rosier",
-   "valor_hoy": 2140000,
-   "latente": 1173001
+   "valor_hoy": 2160000,
+   "latente": 1193001
   },
   {
    "user": 14237999,
@@ -9326,8 +9328,8 @@
    "how_in": "transfer",
    "usuario": "JOSAPO FUTBOLCLUB",
    "jugador": "Gulácsi",
-   "valor_hoy": 1630000,
-   "latente": -1070000
+   "valor_hoy": 1610000,
+   "latente": -1090000
   },
   {
    "user": 11403720,
@@ -9337,8 +9339,8 @@
    "how_in": "market",
    "usuario": "PODRÍA SER TU PADRE jodete willem",
    "jugador": "Mojica",
-   "valor_hoy": 1450000,
-   "latente": -1430090
+   "valor_hoy": 1440000,
+   "latente": -1440090
   },
   {
    "user": 11403720,
@@ -9348,8 +9350,8 @@
    "how_in": "market",
    "usuario": "PODRÍA SER TU PADRE jodete willem",
    "jugador": "Juan Iglesias",
-   "valor_hoy": 4640000,
-   "latente": 1130000
+   "valor_hoy": 4670000,
+   "latente": 1160000
   },
   {
    "user": 9961274,
@@ -9370,8 +9372,8 @@
    "how_in": "market",
    "usuario": "Lord Calcius",
    "jugador": "Pepelu",
-   "valor_hoy": 4130000,
-   "latente": 1680000
+   "valor_hoy": 4160000,
+   "latente": 1710000
   },
   {
    "user": 11403720,
@@ -9392,8 +9394,8 @@
    "how_in": "market",
    "usuario": "WILLOW",
    "jugador": "Pablo Ibáñez",
-   "valor_hoy": 1900000,
-   "latente": -550000
+   "valor_hoy": 1880000,
+   "latente": -570000
   },
   {
    "user": 9961274,
@@ -9403,8 +9405,8 @@
    "how_in": "market",
    "usuario": "WILLOW",
    "jugador": "Swedberg",
-   "valor_hoy": 1590000,
-   "latente": 70000
+   "valor_hoy": 1640000,
+   "latente": 120000
   },
   {
    "user": 11369052,
@@ -9469,8 +9471,8 @@
    "how_in": "transfer",
    "usuario": "ASTON JIMA",
    "jugador": "Agoumé",
-   "valor_hoy": 4250000,
-   "latente": 350000
+   "valor_hoy": 4290000,
+   "latente": 390000
   },
   {
    "user": 9961274,
@@ -9480,8 +9482,8 @@
    "how_in": "market",
    "usuario": "WILLOW",
    "jugador": "Puga",
-   "valor_hoy": 1000000,
-   "latente": -870000
+   "valor_hoy": 990000,
+   "latente": -880000
   },
   {
    "user": 11403720,
@@ -9491,8 +9493,8 @@
    "how_in": "market",
    "usuario": "PODRÍA SER TU PADRE jodete willem",
    "jugador": "Fofana",
-   "valor_hoy": 6240000,
-   "latente": -50000
+   "valor_hoy": 6300000,
+   "latente": 10000
   },
   {
    "user": 9962118,
@@ -9502,8 +9504,8 @@
    "how_in": "market",
    "usuario": "TABASCO FC",
    "jugador": "Chust",
-   "valor_hoy": 4120000,
-   "latente": 2119991
+   "valor_hoy": 4180000,
+   "latente": 2179991
   },
   {
    "user": 11369052,
@@ -9513,8 +9515,8 @@
    "how_in": "market",
    "usuario": "GONALTICOS",
    "jugador": "Rodrygo",
-   "valor_hoy": 570000,
-   "latente": 9000
+   "valor_hoy": 600000,
+   "latente": 39000
   },
   {
    "user": 11403718,
@@ -9524,8 +9526,8 @@
    "how_in": "market",
    "usuario": "Lord Calcius",
    "jugador": "Gerard Martín",
-   "valor_hoy": 6120000,
-   "latente": 470000
+   "valor_hoy": 6220000,
+   "latente": 570000
   },
   {
    "user": 9961274,
@@ -9535,8 +9537,8 @@
    "how_in": "transfer",
    "usuario": "WILLOW",
    "jugador": "Marcos Alonso",
-   "valor_hoy": 2300000,
-   "latente": -600000
+   "valor_hoy": 2280000,
+   "latente": -620000
   },
   {
    "user": 9961358,
@@ -9546,8 +9548,8 @@
    "how_in": "market",
    "usuario": "REAL PANCH FC",
    "jugador": "Fortuño",
-   "valor_hoy": 5950000,
-   "latente": 3939000
+   "valor_hoy": 6040000,
+   "latente": 4029000
   },
   {
    "user": 9961358,
@@ -9568,8 +9570,8 @@
    "how_in": "market",
    "usuario": "WILLOW",
    "jugador": "Zaid Romero",
-   "valor_hoy": 1440000,
-   "latente": -510000
+   "valor_hoy": 1430000,
+   "latente": -520000
   },
   {
    "user": 11403718,
@@ -9590,8 +9592,8 @@
    "how_in": "market",
    "usuario": "JOSAPO FUTBOLCLUB",
    "jugador": "Nacho Pérez",
-   "valor_hoy": 1110000,
-   "latente": 370000
+   "valor_hoy": 1100000,
+   "latente": 360000
   },
   {
    "user": 9963115,
@@ -9612,8 +9614,8 @@
    "how_in": "market",
    "usuario": "Lord Calcius",
    "jugador": "Miguel Román",
-   "valor_hoy": 1520000,
-   "latente": -665000
+   "valor_hoy": 1550000,
+   "latente": -635000
   },
   {
    "user": 11403768,
@@ -9634,8 +9636,8 @@
    "how_in": "market",
    "usuario": "ASTON JIMA",
    "jugador": "Loureiro",
-   "valor_hoy": 1700000,
-   "latente": 743001
+   "valor_hoy": 1710000,
+   "latente": 753001
   },
   {
    "user": 9961274,
@@ -9645,8 +9647,8 @@
    "how_in": "market",
    "usuario": "WILLOW",
    "jugador": "Leo Román",
-   "valor_hoy": 2840000,
-   "latente": -1210050
+   "valor_hoy": 2870000,
+   "latente": -1180050
   },
   {
    "user": 9962118,
@@ -9656,8 +9658,8 @@
    "how_in": "market",
    "usuario": "TABASCO FC",
    "jugador": "Sangaré",
-   "valor_hoy": 1510000,
-   "latente": -150001
+   "valor_hoy": 1520000,
+   "latente": -140001
   },
   {
    "user": 11651461,
@@ -9667,8 +9669,8 @@
    "how_in": "market",
    "usuario": "Richard The III",
    "jugador": "Gordon",
-   "valor_hoy": 12730000,
-   "latente": 2230000
+   "valor_hoy": 12830000,
+   "latente": 2330000
   },
   {
    "user": 9963115,
@@ -9678,8 +9680,8 @@
    "how_in": "market",
    "usuario": "JOSAPO FUTBOLCLUB",
    "jugador": "Cabrera",
-   "valor_hoy": 5020000,
-   "latente": 1491495
+   "valor_hoy": 5030000,
+   "latente": 1501495
   },
   {
    "user": 9962213,
@@ -9689,8 +9691,8 @@
    "how_in": "market",
    "usuario": "NICOLAISON FC",
    "jugador": "Dimitrievski",
-   "valor_hoy": 3520000,
-   "latente": 520000
+   "valor_hoy": 3580000,
+   "latente": 580000
   },
   {
    "user": 11403768,
@@ -9700,8 +9702,8 @@
    "how_in": "market",
    "usuario": "ASTON JIMA",
    "jugador": "Redondo",
-   "valor_hoy": 1350000,
-   "latente": -716999
+   "valor_hoy": 1320000,
+   "latente": -746999
   },
   {
    "user": 14237999,
@@ -9711,8 +9713,8 @@
    "how_in": "market",
    "usuario": "La Javicaleta",
    "jugador": "Ratiu",
-   "valor_hoy": 4310000,
-   "latente": 1376667
+   "valor_hoy": 4360000,
+   "latente": 1426667
   },
   {
    "user": 11651461,
@@ -9722,8 +9724,8 @@
    "how_in": "market",
    "usuario": "Richard The III",
    "jugador": "Cubarsí",
-   "valor_hoy": 8270000,
-   "latente": 227315
+   "valor_hoy": 8300000,
+   "latente": 257315
   },
   {
    "user": 9961690,
@@ -9733,8 +9735,8 @@
    "how_in": "market",
    "usuario": "JABALINOS FC",
    "jugador": "Aubameyang",
-   "valor_hoy": 13890000,
-   "latente": 3393940
+   "valor_hoy": 14060000,
+   "latente": 3563940
   },
   {
    "user": 11403718,
@@ -9755,8 +9757,8 @@
    "how_in": "market",
    "usuario": "La Javicaleta",
    "jugador": "Oluwaseyi",
-   "valor_hoy": 1380000,
-   "latente": 991112
+   "valor_hoy": 1370000,
+   "latente": 981112
   },
   {
    "user": 11369052,
@@ -9766,8 +9768,8 @@
    "how_in": "market",
    "usuario": "GONALTICOS",
    "jugador": "Andrés García",
-   "valor_hoy": 1920000,
-   "latente": 8000
+   "valor_hoy": 1950000,
+   "latente": 38000
   },
   {
    "user": 9961690,
@@ -9788,8 +9790,8 @@
    "how_in": "transfer",
    "usuario": "JOSAPO FUTBOLCLUB",
    "jugador": "Amatucci",
-   "valor_hoy": 3080000,
-   "latente": -170008
+   "valor_hoy": 3100000,
+   "latente": -150008
   },
   {
    "user": 11403718,
@@ -9799,8 +9801,8 @@
    "how_in": "market",
    "usuario": "Lord Calcius",
    "jugador": "Alejandro Santiago",
-   "valor_hoy": 2530000,
-   "latente": 1249000
+   "valor_hoy": 2510000,
+   "latente": 1229000
   },
   {
    "user": 11403718,
@@ -9810,8 +9812,8 @@
    "how_in": "market",
    "usuario": "Lord Calcius",
    "jugador": "Huijsen",
-   "valor_hoy": 8750000,
-   "latente": 2393000
+   "valor_hoy": 8850000,
+   "latente": 2493000
   },
   {
    "user": 9961690,
@@ -9832,8 +9834,8 @@
    "how_in": "transfer",
    "usuario": "JABALINOS FC",
    "jugador": "Expósito",
-   "valor_hoy": 4990000,
-   "latente": -1010000
+   "valor_hoy": 5010000,
+   "latente": -990000
   },
   {
    "user": 11403768,
@@ -9843,8 +9845,8 @@
    "how_in": "market",
    "usuario": "ASTON JIMA",
    "jugador": "Ramón Enríquez",
-   "valor_hoy": 460000,
-   "latente": -296999
+   "valor_hoy": 450000,
+   "latente": -306999
   },
   {
    "user": 9962213,
@@ -9854,8 +9856,8 @@
    "how_in": "market",
    "usuario": "NICOLAISON FC",
    "jugador": "Lejeune",
-   "valor_hoy": 4130000,
-   "latente": 680000
+   "valor_hoy": 4120000,
+   "latente": 670000
   },
   {
    "user": 11403720,
@@ -9865,8 +9867,8 @@
    "how_in": "market",
    "usuario": "PODRÍA SER TU PADRE jodete willem",
    "jugador": "Marc Santos",
-   "valor_hoy": 790000,
-   "latente": 640000
+   "valor_hoy": 800000,
+   "latente": 650000
   },
   {
    "user": 11403720,
@@ -9876,8 +9878,8 @@
    "how_in": "market",
    "usuario": "PODRÍA SER TU PADRE jodete willem",
    "jugador": "Koundé",
-   "valor_hoy": 3430000,
-   "latente": 700000
+   "valor_hoy": 3490000,
+   "latente": 760000
   },
   {
    "user": 11651461,
@@ -9887,8 +9889,8 @@
    "how_in": "market",
    "usuario": "Richard The III",
    "jugador": "Enes Ünal",
-   "valor_hoy": 2030000,
-   "latente": -870000
+   "valor_hoy": 2020000,
+   "latente": -880000
   },
   {
    "user": 11651461,
@@ -9898,8 +9900,8 @@
    "how_in": "market",
    "usuario": "Richard The III",
    "jugador": "Raúl Moro",
-   "valor_hoy": 1060000,
-   "latente": 190000
+   "valor_hoy": 1080000,
+   "latente": 210000
   },
   {
    "user": 11403718,
@@ -9909,8 +9911,8 @@
    "how_in": "market",
    "usuario": "Lord Calcius",
    "jugador": "Iker Luque",
-   "valor_hoy": 2400000,
-   "latente": 615000
+   "valor_hoy": 2420000,
+   "latente": 635000
   },
   {
    "user": 9962213,
@@ -9931,8 +9933,8 @@
    "how_in": "market",
    "usuario": "JABALINOS FC",
    "jugador": "Hinojo",
-   "valor_hoy": 810000,
-   "latente": -256000
+   "valor_hoy": 800000,
+   "latente": -266000
   },
   {
    "user": 11369052,
@@ -9942,8 +9944,8 @@
    "how_in": "market",
    "usuario": "GONALTICOS",
    "jugador": "Fermín",
-   "valor_hoy": 16580000,
-   "latente": -1745000
+   "valor_hoy": 16730000,
+   "latente": -1595000
   },
   {
    "user": 11651461,
@@ -9953,8 +9955,8 @@
    "how_in": "market",
    "usuario": "Richard The III",
    "jugador": "Toni Martínez",
-   "valor_hoy": 2930000,
-   "latente": 1030000
+   "valor_hoy": 3250000,
+   "latente": 1350000
   },
   {
    "user": 9963115,
@@ -9964,8 +9966,8 @@
    "how_in": "market",
    "usuario": "JOSAPO FUTBOLCLUB",
    "jugador": "Ayoze",
-   "valor_hoy": 3290000,
-   "latente": -501000
+   "valor_hoy": 3310000,
+   "latente": -481000
   },
   {
    "user": 11651461,
@@ -9975,8 +9977,8 @@
    "how_in": "cambio",
    "usuario": "Richard The III",
    "jugador": "Barrios",
-   "valor_hoy": 8560000,
-   "latente": -845684
+   "valor_hoy": 8540000,
+   "latente": -865684
   },
   {
    "user": 9962118,
@@ -9986,8 +9988,8 @@
    "how_in": "transfer",
    "usuario": "TABASCO FC",
    "jugador": "Dolan",
-   "valor_hoy": 1240000,
-   "latente": -260000
+   "valor_hoy": 1230000,
+   "latente": -270000
   },
   {
    "user": 9962213,
@@ -10008,8 +10010,8 @@
    "how_in": "market",
    "usuario": "REAL PANCH FC",
    "jugador": "Sancet",
-   "valor_hoy": 4910000,
-   "latente": 575000
+   "valor_hoy": 5020000,
+   "latente": 685000
   },
   {
    "user": 11651461,
@@ -10019,8 +10021,8 @@
    "how_in": "market",
    "usuario": "Richard The III",
    "jugador": "Moncayola",
-   "valor_hoy": 1240000,
-   "latente": -360000
+   "valor_hoy": 1230000,
+   "latente": -370000
   },
   {
    "user": 9963115,
@@ -10030,8 +10032,8 @@
    "how_in": "market",
    "usuario": "JOSAPO FUTBOLCLUB",
    "jugador": "De la Fuente",
-   "valor_hoy": 4010000,
-   "latente": -545555
+   "valor_hoy": 4040000,
+   "latente": -515555
   },
   {
    "user": 9961358,
@@ -10052,8 +10054,8 @@
    "how_in": "market",
    "usuario": "FERDORTMUND FC",
    "jugador": "Marcos Llorente",
-   "valor_hoy": 6390000,
-   "latente": -610000
+   "valor_hoy": 6350000,
+   "latente": -650000
   },
   {
    "user": 9961690,
@@ -10063,8 +10065,8 @@
    "how_in": "market",
    "usuario": "JABALINOS FC",
    "jugador": "Ángel Pérez",
-   "valor_hoy": 4480000,
-   "latente": 1744000
+   "valor_hoy": 4620000,
+   "latente": 1884000
   },
   {
    "user": 11403720,
@@ -10074,8 +10076,8 @@
    "how_in": "market",
    "usuario": "PODRÍA SER TU PADRE jodete willem",
    "jugador": "Tete Morente",
-   "valor_hoy": 800000,
-   "latente": -270000
+   "valor_hoy": 810000,
+   "latente": -260000
   },
   {
    "user": 11369052,
@@ -10085,8 +10087,8 @@
    "how_in": "market",
    "usuario": "GONALTICOS",
    "jugador": "Logan Costa",
-   "valor_hoy": 1500000,
-   "latente": 961000
+   "valor_hoy": 1620000,
+   "latente": 1081000
   },
   {
    "user": 14237999,
@@ -10096,8 +10098,8 @@
    "how_in": "market",
    "usuario": "La Javicaleta",
    "jugador": "Fornals",
-   "valor_hoy": 6280000,
-   "latente": -995555
+   "valor_hoy": 6200000,
+   "latente": -1075555
   },
   {
    "user": 9961358,
@@ -10107,8 +10109,8 @@
    "how_in": "market",
    "usuario": "REAL PANCH FC",
    "jugador": "Álvaro García",
-   "valor_hoy": 3310000,
-   "latente": 575000
+   "valor_hoy": 3330000,
+   "latente": 595000
   },
   {
    "user": 9961358,
@@ -10151,8 +10153,8 @@
    "how_in": "market",
    "usuario": "WILLOW",
    "jugador": "Foyth",
-   "valor_hoy": 1570000,
-   "latente": -330000
+   "valor_hoy": 1580000,
+   "latente": -320000
   },
   {
    "user": 9962118,
@@ -10162,8 +10164,8 @@
    "how_in": "market",
    "usuario": "TABASCO FC",
    "jugador": "Konaté",
-   "valor_hoy": 5460000,
-   "latente": -2584444
+   "valor_hoy": 5470000,
+   "latente": -2574444
   },
   {
    "user": 9961358,
@@ -10184,8 +10186,8 @@
    "how_in": "market",
    "usuario": "La Javicaleta",
    "jugador": "Santiago Mouriño",
-   "valor_hoy": 1580000,
-   "latente": -308888
+   "valor_hoy": 1650000,
+   "latente": -238888
   },
   {
    "user": 9961358,
@@ -10206,8 +10208,8 @@
    "how_in": "market",
    "usuario": "ASTON JIMA",
    "jugador": "Grimaldo",
-   "valor_hoy": 12810000,
-   "latente": 1093001
+   "valor_hoy": 12880000,
+   "latente": 1163001
   },
   {
    "user": 11403718,
@@ -10217,8 +10219,8 @@
    "how_in": "market",
    "usuario": "Lord Calcius",
    "jugador": "Mandi",
-   "valor_hoy": 1270000,
-   "latente": -405000
+   "valor_hoy": 1260000,
+   "latente": -415000
   },
   {
    "user": 11651461,
@@ -10228,8 +10230,8 @@
    "how_in": "market",
    "usuario": "Richard The III",
    "jugador": "Bartra",
-   "valor_hoy": 5590000,
-   "latente": -196558
+   "valor_hoy": 5610000,
+   "latente": -176558
   },
   {
    "user": 9961690,
@@ -10239,8 +10241,8 @@
    "how_in": "market",
    "usuario": "JABALINOS FC",
    "jugador": "Soler",
-   "valor_hoy": 4100000,
-   "latente": -1386000
+   "valor_hoy": 4070000,
+   "latente": -1416000
   },
   {
    "user": 11369052,
@@ -10250,8 +10252,8 @@
    "how_in": "market",
    "usuario": "GONALTICOS",
    "jugador": "Iván Romero",
-   "valor_hoy": 4570000,
-   "latente": 102000
+   "valor_hoy": 4560000,
+   "latente": 92000
   },
   {
    "user": 9962213,
@@ -10283,8 +10285,8 @@
    "how_in": "market",
    "usuario": "NICOLAISON FC",
    "jugador": "Gavi",
-   "valor_hoy": 2550000,
-   "latente": 1100000
+   "valor_hoy": 2720000,
+   "latente": 1270000
   },
   {
    "user": 9962213,
@@ -10305,8 +10307,8 @@
    "how_in": "transfer",
    "usuario": "andreputin",
    "jugador": "Cucurella",
-   "valor_hoy": 7920000,
-   "latente": 180000
+   "valor_hoy": 7960000,
+   "latente": 220000
   },
   {
    "user": 9961690,
@@ -10316,8 +10318,8 @@
    "how_in": "market",
    "usuario": "JABALINOS FC",
    "jugador": "Diomande",
-   "valor_hoy": 18910000,
-   "latente": -1370000
+   "valor_hoy": 19000000,
+   "latente": -1280000
   },
   {
    "user": 11369052,
@@ -10327,8 +10329,8 @@
    "how_in": "market",
    "usuario": "GONALTICOS",
    "jugador": "Joan García",
-   "valor_hoy": 5710000,
-   "latente": -210000
+   "valor_hoy": 5730000,
+   "latente": -190000
   },
   {
    "user": 14237999,
@@ -10338,8 +10340,8 @@
    "how_in": "market",
    "usuario": "La Javicaleta",
    "jugador": "Koski",
-   "valor_hoy": 1900000,
-   "latente": -178888
+   "valor_hoy": 1890000,
+   "latente": -188888
   },
   {
    "user": 11403718,
@@ -10360,8 +10362,8 @@
    "how_in": "transfer",
    "usuario": "TABASCO FC",
    "jugador": "Prati",
-   "valor_hoy": 760000,
-   "latente": -437000
+   "valor_hoy": 750000,
+   "latente": -447000
   },
   {
    "user": 9961690,
@@ -10371,8 +10373,8 @@
    "how_in": "market",
    "usuario": "JABALINOS FC",
    "jugador": "David Otorbi",
-   "valor_hoy": 1530000,
-   "latente": -1856000
+   "valor_hoy": 1520000,
+   "latente": -1866000
   },
   {
    "user": 9961274,
@@ -10382,8 +10384,8 @@
    "how_in": "market",
    "usuario": "WILLOW",
    "jugador": "Gonzalo Villar",
-   "valor_hoy": 1640000,
-   "latente": -210000
+   "valor_hoy": 1630000,
+   "latente": -220000
   },
   {
    "user": 9961274,
@@ -10393,8 +10395,8 @@
    "how_in": "market",
    "usuario": "WILLOW",
    "jugador": "Gerenabarrena",
-   "valor_hoy": 1470000,
-   "latente": 180000
+   "valor_hoy": 1530000,
+   "latente": 240000
   },
   {
    "user": 11369052,
@@ -10404,8 +10406,8 @@
    "how_in": "market",
    "usuario": "GONALTICOS",
    "jugador": "Kang-in Lee",
-   "valor_hoy": 7190000,
-   "latente": -309990
+   "valor_hoy": 7240000,
+   "latente": -259990
   },
   {
    "user": 11403718,
@@ -10415,8 +10417,8 @@
    "how_in": "market",
    "usuario": "Lord Calcius",
    "jugador": "Danjuma",
-   "valor_hoy": 2380000,
-   "latente": 10000
+   "valor_hoy": 2480000,
+   "latente": 110000
   },
   {
    "user": 11651461,
@@ -10426,8 +10428,8 @@
    "how_in": "market",
    "usuario": "Richard The III",
    "jugador": "Jonathan David",
-   "valor_hoy": 4240000,
-   "latente": -760000
+   "valor_hoy": 4360000,
+   "latente": -640000
   },
   {
    "user": 14237999,
@@ -10437,8 +10439,8 @@
    "how_in": "market",
    "usuario": "La Javicaleta",
    "jugador": "Sergio Herrera",
-   "valor_hoy": 1550000,
-   "latente": -128888
+   "valor_hoy": 1590000,
+   "latente": -88888
   },
   {
    "user": 9961274,
@@ -10448,8 +10450,8 @@
    "how_in": "market",
    "usuario": "WILLOW",
    "jugador": "Marc Casadó",
-   "valor_hoy": 2860000,
-   "latente": 10000
+   "valor_hoy": 2910000,
+   "latente": 60000
   },
   {
    "user": 11403768,
@@ -10459,8 +10461,8 @@
    "how_in": "clause",
    "usuario": "ASTON JIMA",
    "jugador": "Isco",
-   "valor_hoy": 14110000,
-   "latente": -6395000
+   "valor_hoy": 14290000,
+   "latente": -6215000
   },
   {
    "user": 9963115,
@@ -10470,8 +10472,8 @@
    "how_in": "market",
    "usuario": "JOSAPO FUTBOLCLUB",
    "jugador": "Pape Gueye",
-   "valor_hoy": 7780000,
-   "latente": -2775552
+   "valor_hoy": 7890000,
+   "latente": -2665552
   },
   {
    "user": 14237999,
@@ -10481,8 +10483,8 @@
    "how_in": "market",
    "usuario": "La Javicaleta",
    "jugador": "Vinícius Jr",
-   "valor_hoy": 14110000,
-   "latente": -7640000
+   "valor_hoy": 14150000,
+   "latente": -7600000
   },
   {
    "user": 11369052,
@@ -10492,8 +10494,8 @@
    "how_in": "market",
    "usuario": "GONALTICOS",
    "jugador": "Etta Eyong",
-   "valor_hoy": 1200000,
-   "latente": -22000
+   "valor_hoy": 1220000,
+   "latente": -2000
   },
   {
    "user": 9961274,
@@ -10503,8 +10505,8 @@
    "how_in": "market",
    "usuario": "WILLOW",
    "jugador": "Sergio Canales",
-   "valor_hoy": 4400000,
-   "latente": 150000
+   "valor_hoy": 4470000,
+   "latente": 220000
   },
   {
    "user": 9962213,
@@ -10525,8 +10527,8 @@
    "how_in": "market",
    "usuario": "Lord Calcius",
    "jugador": "Gerard Moreno",
-   "valor_hoy": 3040000,
-   "latente": -118000
+   "valor_hoy": 3050000,
+   "latente": -108000
   },
   {
    "user": 9961690,
@@ -10536,8 +10538,8 @@
    "how_in": "market",
    "usuario": "JABALINOS FC",
    "jugador": "Carreira",
-   "valor_hoy": 1670000,
-   "latente": -96000
+   "valor_hoy": 1660000,
+   "latente": -106000
   },
   {
    "user": 9962213,
@@ -10547,8 +10549,8 @@
    "how_in": "market",
    "usuario": "NICOLAISON FC",
    "jugador": "Óskarsson",
-   "valor_hoy": 3270000,
-   "latente": -730000
+   "valor_hoy": 3250000,
+   "latente": -750000
   },
   {
    "user": 9961274,
@@ -10558,8 +10560,8 @@
    "how_in": "market",
    "usuario": "WILLOW",
    "jugador": "Ejuke",
-   "valor_hoy": 2570000,
-   "latente": -80000
+   "valor_hoy": 2590000,
+   "latente": -60000
   },
   {
    "user": 11369052,
@@ -10569,8 +10571,8 @@
    "how_in": "transfer",
    "usuario": "GONALTICOS",
    "jugador": "Giuliano Simeone",
-   "valor_hoy": 9820000,
-   "latente": -1080000
+   "valor_hoy": 9900000,
+   "latente": -1000000
   },
   {
    "user": 9961449,
@@ -10580,8 +10582,8 @@
    "how_in": "transfer",
    "usuario": "FERDORTMUND FC",
    "jugador": "Koke",
-   "valor_hoy": 4420000,
-   "latente": -280000
+   "valor_hoy": 4460000,
+   "latente": -240000
   },
   {
    "user": 14237999,
@@ -10591,8 +10593,8 @@
    "how_in": "transfer",
    "usuario": "La Javicaleta",
    "jugador": "Maciá",
-   "valor_hoy": 800000,
-   "latente": -400000
+   "valor_hoy": 840000,
+   "latente": -360000
   },
   {
    "user": 9963115,
@@ -10602,8 +10604,8 @@
    "how_in": "market",
    "usuario": "JOSAPO FUTBOLCLUB",
    "jugador": "Dani Olmo",
-   "valor_hoy": 11750000,
-   "latente": -3361111
+   "valor_hoy": 11930000,
+   "latente": -3181111
   },
   {
    "user": 9961274,
@@ -10624,8 +10626,8 @@
    "how_in": "market",
    "usuario": "WILLOW",
    "jugador": "Lookman",
-   "valor_hoy": 1520000,
-   "latente": -35000
+   "valor_hoy": 1510000,
+   "latente": -45000
   },
   {
    "user": 9963115,
@@ -10635,8 +10637,8 @@
    "how_in": "market",
    "usuario": "JOSAPO FUTBOLCLUB",
    "jugador": "Borja Iglesias",
-   "valor_hoy": 1820000,
-   "latente": -90101
+   "valor_hoy": 1850000,
+   "latente": -60101
   },
   {
    "user": 11403768,
