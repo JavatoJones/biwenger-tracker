@@ -373,6 +373,26 @@
    ]
   },
   {
+   "pagador": 9962213,
+   "cobrador": 11651461,
+   "euros": 7675500,
+   "operaciones": 1,
+   "jugadores": [
+    {
+     "id": 34802,
+     "euros": 7675500,
+     "fecha": 1797328590,
+     "via": "clause",
+     "jugador": "Toni Martínez",
+     "estado": "en plantilla",
+     "salida": 3570000,
+     "resultado": -4105500,
+     "fecha_salida": null,
+     "via_salida": null
+    }
+   ]
+  },
+  {
    "pagador": 14237999,
    "cobrador": 11403718,
    "euros": 7350000,
@@ -665,6 +685,26 @@
      "resultado": -656900,
      "fecha_salida": 1795596458,
      "via_salida": "transfer"
+    }
+   ]
+  },
+  {
+   "pagador": 11651461,
+   "cobrador": 9962213,
+   "euros": 5200000,
+   "operaciones": 1,
+   "jugadores": [
+    {
+     "id": 1613,
+     "euros": 5200000,
+     "fecha": 1797348774,
+     "via": "traspaso",
+     "jugador": "Laporte",
+     "estado": "en plantilla",
+     "salida": 4210000,
+     "resultado": -990000,
+     "fecha_salida": null,
+     "via_salida": null
     }
    ]
   },
@@ -1541,11 +1581,11 @@
    "operaciones": 32
   },
   "11651461": {
-   "pagado": 20550000,
-   "cobrado": 7570000,
-   "neto": -12980000,
-   "socios": 5,
-   "operaciones": 8
+   "pagado": 25750000,
+   "cobrado": 15245500,
+   "neto": -10504500,
+   "socios": 6,
+   "operaciones": 10
   },
   "9962118": {
    "pagado": 25401520,
@@ -1576,11 +1616,11 @@
    "operaciones": 2
   },
   "9962213": {
-   "pagado": 5000000,
-   "cobrado": 6960000,
-   "neto": 1960000,
-   "socios": 5,
-   "operaciones": 7
+   "pagado": 12675500,
+   "cobrado": 12160000,
+   "neto": -515500,
+   "socios": 6,
+   "operaciones": 9
   },
   "9961449": {
    "pagado": 14725000,

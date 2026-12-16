@@ -8566,6 +8566,71 @@
    "profit": 5851290,
    "usuario": "La Javicaleta",
    "jugador": "Camavinga"
+  },
+  {
+   "user": 11651461,
+   "player": 34802,
+   "cost": 1900000,
+   "date_in": 1794808930,
+   "how_in": "market",
+   "date_out": 1797328590,
+   "revenue": 7675500,
+   "how_out": "clause",
+   "profit": 5775500,
+   "usuario": "Richard The III",
+   "jugador": "Toni Martínez"
+  },
+  {
+   "user": 9962213,
+   "player": 24979,
+   "cost": 1099000,
+   "date_in": 1794981696,
+   "how_in": "market",
+   "date_out": 1797328702,
+   "revenue": 866300,
+   "how_out": "transfer",
+   "profit": -232700,
+   "usuario": "NICOLAISON FC",
+   "jugador": "Turrientes"
+  },
+  {
+   "user": 11403768,
+   "player": 35408,
+   "cost": 2316999,
+   "date_in": 1787720582,
+   "how_in": "market",
+   "date_out": 1797330309,
+   "revenue": 911700,
+   "how_out": "transfer",
+   "profit": -1405299,
+   "usuario": "ASTON JIMA",
+   "jugador": "Pablo Ramón"
+  },
+  {
+   "user": 9962213,
+   "player": 1613,
+   "cost": 6120000,
+   "date_in": 1785819816,
+   "how_in": "market",
+   "date_out": 1797348774,
+   "revenue": 5200000,
+   "how_out": "transfer",
+   "profit": -920000,
+   "usuario": "NICOLAISON FC",
+   "jugador": "Laporte"
+  },
+  {
+   "user": 9962213,
+   "player": 42813,
+   "cost": 360000,
+   "date_in": 1794636208,
+   "how_in": "market",
+   "date_out": 1797348774,
+   "revenue": 238700,
+   "how_out": "transfer",
+   "profit": -121300,
+   "usuario": "NICOLAISON FC",
+   "jugador": "Driouech"
   }
  ],
  "abiertas": [
@@ -8590,6 +8655,28 @@
    "jugador": "Deossa",
    "valor_hoy": 2430000,
    "latente": 2200000
+  },
+  {
+   "user": 9961449,
+   "player": 38072,
+   "cost": 1290000,
+   "date_in": 1785574576,
+   "how_in": "reparto",
+   "usuario": "FERDORTMUND FC",
+   "jugador": "Castrín",
+   "valor_hoy": 1970000,
+   "latente": 680000
+  },
+  {
+   "user": 9961449,
+   "player": 41081,
+   "cost": 300000,
+   "date_in": 1785574576,
+   "how_in": "reparto",
+   "usuario": "FERDORTMUND FC",
+   "jugador": "Riki Rodríguez",
+   "valor_hoy": 300000,
+   "latente": 0
   },
   {
    "user": 12809840,
@@ -8634,28 +8721,6 @@
    "jugador": "Isaac Romero",
    "valor_hoy": 2500000,
    "latente": 810000
-  },
-  {
-   "user": 9961449,
-   "player": 38072,
-   "cost": 1290000,
-   "date_in": 1785574576,
-   "how_in": "reparto",
-   "usuario": "FERDORTMUND FC",
-   "jugador": "Castrín",
-   "valor_hoy": 1970000,
-   "latente": 680000
-  },
-  {
-   "user": 9961449,
-   "player": 41081,
-   "cost": 300000,
-   "date_in": 1785574576,
-   "how_in": "reparto",
-   "usuario": "FERDORTMUND FC",
-   "jugador": "Riki Rodríguez",
-   "valor_hoy": 300000,
-   "latente": 0
   },
   {
    "user": 11403720,
@@ -8722,17 +8787,6 @@
    "jugador": "Barja",
    "valor_hoy": 400000,
    "latente": -156666
-  },
-  {
-   "user": 9962213,
-   "player": 1613,
-   "cost": 6120000,
-   "date_in": 1785819816,
-   "how_in": "market",
-   "usuario": "NICOLAISON FC",
-   "jugador": "Laporte",
-   "valor_hoy": 4210000,
-   "latente": -1910000
   },
   {
    "user": 12809840,
@@ -8832,17 +8886,6 @@
    "jugador": "Adeyemi",
    "valor_hoy": 7300000,
    "latente": -1366666
-  },
-  {
-   "user": 11403768,
-   "player": 35408,
-   "cost": 2316999,
-   "date_in": 1787720582,
-   "how_in": "market",
-   "usuario": "ASTON JIMA",
-   "jugador": "Pablo Ramón",
-   "valor_hoy": 950000,
-   "latente": -1366999
   },
   {
    "user": 11403720,
@@ -9934,17 +9977,6 @@
    "latente": 795000
   },
   {
-   "user": 9962213,
-   "player": 42813,
-   "cost": 360000,
-   "date_in": 1794636208,
-   "how_in": "market",
-   "usuario": "NICOLAISON FC",
-   "jugador": "Driouech",
-   "valor_hoy": 240000,
-   "latente": -120000
-  },
-  {
    "user": 9961690,
    "player": 14466,
    "cost": 1066000,
@@ -9965,17 +9997,6 @@
    "jugador": "Fermín",
    "valor_hoy": 17010000,
    "latente": -1315000
-  },
-  {
-   "user": 11651461,
-   "player": 34802,
-   "cost": 1900000,
-   "date_in": 1794808930,
-   "how_in": "market",
-   "usuario": "Richard The III",
-   "jugador": "Toni Martínez",
-   "valor_hoy": 3570000,
-   "latente": 1670000
   },
   {
    "user": 9963115,
@@ -10009,17 +10030,6 @@
    "jugador": "Dolan",
    "valor_hoy": 1200000,
    "latente": -300000
-  },
-  {
-   "user": 9962213,
-   "player": 24979,
-   "cost": 1099000,
-   "date_in": 1794981696,
-   "how_in": "market",
-   "usuario": "NICOLAISON FC",
-   "jugador": "Turrientes",
-   "valor_hoy": 830000,
-   "latente": -269000
   },
   {
    "user": 9961358,
@@ -10724,6 +10734,28 @@
    "jugador": "Camavinga",
    "valor_hoy": 3730000,
    "latente": -4074500
+  },
+  {
+   "user": 9962213,
+   "player": 34802,
+   "cost": 7675500,
+   "date_in": 1797328590,
+   "how_in": "clause",
+   "usuario": "NICOLAISON FC",
+   "jugador": "Toni Martínez",
+   "valor_hoy": 3570000,
+   "latente": -4105500
+  },
+  {
+   "user": 11651461,
+   "player": 1613,
+   "cost": 5200000,
+   "date_in": 1797348774,
+   "how_in": "transfer",
+   "usuario": "Richard The III",
+   "jugador": "Laporte",
+   "valor_hoy": 4210000,
+   "latente": -990000
   }
  ]
 }
