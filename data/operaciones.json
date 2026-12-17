@@ -8696,6 +8696,19 @@
    "profit": 4980000,
    "usuario": "ASTON JIMA",
    "jugador": "Agoumé"
+  },
+  {
+   "user": 11651461,
+   "player": 29184,
+   "cost": 9405684,
+   "date_in": 1794811123,
+   "how_in": "cambio",
+   "date_out": 1797537410,
+   "revenue": 8750000,
+   "how_out": "transfer",
+   "profit": -655684,
+   "usuario": "Richard The III",
+   "jugador": "Barrios"
   }
  ],
  "abiertas": [
@@ -10031,17 +10044,6 @@
    "latente": -441000
   },
   {
-   "user": 11651461,
-   "player": 29184,
-   "cost": 9405684,
-   "date_in": 1794811123,
-   "how_in": "cambio",
-   "usuario": "Richard The III",
-   "jugador": "Barrios",
-   "valor_hoy": 8230000,
-   "latente": -1175684
-  },
-  {
    "user": 9962118,
    "player": 38308,
    "cost": 1500000,
@@ -10865,6 +10867,17 @@
    "jugador": "Agoumé",
    "valor_hoy": 4440000,
    "latente": -4440000
+  },
+  {
+   "user": 14237999,
+   "player": 29184,
+   "cost": 8750000,
+   "date_in": 1797537410,
+   "how_in": "transfer",
+   "usuario": "La Javicaleta",
+   "jugador": "Barrios",
+   "valor_hoy": 8230000,
+   "latente": -520000
   }
  ]
 }

@@ -208,11 +208,11 @@
      "fecha": 1794811123,
      "via": "cambio",
      "jugador": "Barrios",
-     "estado": "en plantilla",
-     "salida": 8230000,
-     "resultado": -1175684,
-     "fecha_salida": null,
-     "via_salida": null
+     "estado": "vendido",
+     "salida": 8750000,
+     "resultado": -655684,
+     "fecha_salida": 1797537410,
+     "via_salida": "transfer"
     },
     {
      "id": 27575,
@@ -295,6 +295,26 @@
      "estado": "en plantilla",
      "salida": 10040000,
      "resultado": -860000,
+     "fecha_salida": null,
+     "via_salida": null
+    }
+   ]
+  },
+  {
+   "pagador": 14237999,
+   "cobrador": 11651461,
+   "euros": 8750000,
+   "operaciones": 1,
+   "jugadores": [
+    {
+     "id": 29184,
+     "euros": 8750000,
+     "fecha": 1797537410,
+     "via": "traspaso",
+     "jugador": "Barrios",
+     "estado": "en plantilla",
+     "salida": 8230000,
+     "resultado": -520000,
      "fecha_salida": null,
      "via_salida": null
     }
@@ -1606,11 +1626,11 @@
    "operaciones": 16
   },
   "14237999": {
-   "pagado": 27200000,
+   "pagado": 35950000,
    "cobrado": 39851722,
-   "neto": 12651722,
-   "socios": 5,
-   "operaciones": 16
+   "neto": 3901722,
+   "socios": 6,
+   "operaciones": 17
   },
   "9961690": {
    "pagado": 44952500,
@@ -1621,10 +1641,10 @@
   },
   "11651461": {
    "pagado": 25750000,
-   "cobrado": 15245500,
-   "neto": -10504500,
-   "socios": 6,
-   "operaciones": 10
+   "cobrado": 23995500,
+   "neto": -1754500,
+   "socios": 7,
+   "operaciones": 11
   },
   "9962118": {
    "pagado": 25401520,
