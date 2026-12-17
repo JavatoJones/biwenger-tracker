@@ -74,9 +74,9 @@
   {
    "id": 11369052,
    "nombre": "GONALTICOS",
-   "saldo": 1451002,
+   "saldo": 951002,
    "valor_equipo": 75630000,
-   "patrimonio": 77081002,
+   "patrimonio": 76581002,
    "variacion_dia": 440000,
    "puntos": 678,
    "posicion": 7,
@@ -88,7 +88,7 @@
    "beneficio_total": 24261002,
    "operaciones_cerradas": 70,
    "premios": 32970000,
-   "gasto_clausulas": -150000,
+   "gasto_clausulas": -650000,
    "bonus_jornadas": 27870000,
    "saldo_verificado": false,
    "descuadre": 0
