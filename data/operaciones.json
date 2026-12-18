@@ -8761,6 +8761,45 @@
    "profit": 3249500,
    "usuario": "Lord Calcius",
    "jugador": "Félix Correia"
+  },
+  {
+   "user": 14237999,
+   "player": 38854,
+   "cost": 388888,
+   "date_in": 1793944988,
+   "how_in": "market",
+   "date_out": 1797594534,
+   "revenue": 1090900,
+   "how_out": "transfer",
+   "profit": 702012,
+   "usuario": "La Javicaleta",
+   "jugador": "Oluwaseyi"
+  },
+  {
+   "user": 14237999,
+   "player": 30507,
+   "cost": 211111,
+   "date_in": 1790658323,
+   "how_in": "market",
+   "date_out": 1797594534,
+   "revenue": 145600,
+   "how_out": "transfer",
+   "profit": -65511,
+   "usuario": "La Javicaleta",
+   "jugador": "Benavidez"
+  },
+  {
+   "user": 9963115,
+   "player": 1995,
+   "cost": 3701850,
+   "date_in": 1789102961,
+   "how_in": "market",
+   "date_out": 1797605525,
+   "revenue": 5351400,
+   "how_out": "transfer",
+   "profit": 1649550,
+   "usuario": "JOSAPO FUTBOLCLUB",
+   "jugador": "Iñaki Williams"
   }
  ],
  "abiertas": [
@@ -9216,17 +9255,6 @@
    "latente": -620000
   },
   {
-   "user": 9963115,
-   "player": 1995,
-   "cost": 3701850,
-   "date_in": 1789102961,
-   "how_in": "market",
-   "usuario": "JOSAPO FUTBOLCLUB",
-   "jugador": "Iñaki Williams",
-   "valor_hoy": 5250000,
-   "latente": 1548150
-  },
-  {
    "user": 9962213,
    "player": 35615,
    "cost": 1850000,
@@ -9478,17 +9506,6 @@
    "jugador": "Rosier",
    "valor_hoy": 2080000,
    "latente": 1113001
-  },
-  {
-   "user": 14237999,
-   "player": 30507,
-   "cost": 211111,
-   "date_in": 1790658323,
-   "how_in": "market",
-   "usuario": "La Javicaleta",
-   "jugador": "Benavidez",
-   "valor_hoy": 150000,
-   "latente": -61111
   },
   {
    "user": 9962118,
@@ -9896,17 +9913,6 @@
    "jugador": "Cardoso",
    "valor_hoy": 150000,
    "latente": 0
-  },
-  {
-   "user": 14237999,
-   "player": 38854,
-   "cost": 388888,
-   "date_in": 1793944988,
-   "how_in": "market",
-   "usuario": "La Javicaleta",
-   "jugador": "Oluwaseyi",
-   "valor_hoy": 1140000,
-   "latente": 751112
   },
   {
    "user": 11369052,
