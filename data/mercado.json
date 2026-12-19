@@ -1388,11 +1388,11 @@
      "fecha": 1791542542,
      "via": "cambio",
      "jugador": "Osambela",
-     "estado": "en plantilla",
-     "salida": 370000,
-     "resultado": 232066,
-     "fecha_salida": null,
-     "via_salida": null
+     "estado": "vendido",
+     "salida": 383300,
+     "resultado": 245366,
+     "fecha_salida": 1797707337,
+     "via_salida": "transfer"
     }
    ]
   },

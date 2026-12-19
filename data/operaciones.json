@@ -8800,6 +8800,19 @@
    "profit": 1649550,
    "usuario": "JOSAPO FUTBOLCLUB",
    "jugador": "Iñaki Williams"
+  },
+  {
+   "user": 11369052,
+   "player": 19693,
+   "cost": 137934,
+   "date_in": 1791542542,
+   "how_in": "cambio",
+   "date_out": 1797707337,
+   "revenue": 383300,
+   "how_out": "transfer",
+   "profit": 245366,
+   "usuario": "GONALTICOS",
+   "jugador": "Osambela"
   }
  ],
  "abiertas": [
@@ -9594,17 +9607,6 @@
    "jugador": "Swedberg",
    "valor_hoy": 1880000,
    "latente": 360000
-  },
-  {
-   "user": 11369052,
-   "player": 19693,
-   "cost": 137934,
-   "date_in": 1791542542,
-   "how_in": "cambio",
-   "usuario": "GONALTICOS",
-   "jugador": "Osambela",
-   "valor_hoy": 370000,
-   "latente": 232066
   },
   {
    "user": 9963115,
