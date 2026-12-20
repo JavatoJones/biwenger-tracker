@@ -250,9 +250,9 @@
   {
    "id": 9962213,
    "nombre": "NICOLAISON FC",
-   "saldo": 1327891,
+   "saldo": 27891,
    "valor_equipo": 38890000,
-   "patrimonio": 40217891,
+   "patrimonio": 38917891,
    "variacion_dia": 370000,
    "puntos": 601,
    "posicion": 10,
@@ -264,7 +264,7 @@
    "beneficio_total": -9112090,
    "operaciones_cerradas": 34,
    "premios": 29829981,
-   "gasto_clausulas": -500000,
+   "gasto_clausulas": -1800000,
    "bonus_jornadas": 24629981,
    "saldo_verificado": false,
    "descuadre": 0
