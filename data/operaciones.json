@@ -8813,6 +8813,19 @@
    "profit": 245366,
    "usuario": "GONALTICOS",
    "jugador": "Osambela"
+  },
+  {
+   "user": 11651461,
+   "player": 37897,
+   "cost": 1300000,
+   "date_in": 1797228156,
+   "how_in": "market",
+   "date_out": 1797799909,
+   "revenue": 1217600,
+   "how_out": "transfer",
+   "profit": -82400,
+   "usuario": "Richard The III",
+   "jugador": "Gorrotxategi"
   }
  ],
  "abiertas": [
@@ -10740,17 +10753,6 @@
    "jugador": "Novoa",
    "valor_hoy": 400000,
    "latente": -66000
-  },
-  {
-   "user": 11651461,
-   "player": 37897,
-   "cost": 1300000,
-   "date_in": 1797228156,
-   "how_in": "market",
-   "usuario": "Richard The III",
-   "jugador": "Gorrotxategi",
-   "valor_hoy": 1190000,
-   "latente": -110000
   },
   {
    "user": 9962118,
