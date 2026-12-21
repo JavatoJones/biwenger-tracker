@@ -8891,6 +8891,19 @@
    "profit": 1345000,
    "usuario": "Lord Calcius",
    "jugador": "Gerard Martín"
+  },
+  {
+   "user": 9963115,
+   "player": 2009,
+   "cost": 1910101,
+   "date_in": 1797055444,
+   "how_in": "market",
+   "date_out": 1797862920,
+   "revenue": 1588000,
+   "how_out": "transfer",
+   "profit": -322101,
+   "usuario": "JOSAPO FUTBOLCLUB",
+   "jugador": "Borja Iglesias"
   }
  ],
  "abiertas": [
@@ -10708,17 +10721,6 @@
    "jugador": "Lookman",
    "valor_hoy": 1460000,
    "latente": -95000
-  },
-  {
-   "user": 9963115,
-   "player": 2009,
-   "cost": 1910101,
-   "date_in": 1797055444,
-   "how_in": "market",
-   "usuario": "JOSAPO FUTBOLCLUB",
-   "jugador": "Borja Iglesias",
-   "valor_hoy": 1590000,
-   "latente": -320101
   },
   {
    "user": 9961358,
