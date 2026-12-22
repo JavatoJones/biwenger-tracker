@@ -8904,6 +8904,19 @@
    "profit": -322101,
    "usuario": "JOSAPO FUTBOLCLUB",
    "jugador": "Borja Iglesias"
+  },
+  {
+   "user": 11369052,
+   "player": 34717,
+   "cost": 539000,
+   "date_in": 1795327336,
+   "how_in": "market",
+   "date_out": 1797902445,
+   "revenue": 8014999,
+   "how_out": "clause",
+   "profit": 7475999,
+   "usuario": "GONALTICOS",
+   "jugador": "Logan Costa"
   }
  ],
  "abiertas": [
@@ -10206,17 +10219,6 @@
    "latente": -130000
   },
   {
-   "user": 11369052,
-   "player": 34717,
-   "cost": 539000,
-   "date_in": 1795327336,
-   "how_in": "market",
-   "usuario": "GONALTICOS",
-   "jugador": "Logan Costa",
-   "valor_hoy": 3050000,
-   "latente": 2511000
-  },
-  {
    "user": 14237999,
    "player": 2597,
    "cost": 7275555,
@@ -11018,6 +11020,17 @@
    "jugador": "Bernardo Silva",
    "valor_hoy": 4370000,
    "latente": -230000
+  },
+  {
+   "user": 9962213,
+   "player": 34717,
+   "cost": 8014999,
+   "date_in": 1797902445,
+   "how_in": "clause",
+   "usuario": "NICOLAISON FC",
+   "jugador": "Logan Costa",
+   "valor_hoy": 3050000,
+   "latente": -4964999
   }
  ]
 }

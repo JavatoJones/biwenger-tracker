@@ -301,6 +301,50 @@
    ]
   },
   {
+   "pagador": 9962213,
+   "cobrador": 11369052,
+   "euros": 8964999,
+   "operaciones": 3,
+   "jugadores": [
+    {
+     "id": 34717,
+     "euros": 8014999,
+     "fecha": 1797902445,
+     "via": "clause",
+     "jugador": "Logan Costa",
+     "estado": "en plantilla",
+     "salida": 3050000,
+     "resultado": -4964999,
+     "fecha_salida": null,
+     "via_salida": null
+    },
+    {
+     "id": 41419,
+     "euros": 600000,
+     "fecha": 1788103948,
+     "via": "traspaso",
+     "jugador": "Recio",
+     "estado": "vendido",
+     "salida": 968700,
+     "resultado": 368700,
+     "fecha_salida": 1794387275,
+     "via_salida": "transfer"
+    },
+    {
+     "id": 15642,
+     "euros": 350000,
+     "fecha": 1788364324,
+     "via": "traspaso",
+     "jugador": "Lobete",
+     "estado": "vendido",
+     "salida": 145200,
+     "resultado": -204800,
+     "fecha_salida": 1788707002,
+     "via_salida": "transfer"
+    }
+   ]
+  },
+  {
    "pagador": 14237999,
    "cobrador": 11651461,
    "euros": 8750000,
@@ -1345,38 +1389,6 @@
    ]
   },
   {
-   "pagador": 9962213,
-   "cobrador": 11369052,
-   "euros": 950000,
-   "operaciones": 2,
-   "jugadores": [
-    {
-     "id": 41419,
-     "euros": 600000,
-     "fecha": 1788103948,
-     "via": "traspaso",
-     "jugador": "Recio",
-     "estado": "vendido",
-     "salida": 968700,
-     "resultado": 368700,
-     "fecha_salida": 1794387275,
-     "via_salida": "transfer"
-    },
-    {
-     "id": 15642,
-     "euros": 350000,
-     "fecha": 1788364324,
-     "via": "traspaso",
-     "jugador": "Lobete",
-     "estado": "vendido",
-     "salida": 145200,
-     "resultado": -204800,
-     "fecha_salida": 1788707002,
-     "via_salida": "transfer"
-    }
-   ]
-  },
-  {
    "pagador": 11369052,
    "cobrador": 11403718,
    "euros": 846000,
@@ -1612,10 +1624,10 @@
  "por_manager": {
   "11369052": {
    "pagado": 41251000,
-   "cobrado": 61250000,
-   "neto": 19999000,
+   "cobrado": 69264999,
+   "neto": 28013999,
    "socios": 10,
-   "operaciones": 20
+   "operaciones": 21
   },
   "9961358": {
    "pagado": 0,
@@ -1680,19 +1692,19 @@
    "socios": 11,
    "operaciones": 24
   },
+  "9962213": {
+   "pagado": 20690499,
+   "cobrado": 12160000,
+   "neto": -8530499,
+   "socios": 6,
+   "operaciones": 10
+  },
   "12809840": {
    "pagado": 7740000,
    "cobrado": 1402500,
    "neto": -6337500,
    "socios": 2,
    "operaciones": 2
-  },
-  "9962213": {
-   "pagado": 12675500,
-   "cobrado": 12160000,
-   "neto": -515500,
-   "socios": 6,
-   "operaciones": 9
   },
   "9961449": {
    "pagado": 14725000,
