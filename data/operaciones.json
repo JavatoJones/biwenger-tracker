@@ -8956,6 +8956,19 @@
    "profit": -406699,
    "usuario": "ASTON JIMA",
    "jugador": "Ramón Enríquez"
+  },
+  {
+   "user": 9961690,
+   "player": 19862,
+   "cost": 6000000,
+   "date_in": 1794150194,
+   "how_in": "transfer",
+   "date_out": 1797958157,
+   "revenue": 4681500,
+   "how_out": "transfer",
+   "profit": -1318500,
+   "usuario": "JABALINOS FC",
+   "jugador": "Expósito"
   }
  ],
  "abiertas": [
@@ -10091,17 +10104,6 @@
    "jugador": "Yusi",
    "valor_hoy": 440000,
    "latente": -166060
-  },
-  {
-   "user": 9961690,
-   "player": 19862,
-   "cost": 6000000,
-   "date_in": 1794150194,
-   "how_in": "transfer",
-   "usuario": "JABALINOS FC",
-   "jugador": "Expósito",
-   "valor_hoy": 4590000,
-   "latente": -1410000
   },
   {
    "user": 9962213,

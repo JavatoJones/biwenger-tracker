@@ -544,11 +544,11 @@
      "fecha": 1794150194,
      "via": "traspaso",
      "jugador": "Expósito",
-     "estado": "en plantilla",
-     "salida": 4590000,
-     "resultado": -1410000,
-     "fecha_salida": null,
-     "via_salida": null
+     "estado": "vendido",
+     "salida": 4681500,
+     "resultado": -1318500,
+     "fecha_salida": 1797958157,
+     "via_salida": "transfer"
     },
     {
      "id": 19299,
