@@ -8982,6 +8982,19 @@
    "profit": 19300,
    "usuario": "GONALTICOS",
    "jugador": "Etta Eyong"
+  },
+  {
+   "user": 9961690,
+   "player": 34196,
+   "cost": 466000,
+   "date_in": 1797228156,
+   "how_in": "market",
+   "date_out": 1798046819,
+   "revenue": 389400,
+   "how_out": "transfer",
+   "profit": -76600,
+   "usuario": "JABALINOS FC",
+   "jugador": "Novoa"
   }
  ],
  "abiertas": [
@@ -10777,17 +10790,6 @@
    "jugador": "Ez Abde",
    "valor_hoy": 12250000,
    "latente": -430000
-  },
-  {
-   "user": 9961690,
-   "player": 34196,
-   "cost": 466000,
-   "date_in": 1797228156,
-   "how_in": "market",
-   "usuario": "JABALINOS FC",
-   "jugador": "Novoa",
-   "valor_hoy": 370000,
-   "latente": -96000
   },
   {
    "user": 9962118,
