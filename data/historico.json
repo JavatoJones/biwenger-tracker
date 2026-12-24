@@ -12843,5 +12843,94 @@
     "patrimonio": 30701843
    }
   ]
+ },
+ {
+  "fecha": "2026-12-24",
+  "usuarios": [
+   {
+    "id": 9961358,
+    "saldo": -3166103,
+    "valor_equipo": 94280000,
+    "patrimonio": 91113897
+   },
+   {
+    "id": 11403768,
+    "saldo": 7968367,
+    "valor_equipo": 80490000,
+    "patrimonio": 88458367
+   },
+   {
+    "id": 11369052,
+    "saldo": 11560601,
+    "valor_equipo": 74000000,
+    "patrimonio": 85560601
+   },
+   {
+    "id": 14237999,
+    "saldo": 1985086,
+    "valor_equipo": 78920000,
+    "patrimonio": 80905086
+   },
+   {
+    "id": 11403718,
+    "saldo": 15506401,
+    "valor_equipo": 63200000,
+    "patrimonio": 78706401
+   },
+   {
+    "id": 11651461,
+    "saldo": 10902557,
+    "valor_equipo": 59460000,
+    "patrimonio": 70362557
+   },
+   {
+    "id": 9961690,
+    "saldo": 2550684,
+    "valor_equipo": 65910000,
+    "patrimonio": 68460684
+   },
+   {
+    "id": 9963115,
+    "saldo": -2271777,
+    "valor_equipo": 60550000,
+    "patrimonio": 58278223
+   },
+   {
+    "id": 11403720,
+    "saldo": 7095106,
+    "valor_equipo": 44720000,
+    "patrimonio": 51815106
+   },
+   {
+    "id": 12809840,
+    "saldo": 7890693,
+    "valor_equipo": 41720000,
+    "patrimonio": 49610693
+   },
+   {
+    "id": 9962118,
+    "saldo": 2865094,
+    "valor_equipo": 41650000,
+    "patrimonio": 44515094
+   },
+   {
+    "id": 9961449,
+    "saldo": 4484400,
+    "valor_equipo": 35960000,
+    "patrimonio": 40444400
+   },
+   {
+    "id": 9962213,
+    "saldo": -2972308,
+    "valor_equipo": 41200000,
+    "patrimonio": 38227692
+   },
+   {
+    "id": 9961274,
+    "saldo": 251843,
+    "valor_equipo": 30250000,
+    "patrimonio": 30501843
+   }
+  ]
  }
 ]

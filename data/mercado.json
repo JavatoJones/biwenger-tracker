@@ -13,8 +13,8 @@
      "via": "traspaso",
      "jugador": "Bellingham",
      "estado": "en plantilla",
-     "salida": 22270000,
-     "resultado": 3620000,
+     "salida": 22370000,
+     "resultado": 3720000,
      "fecha_salida": null,
      "via_salida": null
     },
@@ -45,8 +45,8 @@
      "via": "clause",
      "jugador": "Isco",
      "estado": "en plantilla",
-     "salida": 15480000,
-     "resultado": -5025000,
+     "salida": 15570000,
+     "resultado": -4935000,
      "fecha_salida": null,
      "via_salida": null
     },
@@ -89,8 +89,8 @@
      "via": "clause",
      "jugador": "Agoumé",
      "estado": "en plantilla",
-     "salida": 4610000,
-     "resultado": -4270000,
+     "salida": 4620000,
+     "resultado": -4260000,
      "fecha_salida": null,
      "via_salida": null
     },
@@ -133,8 +133,8 @@
      "via": "traspaso",
      "jugador": "Arda Güler",
      "estado": "en plantilla",
-     "salida": 20970000,
-     "resultado": 4770000,
+     "salida": 21070000,
+     "resultado": 4870000,
      "fecha_salida": null,
      "via_salida": null
     }
@@ -293,8 +293,8 @@
      "via": "traspaso",
      "jugador": "Giuliano Simeone",
      "estado": "en plantilla",
-     "salida": 10290000,
-     "resultado": -610000,
+     "salida": 10300000,
+     "resultado": -600000,
      "fecha_salida": null,
      "via_salida": null
     }
@@ -313,8 +313,8 @@
      "via": "clause",
      "jugador": "Logan Costa",
      "estado": "en plantilla",
-     "salida": 3160000,
-     "resultado": -4854999,
+     "salida": 3200000,
+     "resultado": -4814999,
      "fecha_salida": null,
      "via_salida": null
     },
@@ -357,8 +357,8 @@
      "via": "traspaso",
      "jugador": "Barrios",
      "estado": "en plantilla",
-     "salida": 8080000,
-     "resultado": -670000,
+     "salida": 8110000,
+     "resultado": -640000,
      "fecha_salida": null,
      "via_salida": null
     }
@@ -377,8 +377,8 @@
      "via": "traspaso",
      "jugador": "Tchouameni",
      "estado": "en plantilla",
-     "salida": 5270000,
-     "resultado": -730000,
+     "salida": 5290000,
+     "resultado": -710000,
      "fecha_salida": null,
      "via_salida": null
     },
@@ -441,8 +441,8 @@
      "via": "clause",
      "jugador": "Camavinga",
      "estado": "en plantilla",
-     "salida": 4580000,
-     "resultado": -3224500,
+     "salida": 4650000,
+     "resultado": -3154500,
      "fecha_salida": null,
      "via_salida": null
     }
@@ -461,8 +461,8 @@
      "via": "traspaso",
      "jugador": "Cucurella",
      "estado": "en plantilla",
-     "salida": 8180000,
-     "resultado": 440000,
+     "salida": 8240000,
+     "resultado": 500000,
      "fecha_salida": null,
      "via_salida": null
     }
@@ -481,8 +481,8 @@
      "via": "clause",
      "jugador": "Toni Martínez",
      "estado": "en plantilla",
-     "salida": 4810000,
-     "resultado": -2865500,
+     "salida": 5010000,
+     "resultado": -2665500,
      "fecha_salida": null,
      "via_salida": null
     }
@@ -513,8 +513,8 @@
      "via": "traspaso",
      "jugador": "Maciá",
      "estado": "en plantilla",
-     "salida": 1070000,
-     "resultado": -130000,
+     "salida": 1060000,
+     "resultado": -140000,
      "fecha_salida": null,
      "via_salida": null
     },
@@ -697,8 +697,8 @@
      "via": "traspaso",
      "jugador": "Dolan",
      "estado": "en plantilla",
-     "salida": 1010000,
-     "resultado": -490000,
+     "salida": 990000,
+     "resultado": -510000,
      "fecha_salida": null,
      "via_salida": null
     },
@@ -709,8 +709,8 @@
      "via": "traspaso",
      "jugador": "Prati",
      "estado": "en plantilla",
-     "salida": 690000,
-     "resultado": -507000,
+     "salida": 680000,
+     "resultado": -517000,
      "fecha_salida": null,
      "via_salida": null
     },
@@ -721,8 +721,8 @@
      "via": "traspaso",
      "jugador": "Javi Morcillo",
      "estado": "en plantilla",
-     "salida": 1740000,
-     "resultado": 1339980,
+     "salida": 1720000,
+     "resultado": 1319980,
      "fecha_salida": null,
      "via_salida": null
     },
@@ -765,8 +765,8 @@
      "via": "traspaso",
      "jugador": "Hugo Álvarez",
      "estado": "en plantilla",
-     "salida": 1060000,
-     "resultado": -262222,
+     "salida": 1050000,
+     "resultado": -272222,
      "fecha_salida": null,
      "via_salida": null
     },
@@ -797,8 +797,8 @@
      "via": "traspaso",
      "jugador": "Laporte",
      "estado": "en plantilla",
-     "salida": 4550000,
-     "resultado": -650000,
+     "salida": 4610000,
+     "resultado": -590000,
      "fecha_salida": null,
      "via_salida": null
     }
@@ -849,8 +849,8 @@
      "via": "traspaso",
      "jugador": "Ceballos",
      "estado": "en plantilla",
-     "salida": 2030000,
-     "resultado": -2720000,
+     "salida": 2010000,
+     "resultado": -2740000,
      "fecha_salida": null,
      "via_salida": null
     }
@@ -889,8 +889,8 @@
      "via": "traspaso",
      "jugador": "Koke",
      "estado": "en plantilla",
-     "salida": 4700000,
-     "resultado": 0,
+     "salida": 4720000,
+     "resultado": 20000,
      "fecha_salida": null,
      "via_salida": null
     }
@@ -909,8 +909,8 @@
      "via": "traspaso",
      "jugador": "Marcos Alonso",
      "estado": "en plantilla",
-     "salida": 2120000,
-     "resultado": -780000,
+     "salida": 2100000,
+     "resultado": -800000,
      "fecha_salida": null,
      "via_salida": null
     },
@@ -1105,8 +1105,8 @@
      "via": "traspaso",
      "jugador": "Amatucci",
      "estado": "en plantilla",
-     "salida": 3260000,
-     "resultado": 9992,
+     "salida": 3270000,
+     "resultado": 19992,
      "fecha_salida": null,
      "via_salida": null
     }
@@ -1269,8 +1269,8 @@
      "via": "cambio",
      "jugador": "Gerard Moreno",
      "estado": "en plantilla",
-     "salida": 2700000,
-     "resultado": -170000,
+     "salida": 2680000,
+     "resultado": -190000,
      "fecha_salida": null,
      "via_salida": null
     }
