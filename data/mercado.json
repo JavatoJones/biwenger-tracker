@@ -1,6 +1,98 @@
 {
  "flujos": [
   {
+   "pagador": 11403718,
+   "cobrador": 11403768,
+   "euros": 41400000,
+   "operaciones": 1,
+   "jugadores": [
+    {
+     "id": 19577,
+     "euros": 41400000,
+     "fecha": 1798447778,
+     "via": "clause",
+     "jugador": "Mbappé",
+     "estado": "en plantilla",
+     "salida": 27600000,
+     "resultado": -13800000,
+     "fecha_salida": null,
+     "via_salida": null
+    }
+   ]
+  },
+  {
+   "pagador": 11403768,
+   "cobrador": 9961358,
+   "euros": 41160000,
+   "operaciones": 1,
+   "jugadores": [
+    {
+     "id": 26930,
+     "euros": 41160000,
+     "fecha": 1798449101,
+     "via": "clause",
+     "jugador": "Raphinha",
+     "estado": "en plantilla",
+     "salida": 27440000,
+     "resultado": -13720000,
+     "fecha_salida": null,
+     "via_salida": null
+    }
+   ]
+  },
+  {
+   "pagador": 11369052,
+   "cobrador": 11403718,
+   "euros": 37041000,
+   "operaciones": 2,
+   "jugadores": [
+    {
+     "id": 26271,
+     "euros": 36195000,
+     "fecha": 1798442973,
+     "via": "clause",
+     "jugador": "Yamal",
+     "estado": "en plantilla",
+     "salida": 24130000,
+     "resultado": -12065000,
+     "fecha_salida": null,
+     "via_salida": null
+    },
+    {
+     "id": 19693,
+     "euros": 846000,
+     "fecha": 1791542542,
+     "via": "cambio",
+     "jugador": "Osambela",
+     "estado": "vendido",
+     "salida": 383300,
+     "resultado": 245366,
+     "fecha_salida": 1797707337,
+     "via_salida": "transfer"
+    }
+   ]
+  },
+  {
+   "pagador": 9961358,
+   "cobrador": 11369052,
+   "euros": 30000000,
+   "operaciones": 1,
+   "jugadores": [
+    {
+     "id": 30477,
+     "euros": 30000000,
+     "fecha": 1798452767,
+     "via": "traspaso",
+     "jugador": "Bellingham",
+     "estado": "en plantilla",
+     "salida": 22690000,
+     "resultado": -7310000,
+     "fecha_salida": null,
+     "via_salida": null
+    }
+   ]
+  },
+  {
    "pagador": 11369052,
    "cobrador": 9961358,
    "euros": 24530000,
@@ -12,11 +104,11 @@
      "fecha": 1789725884,
      "via": "traspaso",
      "jugador": "Bellingham",
-     "estado": "en plantilla",
-     "salida": 22620000,
-     "resultado": 3970000,
-     "fecha_salida": null,
-     "via_salida": null
+     "estado": "vendido",
+     "salida": 30000000,
+     "resultado": 11350000,
+     "fecha_salida": 1798452767,
+     "via_salida": "transfer"
     },
     {
      "id": 35763,
@@ -45,8 +137,8 @@
      "via": "clause",
      "jugador": "Isco",
      "estado": "en plantilla",
-     "salida": 15780000,
-     "resultado": -4725000,
+     "salida": 15860000,
+     "resultado": -4645000,
      "fecha_salida": null,
      "via_salida": null
     },
@@ -89,8 +181,8 @@
      "via": "clause",
      "jugador": "Agoumé",
      "estado": "en plantilla",
-     "salida": 4690000,
-     "resultado": -4190000,
+     "salida": 4700000,
+     "resultado": -4180000,
      "fecha_salida": null,
      "via_salida": null
     },
@@ -133,8 +225,8 @@
      "via": "traspaso",
      "jugador": "Arda Güler",
      "estado": "en plantilla",
-     "salida": 21480000,
-     "resultado": 5280000,
+     "salida": 21600000,
+     "resultado": 5400000,
      "fecha_salida": null,
      "via_salida": null
     }
@@ -313,8 +405,8 @@
      "via": "clause",
      "jugador": "Logan Costa",
      "estado": "en plantilla",
-     "salida": 3310000,
-     "resultado": -4704999,
+     "salida": 3340000,
+     "resultado": -4674999,
      "fecha_salida": null,
      "via_salida": null
     },
@@ -357,8 +449,8 @@
      "via": "traspaso",
      "jugador": "Barrios",
      "estado": "en plantilla",
-     "salida": 8180000,
-     "resultado": -570000,
+     "salida": 8210000,
+     "resultado": -540000,
      "fecha_salida": null,
      "via_salida": null
     }
@@ -377,8 +469,8 @@
      "via": "traspaso",
      "jugador": "Tchouameni",
      "estado": "en plantilla",
-     "salida": 5320000,
-     "resultado": -680000,
+     "salida": 5330000,
+     "resultado": -670000,
      "fecha_salida": null,
      "via_salida": null
     },
@@ -441,8 +533,8 @@
      "via": "clause",
      "jugador": "Camavinga",
      "estado": "en plantilla",
-     "salida": 4830000,
-     "resultado": -2974500,
+     "salida": 4870000,
+     "resultado": -2934500,
      "fecha_salida": null,
      "via_salida": null
     }
@@ -461,8 +553,8 @@
      "via": "traspaso",
      "jugador": "Cucurella",
      "estado": "en plantilla",
-     "salida": 8360000,
-     "resultado": 620000,
+     "salida": 8380000,
+     "resultado": 640000,
      "fecha_salida": null,
      "via_salida": null
     }
@@ -481,8 +573,8 @@
      "via": "clause",
      "jugador": "Toni Martínez",
      "estado": "en plantilla",
-     "salida": 5540000,
-     "resultado": -2135500,
+     "salida": 5690000,
+     "resultado": -1985500,
      "fecha_salida": null,
      "via_salida": null
     }
@@ -697,8 +789,8 @@
      "via": "traspaso",
      "jugador": "Dolan",
      "estado": "en plantilla",
-     "salida": 950000,
-     "resultado": -550000,
+     "salida": 940000,
+     "resultado": -560000,
      "fecha_salida": null,
      "via_salida": null
     },
@@ -709,8 +801,8 @@
      "via": "traspaso",
      "jugador": "Prati",
      "estado": "en plantilla",
-     "salida": 650000,
-     "resultado": -547000,
+     "salida": 640000,
+     "resultado": -557000,
      "fecha_salida": null,
      "via_salida": null
     },
@@ -721,8 +813,8 @@
      "via": "traspaso",
      "jugador": "Javi Morcillo",
      "estado": "en plantilla",
-     "salida": 1660000,
-     "resultado": 1259980,
+     "salida": 1640000,
+     "resultado": 1239980,
      "fecha_salida": null,
      "via_salida": null
     },
@@ -849,8 +941,8 @@
      "via": "traspaso",
      "jugador": "Ceballos",
      "estado": "en plantilla",
-     "salida": 1970000,
-     "resultado": -2780000,
+     "salida": 1950000,
+     "resultado": -2800000,
      "fecha_salida": null,
      "via_salida": null
     }
@@ -889,8 +981,8 @@
      "via": "traspaso",
      "jugador": "Koke",
      "estado": "en plantilla",
-     "salida": 4780000,
-     "resultado": 80000,
+     "salida": 4800000,
+     "resultado": 100000,
      "fecha_salida": null,
      "via_salida": null
     }
@@ -909,8 +1001,8 @@
      "via": "traspaso",
      "jugador": "Marcos Alonso",
      "estado": "en plantilla",
-     "salida": 2050000,
-     "resultado": -850000,
+     "salida": 2030000,
+     "resultado": -870000,
      "fecha_salida": null,
      "via_salida": null
     },
@@ -1269,8 +1361,8 @@
      "via": "cambio",
      "jugador": "Gerard Moreno",
      "estado": "en plantilla",
-     "salida": 2600000,
-     "resultado": -270000,
+     "salida": 2580000,
+     "resultado": -290000,
      "fecha_salida": null,
      "via_salida": null
     }
@@ -1384,26 +1476,6 @@
      "salida": 589100,
      "resultado": -410900,
      "fecha_salida": 1790284022,
-     "via_salida": "transfer"
-    }
-   ]
-  },
-  {
-   "pagador": 11369052,
-   "cobrador": 11403718,
-   "euros": 846000,
-   "operaciones": 1,
-   "jugadores": [
-    {
-     "id": 19693,
-     "euros": 846000,
-     "fecha": 1791542542,
-     "via": "cambio",
-     "jugador": "Osambela",
-     "estado": "vendido",
-     "salida": 383300,
-     "resultado": 245366,
-     "fecha_salida": 1797707337,
      "via_salida": "transfer"
     }
    ]
@@ -1622,26 +1694,33 @@
   }
  ],
  "por_manager": {
-  "11369052": {
-   "pagado": 41251000,
-   "cobrado": 69264999,
-   "neto": 28013999,
-   "socios": 10,
-   "operaciones": 21
-  },
-  "9961358": {
-   "pagado": 0,
-   "cobrado": 29347500,
-   "neto": 29347500,
-   "socios": 3,
-   "operaciones": 5
+  "11403718": {
+   "pagado": 63382500,
+   "cobrado": 70178501,
+   "neto": 6796001,
+   "socios": 11,
+   "operaciones": 26
   },
   "11403768": {
-   "pagado": 35262500,
-   "cobrado": 38242547,
-   "neto": 2980047,
-   "socios": 9,
-   "operaciones": 16
+   "pagado": 76422500,
+   "cobrado": 79642547,
+   "neto": 3220047,
+   "socios": 10,
+   "operaciones": 18
+  },
+  "9961358": {
+   "pagado": 30000000,
+   "cobrado": 70507500,
+   "neto": 40507500,
+   "socios": 4,
+   "operaciones": 7
+  },
+  "11369052": {
+   "pagado": 77446000,
+   "cobrado": 99264999,
+   "neto": 21818999,
+   "socios": 10,
+   "operaciones": 23
   },
   "9963115": {
    "pagado": 28807331,
@@ -1684,13 +1763,6 @@
    "neto": -16976520,
    "socios": 5,
    "operaciones": 11
-  },
-  "11403718": {
-   "pagado": 21982500,
-   "cobrado": 33983501,
-   "neto": 12001001,
-   "socios": 11,
-   "operaciones": 24
   },
   "9962213": {
    "pagado": 20690499,
