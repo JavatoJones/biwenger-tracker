@@ -9112,6 +9112,19 @@
    "profit": 11350000,
    "usuario": "GONALTICOS",
    "jugador": "Bellingham"
+  },
+  {
+   "user": 11651461,
+   "player": 1613,
+   "cost": 5200000,
+   "date_in": 1797348774,
+   "how_in": "transfer",
+   "date_out": 1798577862,
+   "revenue": 4582000,
+   "how_out": "transfer",
+   "profit": -618000,
+   "usuario": "Richard The III",
+   "jugador": "Laporte"
   }
  ],
  "abiertas": [
@@ -10830,17 +10843,6 @@
    "jugador": "Toni Martínez",
    "valor_hoy": 5840000,
    "latente": -1835500
-  },
-  {
-   "user": 11651461,
-   "player": 1613,
-   "cost": 5200000,
-   "date_in": 1797348774,
-   "how_in": "transfer",
-   "usuario": "Richard The III",
-   "jugador": "Laporte",
-   "valor_hoy": 4630000,
-   "latente": -570000
   },
   {
    "user": 11651461,

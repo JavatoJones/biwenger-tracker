@@ -888,11 +888,11 @@
      "fecha": 1797348774,
      "via": "traspaso",
      "jugador": "Laporte",
-     "estado": "en plantilla",
-     "salida": 4630000,
-     "resultado": -570000,
-     "fecha_salida": null,
-     "via_salida": null
+     "estado": "vendido",
+     "salida": 4582000,
+     "resultado": -618000,
+     "fecha_salida": 1798577862,
+     "via_salida": "transfer"
     }
    ]
   },
